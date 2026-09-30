@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gene-ngs: synthetic cancer NGS cohort generation pipeline"
+authors:
+  - family-names: Li
+    given-names: Yanlong
+    affiliation: Anhui Normal University
+  - family-names: Shen
+    given-names: Zhangyi
+    email: shenzhangyi@ahnu.edu.cn
+    affiliation: Anhui Normal University
+version: v1.0.0
+date-released: "2026-09-17"
+license: MIT

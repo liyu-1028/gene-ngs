@@ -253,10 +253,10 @@ def write_readme(out_dir: Path, tar_rows: List[Tuple[str, int, int]]) -> None:
     readme = f"""# MSK-IMPACT 2017 Synthetic Cancer Genomic Cohort & Controllable GRCh38 Targeted NGS Benchmark (Version 3)
 
 - **Repository DOI**: `10.57760/sciencedb.0131a` (Version 3)
-- **Code Repository**: https://github.com/liyu-1028/gene-ngs
+- **Code Repository**: https://github.com/liyu-1028/gene-ngs (`v3.0.1`)
 - **Data License**: Open Database License (ODbL v1.0)
 - **Code License**: MIT License
-- **Reference Genome**: GRCh38 / hg38 (`IM3`: 341 genes / 0.996 Mb; `IM5`: 410 genes / 1.170 Mb)
+- **Reference Genome**: GRCh38 / hg38 (`IM3`: 341 genes / 1.035 Mb; `IM5`: 410 genes / 1.171 Mb)
 
 ---
 
@@ -264,36 +264,37 @@ def write_readme(out_dir: Path, tar_rows: List[Tuple[str, int, int]]) -> None:
 
 Version 3 is a complete architectural redesign of the synthetic cancer genomics benchmark derived from the public MSK-IMPACT 2017 clinical sequencing cohort (10,336 patients / 10,945 samples), strictly partitioned at the patient level into 60% Train / 20% Validation / 20% Locked Blind Test (zero patient overlap across 562 multi-sample patients):
 
-1. **10,000 Joint Clinical-Genomic Synthetic Records** (`tabular/`): generated deterministically (`PCG64`) from a frozen Hierarchical Gamma-Logistic Latent-Factor Model (`model/v3_gamma_logistic_configB_frozen.npz`, SHA-256 `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`), with 69,958 GRCh38 somatic variants (0 `REF=ALT`, 0 surrogate substitutions, 5.1% *de novo* coding SNVs), 26,375 mutually exclusive CNA events (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), 1,690 DNA fusions across all four breakend orientations, and 0 anatomical conflicts.
-2. **1,248 Controllable PE150 Targeted FASTQ Pairs (`2,496` `.fastq.gz` files, ~25.3 GB)** (`fastq_archives/`):
-   - **8 Panel-of-Normals (`pon`)**: 4 IM5 + 4 IM3 wild-type controls (`120x`).
-   - **500 Main Synthetic Cohort (`main_v3`)**: natural tumor purity (`0.10–0.90`), `120x`, spanning all 5 variant modalities (SNV, Indel, cis-phased MNV, CNA, DNA fusion) and zero-mutation negative controls.
-   - **200 Blind Real-Paired Controls (`real_paired`)**: 100 blind real MSK-IMPACT somatic profiles simulated under both Direct and V3-Schema paths with matched seeds (`100/100` identical calls, `TOST p = 0.0`).
-   - **540 LoD Stress-Grid Samples (`stress_grid`)**: 60 templates (including 6 zero-mutation templates) crossed with 3 purities (`0.10, 0.25, 0.60`) and 3 target depths (`30x, 80x, 180x`).
+1. **10,000 Joint Clinical-Genomic Synthetic Records** (`tabular/`): generated deterministically (`PCG64`) from a frozen Hierarchical Gamma-Logistic Latent-Factor Model (`model/v3_gamma_logistic_configB_frozen.npz`, SHA-256 `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`), containing 69,958 GRCh38 somatic variants (32,164 unique alleles across 30,786 loci; 3,569 [5.1%] *de novo* coding SNVs introducing **3,445 unique coding SNV alleles and 3,213 loci absent from the entire 10,945-sample lifted public source**; 0 `REF=ALT`, 0 surrogates), 26,375 mutually exclusive CNA events (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), 1,690 DNA fusions across all four breakend orientations, and 0 anatomical conflicts. Exactly **560** synthetic records serve as sequencing templates (`500` `V3_Main_120x` linked 1:1 + `60` disjoint `StressGrid` templates expanded 1:9), while `9,440` remain tabular-only.
+2. **1,248 Controllable PE150 Targeted FASTQ Pairs (`2,496` `.fastq.gz` files; 50 total package files, 24.60 GiB / 26.41 GB decimal)** (`fastq_archives/`), unified in `manifests/v3_sequencing_sample_manifest_1248.tsv`:
+   - **8 Panel-of-Normals (`pon`, 1:1)**: 4 IM5 + 4 IM3 diploid wild-type controls (`120x`, zero-mutation truth).
+   - **500 Main Synthetic Cohort (`main_v3`, 1:1)**: natural tumor purity (`0.10–0.90`), `120x`, spanning all 5 variant modalities and 62 zero-mutation negative controls.
+   - **200 Blind Real-Paired Controls (`real_paired`, 100 blind templates 1:2)**: 100 blind real MSK-IMPACT somatic profiles simulated under both Direct and V3-Schema paths with matched seeds (`100/100` identical calls, `TOST p = 0.0`).
+   - **540 LoD Stress-Grid Samples (`stress_grid`, 60 disjoint synthetic templates 1:9)**: 60 templates (including 6 zero-mutation templates) crossed with 3 purities (`0.10, 0.25, 0.60`) and 3 target depths (`30x, 80x, 180x`).
 
 ---
 
-## 2. Directory Layout
+## 2. Directory Layout (50 Files Total)
 
 ```text
 .
 ├── README_V3.md                                  # This file
-├── MANIFEST_V3_UPLOAD_SHA256.txt                 # SHA-256 of every uploaded file (incl. .tar archives)
-├── MANIFEST_V3_ORIGINAL_2508_SHA256.txt          # SHA-256 of all 2,508 unpacked V3 release files
+├── MANIFEST_V3_UPLOAD_SHA256.txt                 # SHA-256 of all 49 uploaded objects (excludes self -> 50 files total)
+├── MANIFEST_V3_ORIGINAL_2508_SHA256.txt          # SHA-256 of all 2,508 unpacked V3 core + FASTQ files (excludes self)
 ├── tabular/
 │   ├── v3_synthetic_cohort.csv                   # 10,000 synthetic clinical-genomic records
 │   ├── v3_truth_variants_grch38.tsv              # 69,958 GRCh38 SNV/Indel/MNV ground-truth calls
 │   ├── v3_truth_cna_grch38.tsv                   # 26,375 GRCh38 CNA ground-truth calls
 │   └── v3_truth_sv_grch38.tsv                    # 1,690 GRCh38 DNA fusion breakends
 ├── beds/
-│   ├── IM3_compact_grch38.bed                    # 341-gene IM3 GRCh38 target panel (0.996 Mb)
-│   └── IM5_compact_grch38.bed                    # 410-gene IM5 GRCh38 target panel (1.170 Mb)
+│   ├── IM3_compact_grch38.bed                    # 341-gene IM3 GRCh38 target panel (1.035 Mb)
+│   └── IM5_compact_grch38.bed                    # 410-gene IM5 GRCh38 target panel (1.171 Mb)
 ├── model/
 │   └── v3_gamma_logistic_configB_frozen.npz      # Frozen Config B generator parameters
 ├── pon/
 │   ├── pon_im3.cnn                               # CNVkit IM3 Panel-of-Normals reference
 │   └── pon_im5.cnn                               # CNVkit IM5 Panel-of-Normals reference
 ├── manifests/
+│   ├── v3_sequencing_sample_manifest_1248.tsv    # Unified 18-col manifest for all 1,248 PE150 sequencing samples
 │   ├── v3_tabular_and_selection_manifest.json    # Cohort & FASTQ sample selection manifest
 │   ├── full_ngs_1248_summary.json                # Group counts across all 1,248 FASTQ pairs
 │   ├── blind_100_real_paired.json                # Paired real-vs-schema simulation metadata
@@ -306,6 +307,11 @@ Version 3 is a complete architectural redesign of the synthetic cancer genomics 
 │   ├── single_shot_blind_tabular_report.json     # Single-shot 20% locked blind tabular evaluation
 │   ├── full_ngs_and_u4_report.json               # Full 1,248-sample NGS caller & U4 2x2 evaluation
 │   ├── p0_audit_report.json                      # Stratified CNA/Indel/MNV/U1-U3/FPR/TMB audit
+│   ├── p0_01_unique_value_and_fair_comparison.json   # Unique novelty, equal-budget coverage & Fig. 5c standardisation
+│   ├── p0_01_fig5c_stratified_breakdown.tsv      # Stratified Fig. 5c covariate recall breakdown
+│   ├── p0_02_linkage_verification_report.json    # Automated 1,248-sample linkage & TAR/SHA-256 verification
+│   ├── p0_03_physical_truth_audit_report.json    # Caller- & aligner-independent 5-layer physical truth audit
+│   ├── p0_03_event_level_physical_audit.tsv.gz   # Event-level physical truth audit table (6,719 events)
 │   └── figures/                                  # Publication figures (fig1–fig5, PNG + PDF)
 ├── scripts/
 │   └── v3_reproducibility_smoke_test.sh          # Bitwise reproducibility verification script
@@ -341,11 +347,13 @@ Users benchmarking bioinformatics pipelines or ML models should note the followi
 
 - **Intended Use**: Synthetic benchmarking of somatic calling pipelines (SNV, Indel, CNA, DNA fusion), LoD stress testing, and methodological evaluation—**not** a clinical substitute for real patient cohorts.
 - **TMB Metric Consistency**: Primary TMB fidelity uses the identical mechanistic formula (`KS = 0.0327`, discrete count `KS = 0.0273`, `W1 = 0.732 mut/Mb`); 4-decimal and raw unrounded metrics are also disclosed because raw published floats exhibit a real-vs-real tie artifact (`KS = 0.0985`).
-- **Indel & SNV Operating Points**: Under natural tumor purity (`0.10–0.90`) at `120x`, LoFreq `OP_A` achieves `87.64%` overall recall (`97.31%` at `VAF >= 10%`, `99.88%` precision), with `INS 1–5bp` at `83.48%` (`95.45%` at `VAF >= 10%`; `89.57%` under sensitive `OP_B`).
+- **Indel & SNV Operating Points**: Under natural tumor purity (`0.10–0.90`) at `120x`, LoFreq `OP_A` achieves `87.63%` overall constituent recall (`97.31%` at `VAF >= 10%`, `99.88%` precision), with `INS 1–5bp` at `83.48%` (`95.45%` at `VAF >= 10%`; `89.57%` under sensitive `OP_B`). Direct standardisation to `RealPaired_Direct`'s `(fine_class × VAF_bin × repeat_ctx)` mix reconciles the raw recall gap (`87.63% -> 96.22%` vs `95.15%`).
+- **5-Layer Physical Truth Audit**: Layer 1→2 injection is `100.0%` (`16,389/16,389` events across all `1,248` samples); Layer 3a raw-FASTQ `≥2`-read support is `96.44%` SNV (`100.0%` at `VAF≥20%`), `95.74%` (`90/94`) cis-phased MNVs, and `99.43%` (`174/175`; `100.0%` `≥1` read) DNA fusions.
 - **MNV Boundary**: LoFreq splits MNVs into adjacent SNVs (`0/94` exact MNV), while `87.23% (82/94)` are recovered at constituent level and `94.68% (89/94)` are physically cis-phased in aligned BAM reads; dedicated haplotype callers are required for exact MNV calling.
-- **CNA Boundary**: CNVkit achieves `93.42%` recall / `92.60%` PPV on `AMP_CN6`, and `82.04%` overall recall on `HOMDEL_CN0` (`90.59%` for `>=3`-exon genes; `99.35%` for `>=3`-exon genes at purity `>=0.25`; naive uncalibrated median log2 threshold PPV is `7.19%`). `HEMDEL_CN1_LOH` (`n = 9` in the 500-sample cohort, `7/9 = 77.78%`) is reported as exploratory only.
-- **Zero-Mutation Negative Controls**: `0` false positives across `129` unique zero-mutation samples (`148.612 Mb`), yielding a point estimate of `0.000 FP/Mb` with exact 95% upper bounds of `0.0202/Mb` (one-sided) and `0.0248/Mb` (two-sided).
-- **Utility & Discriminability**: Non-circular TSTR `U1` (`0.6827` vs TRTR `0.7403`, gap `-0.0576`) and `U2` (`0.8372` vs cancer-marginal baseline `W0 0.8328`, `p = 0.2444` NS) show partial recovery; 5-fold CV 2,031-feature real-vs-synthetic discrimination is `0.6524` (`95% CI: 0.636–0.670`), demonstrating residual multivariate separability.
+- **CNA Boundary & `chrX` Root Cause**: CNVkit achieves `93.42%` recall / `92.60%` PPV on `AMP_CN6` (independent BAM depth `100.0%`), and `82.04%` overall recall on `HOMDEL_CN0` (`90.59%` for `>=3`-exon genes; `99.35%` at `p>=0.25`; independent BAM depth `97.47%`). Crucially, `93.59%` (`4,964/5,304`) of CNVkit diploid HOMDEL FPs occur on `chrX` genes due to unsexed ploidy normalisation (autosomal uncalibrated PPV is `54.05%` vs `7.19%` pooled). `HEMDEL_CN1_LOH` (`n = 9`, `7/9 = 77.78%`) is an exploratory depth-only `CN=1` benchmark without germline BAF-LOH.
+- **Zero-Mutation Negative Controls**: `0` false positives across `129` unique zero-mutation samples (`148.612 Mb`, `0.000 FP/Mb`; 95% upper bounds `0.0202/Mb` 1-sided / `0.0248/Mb` 2-sided), contrasting cleanly with the `0.120%` raw PoN BAM base-error rate.
+- **Utility & Discriminability**: Non-circular TSTR `U1` (`0.6827` vs TRTR `0.7403`, gap `-0.0576`) and `U2` (`0.8372` vs cancer-marginal baseline `W0 0.8328`, `p = 0.2444` NS) show partial recovery; 5-fold CV 2,031-feature real-vs-synthetic discrimination is `0.6524` (`0.6615` with decile-harmonised purity).
+- **Historical V1/V2 Provenance**: Legacy V1/V2 releases on ScienceDB are static, non-regenerable snapshots (the original 10,328-row V1/V2 CSV and 608-row external LLM rejection log were not preserved locally); V3 permanently retires LLM screening and is bitwise reproducible end-to-end.
 - **Memorization Audit (Not Formal Privacy)**: Train-vs-Blind 3-space DCR MIA (`0.491–0.522`) confirms non-memorization relative to a bootstrap positive control (`0.721–0.815`), but does **not** constitute differential privacy (DP).
 """
     (out_dir / "README_V3.md").write_text(readme, encoding="utf-8")
@@ -359,6 +367,24 @@ def main() -> None:
         help="Write the 10 .tar FASTQ archives to local disk (default: zero-copy stream plan only)",
     )
     args = parser.parse_args()
+
+    # Preserve previously verified .tar SHA-256 hashes (from prior upload log / manifest) before cleaning OUT_DIR
+    saved_tar_hashes: dict[str, str] = {}
+    old_manifest = OUT_DIR / "MANIFEST_V3_UPLOAD_SHA256.txt"
+    if old_manifest.is_file():
+        for line in old_manifest.read_text(encoding="utf-8").splitlines():
+            parts = line.strip().split(None, 1)
+            if len(parts) == 2 and parts[1].startswith("fastq_archives/"):
+                saved_tar_hashes[parts[1]] = parts[0]
+    old_log = REPO_ROOT / "data" / "scidb_v3_ftp_upload_log.json"
+    if old_log.is_file():
+        try:
+            doc = json.loads(old_log.read_text(encoding="utf-8"))
+            for rel, info in doc.get("files", {}).items():
+                if rel.startswith("fastq_archives/") and isinstance(info, dict) and info.get("sha256"):
+                    saved_tar_hashes.setdefault(rel, info["sha256"])
+        except Exception:
+            pass
 
     if OUT_DIR.exists():
         print(f"Cleaning existing {OUT_DIR} ...", flush=True)
@@ -376,6 +402,7 @@ def main() -> None:
         (SRC_RELEASE / "model" / "v3_gamma_logistic_configB_frozen.npz", OUT_DIR / "model" / "v3_gamma_logistic_configB_frozen.npz"),
         (SRC_RELEASE / "pon" / "pon_im3.cnn", OUT_DIR / "pon" / "pon_im3.cnn"),
         (SRC_RELEASE / "pon" / "pon_im5.cnn", OUT_DIR / "pon" / "pon_im5.cnn"),
+        (SRC_RELEASE / "manifests" / "v3_sequencing_sample_manifest_1248.tsv", OUT_DIR / "manifests" / "v3_sequencing_sample_manifest_1248.tsv"),
         (SRC_RELEASE / "manifests" / "v3_tabular_and_selection_manifest.json", OUT_DIR / "manifests" / "v3_tabular_and_selection_manifest.json"),
         (SRC_RELEASE / "manifests" / "full_ngs_1248_summary.json", OUT_DIR / "manifests" / "full_ngs_1248_summary.json"),
         (SRC_RELEASE / "manifests" / "blind_100_real_paired.json", OUT_DIR / "manifests" / "blind_100_real_paired.json"),
@@ -387,6 +414,11 @@ def main() -> None:
         (SRC_EVAL / "single_shot_blind_tabular_report.json", OUT_DIR / "evaluation" / "single_shot_blind_tabular_report.json"),
         (SRC_EVAL / "full_ngs_and_u4_report.json", OUT_DIR / "evaluation" / "full_ngs_and_u4_report.json"),
         (SRC_EVAL / "p0_audit_report.json", OUT_DIR / "evaluation" / "p0_audit_report.json"),
+        (SRC_EVAL / "p0_01_unique_value_and_fair_comparison.json", OUT_DIR / "evaluation" / "p0_01_unique_value_and_fair_comparison.json"),
+        (SRC_EVAL / "p0_01_fig5c_stratified_breakdown.tsv", OUT_DIR / "evaluation" / "p0_01_fig5c_stratified_breakdown.tsv"),
+        (SRC_EVAL / "p0_02_linkage_verification_report.json", OUT_DIR / "evaluation" / "p0_02_linkage_verification_report.json"),
+        (SRC_EVAL / "p0_03_physical_truth_audit_report.json", OUT_DIR / "evaluation" / "p0_03_physical_truth_audit_report.json"),
+        (SRC_EVAL / "p0_03_event_level_physical_audit.tsv.gz", OUT_DIR / "evaluation" / "p0_03_event_level_physical_audit.tsv.gz"),
         (SRC_SCRIPTS / "v3_reproducibility_smoke_test.sh", OUT_DIR / "scripts" / "v3_reproducibility_smoke_test.sh"),
     ]
     for fig in sorted((SRC_EVAL / "figures").glob("fig*.*")):
@@ -435,7 +467,7 @@ def main() -> None:
             if sz >= 4 * 1024**3:
                 raise RuntimeError(f"Archive exceeds 4 GB limit: {tar_name} ({format_size(sz)})")
 
-            sha_hex = None
+            sha_hex = saved_tar_hashes.get(f"fastq_archives/{tar_name}")
             if args.materialize_tars:
                 tar_path = OUT_DIR / "fastq_archives" / tar_name
                 tar_path.parent.mkdir(parents=True, exist_ok=True)
@@ -487,14 +519,15 @@ def main() -> None:
     }
     PLAN_PATH.write_text(json.dumps(plan_doc, indent=2) + "\n", encoding="utf-8")
 
-    # If materialized locally, write MANIFEST_V3_UPLOAD_SHA256.txt right now
-    if args.materialize_tars:
+    # Write MANIFEST_V3_UPLOAD_SHA256.txt whenever all 10 tar SHA-256 hashes are known
+    if all(e.get("sha256") for e in tar_plan_entries):
         all_map = dict(loose_hashes)
         for e in tar_plan_entries:
             assert e["sha256"]
             all_map[e["remote_rel"]] = e["sha256"]
         lines = [f"{all_map[k]}  {k}" for k in sorted(all_map)]
         (OUT_DIR / "MANIFEST_V3_UPLOAD_SHA256.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        print(f"Wrote updated MANIFEST_V3_UPLOAD_SHA256.txt ({len(all_map)} hashed objects -> {len(all_map) + 1} total files).", flush=True)
 
     print("\n=== BUNDLE READY ===", flush=True)
     print(f"Loose files   : {len(loose_files)} ({format_size(loose_bytes)}) in {OUT_DIR}", flush=True)

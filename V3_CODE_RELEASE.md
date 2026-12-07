@@ -8,7 +8,7 @@ This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of 
 - **ScienceDB Dataset Record**: <https://doi.org/10.57760/sciencedb.0131a> (Version 3 — submitted for ScienceDB platform review)
 - **Frozen Generator Artifact** (hosted in ScienceDB V3 `model/v3_gamma_logistic_configB_frozen.npz`):
   - SHA-256: `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`
-- **ScienceDB V3 Package Size**: **44 files (`24.60 GB`)**, including 33 directly downloadable core/evaluation/figure files, 10 uncompressed `.tar` FASTQ archives (`166.86 MB – 3.24 GB` each, containing all `2,496` `.fastq.gz` files / `1,248` PE150 pairs without splitting any R1/R2 pair), and `MANIFEST_V3_UPLOAD_SHA256.txt` + `MANIFEST_V3_ORIGINAL_2508_SHA256.txt`.
+- **ScienceDB V3 Package Size**: **50 files (`24.60 GiB` / `26.41 GB` decimal)**, including 39 directly downloadable core/manifest/evaluation/figure files (incorporating `manifests/v3_sequencing_sample_manifest_1248.tsv` and all novelty/linkage/5-layer physical audit artifacts directly in the package), 10 uncompressed `.tar` FASTQ archives (`166.86 MB – 3.24 GB` each, containing all `2,496` `.fastq.gz` files / `1,248` PE150 pairs without splitting any R1/R2 pair), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`49` hashed objects) + `MANIFEST_V3_ORIGINAL_2508_SHA256.txt`.
 
 ## V3 Pipeline Modules (`src/v3/`)
 
@@ -33,8 +33,9 @@ This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of 
 ## Verification & Packaging Scripts (`scripts/`)
 
 - `scripts/v3_reproducibility_smoke_test.sh`: End-to-end `<2 min` smoke test checking frozen `.npz` SHA-256, pure-NumPy `PCG64` bitwise sampling determinism, `0 REF=ALT` in `v3_truth_variants_grch38.tsv`, and dual-run PE150 FASTQ MD5 identity.
-- `scripts/build_v3_upload_bundle.py`: Organizes the 44-file ScienceDB upload bundle and exact deterministic tar-stream plan (`DeterministicTarStream`).
+- `scripts/build_v3_upload_bundle.py`: Organizes the 50-file ScienceDB upload bundle and exact deterministic tar-stream plan (`DeterministicTarStream`).
 - `scripts/upload_v3_to_scidb_ftp.py`: Generic resumable, zero-copy tar-streaming FTP uploader for ScienceDB (credentials provided via `--user` / interactive hidden password prompt; no hardcoded credentials).
+- `scripts/upload_v3_delta_to_scidb_ftp.py`: Delta-only ScienceDB FTP updater (verifies untouched `.tar` archives and core files first, uploads only changed/new loose files + updated SHA-256 manifest, and performs 50/50 post-upload verification).
 
 ## Tracked Manifest, Evaluation Reports & Manuscript (`manifests/`, `evaluation/v3_release/`, `tex/`)
 

@@ -5,7 +5,7 @@ This repository provides the end-to-end generation, blind-test evaluation, physi
 ## Release Status
 
 - **ScienceDB Dataset Record**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)
-  - **Version 3 (V3)**: **Submitted for ScienceDB platform review** (44 files, `24.60 GB`, including 10 modular uncompressed `.tar` FASTQ archives `< 3.5 GB` each). Do not cite V3 as publicly approved until ScienceDB completes its review and the V3 public download passes `MANIFEST_V3_UPLOAD_SHA256.txt`.
+  - **Version 3 (V3)**: **50/50 files verified on ScienceDB FTP (`24.60 GiB` / `26.41 GB` decimal)**, including `39` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv` and all 5-layer physical & novelty audit artifacts directly inside the package), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`49` hashed objects excluding self). Awaiting ScienceDB platform approval before public download opens.
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
 - **Code Release**: `v3.0.1` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
 - **Unified 1,248-Sample Sequencing Manifest**: [`manifests/v3_sequencing_sample_manifest_1248.tsv`](manifests/v3_sequencing_sample_manifest_1248.tsv) (exact 1:1 / 1:2 / 1:9 linkage across all `1,248` PE150 pairs; `560` synthetic templates linked + `9,440` tabular-only).
@@ -56,12 +56,12 @@ Full consolidated metrics and P0 audit tables are tracked in [`evaluation/v3_rel
 - `src/v3/p0_03_physical_truth_audit.py`: Caller- and aligner-independent 5-layer physical truth audit (`Intended -> Injected -> Raw FASTQ -> Independent BAM -> Called`) and CNVkit `chrX` diploid FP audit.
 - `src/v3/full_04_figures_and_release_bundle.py`: Publication figures (`fig1–fig5`, 300-DPI PNG + vector PDF) and release manifest generation.
 - `scripts/v3_reproducibility_smoke_test.sh`: `<2 min` bitwise reproducibility verification script.
-- `scripts/build_v3_upload_bundle.py` & `scripts/upload_v3_to_scidb_ftp.py`: ScienceDB 44-file packaging and zero-copy tar-streaming FTP upload tooling.
+- `scripts/build_v3_upload_bundle.py`, `scripts/upload_v3_to_scidb_ftp.py` & `scripts/upload_v3_delta_to_scidb_ftp.py`: ScienceDB 50-file packaging, zero-copy tar-streaming FTP uploader, and delta-only FTP updater.
 
 ## Quick Verification After Downloading V3 from ScienceDB
 
 ```bash
-# 1. Verify all 44 downloaded files (including the 10 .tar FASTQ archives)
+# 1. Verify all 49 hashed objects (50 uploaded files incl. manifest and 10 .tar FASTQ archives)
 sha256sum -c MANIFEST_V3_UPLOAD_SHA256.txt
 
 # 2. Extract the 10 FASTQ .tar bundles back into fastq/<group>/

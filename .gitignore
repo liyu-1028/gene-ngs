@@ -3,6 +3,8 @@ data/
 cache/
 *.csv
 *.tsv
+!manifests/v3_sequencing_sample_manifest_1248.tsv
+!evaluation/v3_release/p0_01_fig5c_stratified_breakdown.tsv
 *.fastq
 *.fastq.gz
 *.tar
@@ -12,12 +14,14 @@ cache/
 *.pbe.gz
 *.qm.gz
 
-# Secrets & local agent/cloud configs
+# Secrets & local agent/cloud/IDE configs
 .env
 *.token
 .agents/
 .aws/
 .codex/
+.idea/
+tex/v2_original_backup/
 
 # Runtime & OS artifacts
 *.log

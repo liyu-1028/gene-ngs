@@ -1,0 +1,39 @@
+{
+  "audit": "P0-02_Unified_1248_Sequencing_Manifest_and_Linkage_Audit",
+  "manifest_path": "data/v3_release/manifests/v3_sequencing_sample_manifest_1248.tsv",
+  "total_sequencing_samples": 1248,
+  "unique_sequencing_sample_ids": 1248,
+  "total_fastq_files": 2496,
+  "unique_templates_by_cohort": {
+    "Normal_PoN": 8,
+    "V3_Main_120x": 500,
+    "RealPaired": 100,
+    "StressGrid": 60
+  },
+  "sequencing_pairs_by_cohort": {
+    "Normal_PoN": 8,
+    "V3_Main_120x": 500,
+    "RealPaired": 200,
+    "StressGrid": 540
+  },
+  "v3_synthetic_cohort_total_rows": 10000,
+  "v3_synthetic_cohort_fastq_subset_counts": {
+    "Tabular_Only": 9440,
+    "V3_Main_120x": 500,
+    "StressGrid_Base60": 60
+  },
+  "unique_v3_synthetic_records_with_fastq": 560,
+  "overlap_v3_main_and_stressgrid_templates": 0,
+  "verification": {
+    "missing_fastqs_on_disk": 0,
+    "missing_in_original_2508_sha256_manifest": 0,
+    "missing_in_10_tar_archives": 0,
+    "split_r1_r2_across_tars": 0,
+    "unresolved_truth_keys": 0,
+    "all_1248_pairs_verified": true
+  },
+  "sha256_manifest_scope_note": {
+    "MANIFEST_V3_UPLOAD_SHA256.txt": "Covers 43 uploaded objects (33 loose files + 10 FASTQ .tar archives); excludes itself to avoid self-hash circularity (total 44 uploaded files).",
+    "MANIFEST_V3_ORIGINAL_2508_SHA256.txt": "Covers 2,508 unpacked V3 release files (12 core model/BED/tabular/manifest files + 2,496 .fastq.gz files); excludes itself."
+  }
+}

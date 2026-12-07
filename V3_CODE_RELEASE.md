@@ -1,10 +1,10 @@
-# V3 Code Release (`v3.0.0`)
+# V3 Code Release (`v3.0.1`)
 
 ## Scope & Synchronization
 
-This `v3.0.0` release is synchronized with **Version 3 (V3)** of the ScienceDB dataset record [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a).
+This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of the ScienceDB dataset record [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)) by adding the unified 1,248-sample sequencing manifest, caller- and aligner-independent 5-layer physical truth audit, unique synthetic test-coverage & covariate-standardised comparison audit, and synchronized LaTeX manuscript sources (`tex/`).
 
-- **Code Release Tag**: `v3.0.0` (MIT License)
+- **Code Release Tag**: `v3.0.1` (MIT License)
 - **ScienceDB Dataset Record**: <https://doi.org/10.57760/sciencedb.0131a> (Version 3 — submitted for ScienceDB platform review)
 - **Frozen Generator Artifact** (hosted in ScienceDB V3 `model/v3_gamma_logistic_configB_frozen.npz`):
   - SHA-256: `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`
@@ -24,7 +24,10 @@ This `v3.0.0` release is synchronized with **Version 3 (V3)** of the ScienceDB d
 | `src/v3/full_01_freeze_and_generate_tabular.py` | Freezes Config B `.npz` and generates the 10,000-record GRCh38 V3 tabular cohort & ground-truth tables. |
 | `src/v3/full_02_single_shot_blind_tabular_and_liftover.py` | Single-shot unsealing & evaluation against the 20% locked blind test (`2,068` unseen patients / `2,204` samples). |
 | `src/v3/full_03_generate_and_call_ngs.py` | Full 1,248-sample PE150 NGS cohort (`8` PoN + `500` Main + `200` RealPaired + `540` StressGrid), alignment, calling, and U4 2×2 evaluation. |
-| `src/v3/p0_honesty_audit.py` | Post-hoc P0 audit across all 7 reviewer-critical axes (zero retraining, zero retuning). |
+| `src/v3/p0_honesty_audit.py` | Post-hoc stratified honesty audit across 7 validation axes (zero retraining, zero retuning). |
+| `src/v3/p0_01_unique_value_and_fair_comparison.py` | Unique GRCh38 allele/locus novelty vs. Train & full `10,945` public source (`3,445` full-source unseen alleles; `94.5%` unseen sample gene sets), 50-draw equal-budget multi-modality coverage, and Fig. 5c direct covariate standardisation (`87.63% -> 96.22%` vs. `95.15%`). |
+| `src/v3/p0_02_unified_manifest_and_verify.py` | Generates unified 18-column `manifests/v3_sequencing_sample_manifest_1248.tsv` (explicit 1:1 / 1:2 / 1:9 cohort cardinalities) and verifies `0` missing FASTQs, SHA-256 entries, `.tar` members, split R1/R2 pairs, or unresolved truth keys. |
+| `src/v3/p0_03_physical_truth_audit.py` | Caller- and aligner-independent 5-layer physical truth audit (`Intended -> Injected [100.0%] -> Raw FASTQ Read-Supported -> Independent BAM Cross-Check -> Called`), FN root-cause taxonomy, and CNVkit `chrX` (`93.59%` of diploid HOMDEL FPs) vs. autosomal (`54.05%` PPV) audit. |
 | `src/v3/full_04_figures_and_release_bundle.py` | Publication figures (`fig1–fig5` PNG/PDF) and release SHA-256 manifest generation. |
 
 ## Verification & Packaging Scripts (`scripts/`)
@@ -33,14 +36,19 @@ This `v3.0.0` release is synchronized with **Version 3 (V3)** of the ScienceDB d
 - `scripts/build_v3_upload_bundle.py`: Organizes the 44-file ScienceDB upload bundle and exact deterministic tar-stream plan (`DeterministicTarStream`).
 - `scripts/upload_v3_to_scidb_ftp.py`: Generic resumable, zero-copy tar-streaming FTP uploader for ScienceDB (credentials provided via `--user` / interactive hidden password prompt; no hardcoded credentials).
 
-## Tracked Evaluation Reports & Figures (`evaluation/v3_release/`)
+## Tracked Manifest, Evaluation Reports & Manuscript (`manifests/`, `evaluation/v3_release/`, `tex/`)
 
+- `manifests/v3_sequencing_sample_manifest_1248.tsv` (unified 18-column 1,248-sample linkage manifest)
 - `evaluation/v3_release/V3_FINAL_EXPERIMENT_SUMMARY.md`
 - `evaluation/v3_release/full_01_freeze_tabular_report.json`
 - `evaluation/v3_release/single_shot_blind_tabular_report.json`
 - `evaluation/v3_release/full_ngs_and_u4_report.json`
 - `evaluation/v3_release/p0_audit_report.json`
+- `evaluation/v3_release/p0_01_unique_value_and_fair_comparison.json` & `p0_01_fig5c_stratified_breakdown.tsv`
+- `evaluation/v3_release/p0_02_linkage_verification_report.json`
+- `evaluation/v3_release/p0_03_physical_truth_audit_report.json` & `p0_03_event_level_physical_audit.tsv.gz`
 - `evaluation/v3_release/figures/fig{1..5}_*.{png,pdf}`
+- `tex/{main.tex,numbers.tex,main.pdf,fig1..fig6.png,tables/*.tex}` (synchronized 22-page V3 manuscript sources and compiled PDF)
 
 ## Release Boundary
 

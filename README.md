@@ -7,7 +7,9 @@ This repository provides the end-to-end generation, blind-test evaluation, physi
 - **ScienceDB Dataset Record**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)
   - **Version 3 (V3)**: **Submitted for ScienceDB platform review** (44 files, `24.60 GB`, including 10 modular uncompressed `.tar` FASTQ archives `< 3.5 GB` each). Do not cite V3 as publicly approved until ScienceDB completes its review and the V3 public download passes `MANIFEST_V3_UPLOAD_SHA256.txt`.
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
-- **Code Release**: `v3.0.0` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Code Release**: `v3.0.1` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Unified 1,248-Sample Sequencing Manifest**: [`manifests/v3_sequencing_sample_manifest_1248.tsv`](manifests/v3_sequencing_sample_manifest_1248.tsv) (exact 1:1 / 1:2 / 1:9 linkage across all `1,248` PE150 pairs; `560` synthetic templates linked + `9,440` tabular-only).
+- **Synchronized Manuscript Sources**: [`tex/main.tex`](tex/main.tex), [`tex/numbers.tex`](tex/numbers.tex), [`tex/tables/`](tex/tables/), and compiled [`tex/main.pdf`](tex/main.pdf).
 - **Frozen Generative Model**: `data/v3_release/model/v3_gamma_logistic_configB_frozen.npz` (`SHA-256: c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`).
 
 ## Key Architectural Upgrades in V3 (vs. V1/V2)
@@ -34,9 +36,11 @@ Full consolidated metrics and P0 audit tables are tracked in [`evaluation/v3_rel
 | **Non-Circular Utility (`U1/U2/U3`)** | `U1 = 0.6827` vs. `TRTR 0.7403` (`Δ = -0.0576`); `U2 = 0.8372` vs. `W0 0.8328` (`p = 0.2444` NS); `U3 = 0.9141` vs. `W0 0.8991` (`p = 0.0249`) | Partial recovery (`U1` exceeds `0.05` gap; `U2` NS vs. `W0`): supports intended use as workflow benchmark, **not** clinical ML substitute. |
 | **Short Variants (`LoFreq 2.1.5`)** | `V3_Main` OP_A `VAF >= 10%` SNV `97.63%`, overall natural-purity SNV `87.80%`, `INS 1–5bp` `83.48%` OP_A / `89.57%` OP_B; precision `99.88%` | Natural-purity low-VAF `SNV` and OP_A `INS 1–5bp` are below `0.90/0.85` gates; `VAF >= 10%` reaches `95.5–97.7%`. |
 | **MNV (`n = 94`)** | LoFreq exact MNV `0/94 (0%)`; constituent SNV `87.23%`; BAM cis-phasing `94.68% (89/94)` | LoFreq splits MNVs into adjacent SNVs; exact MNV calling requires a haplotype caller. |
-| **CNA (`CNVkit`)** | `AMP_CN6` recall `93.42%` / PPV `92.60%`; `HOMDEL_CN0` recall `82.04%` (`90.59%` on `>=3` exons), naive median-threshold PPV `7.19%`; `HEMDEL_CN1_LOH` `7/9` | `HOMDEL_CN0` requires `>=3` exons and segmented calling for usable PPV; `HEMDEL_CN1` (`n=9`) is exploratory only. |
-| **DNA Fusions (`Delly 2.8.2 sr`)** | `V3_Main` PASS `97.71% (171/175)`; `RealPaired` `100% (19/19)`; `PoN` `0/8` (95% upper `36.94%`) | All 4 orientations (`3to5`, `5to3`, `3to3`, `5to5`) validated. |
-| **Zero-Mutation `FPR/Mb`** | `0` FPs across `129` unique negative controls (`148.612 Mb`): **`0.000 / Mb`** | Exact 95% upper bound: `0.0202/Mb` (one-sided) / `0.0248/Mb` (two-sided). |
+| **CNA (`CNVkit`)** | `AMP_CN6` recall `93.42%` / PPV `92.60%` (BAM depth `100.0%`); `HOMDEL_CN0` recall `82.04%` (`90.59%` on `>=3` exons; BAM depth `97.47%`), pooled PPV `7.19%` / **autosomal PPV `54.05%`**; `HEMDEL_CN1_LOH` `7/9` | **`93.59%` (`4,964/5,304`)** of diploid HOMDEL FPs arise on `chrX` (unsexed ploidy normalisation; only `340` autosomal FPs); `HEMDEL_CN1_LOH` (`n=9`) is depth-only `CN=1` (no germline BAF-LOH), exploratory only. |
+| **DNA Fusions (`Delly 2.8.2 sr`)** | `V3_Main` PASS `97.71% (171/175)` (raw FASTQ `≥2` junction reads `99.43%`, `≥1` `100.0%`); `RealPaired` `100% (19/19)`; `PoN` `0/8` | All 4 orientations validated; 4 misses = 1 single-read low-AF (`CDKN2A`) + 3 Delly misses despite `20–63` FASTQ & `5–39` BAM reads. |
+| **Zero-Mutation `FPR/Mb`** | `0` FPs across `129` unique negative controls (`148.612 Mb`): **`0.000 / Mb`**; PoN raw BAM base error **`0.120%`** | Exact 95% upper bound: `0.0202/Mb` (1-sided) / `0.0248/Mb` (2-sided); cleanly separates background read noise from caller specificity. |
+| **Unique Novelty & Fair Comparison** | **`3,445`** full-source-unseen unique GRCh38 coding SNV alleles (`3,213` loci); **`94.5%`** (`7,521/7,958`) unseen sample gene-set profiles; Fig. 5c standardised `V3->Real` `87.63% -> 96.22%` (vs. `95.15%`) | Complements—does not replace—direct real-variant simulation; raw Fig. 5c gap reflects `11.07%` `<5%` VAF in `V3_Main` vs. `0.0%` in `RealPaired`. |
+| **5-Layer Physical Truth Audit** | Layer 1->2 injection **`100.0%` (`16,389/16,389`)** across all `1,248` samples; Layer 3a raw-FASTQ `≥2`-read support `94.8–100.0%` (`6,719` events) | Caller- & aligner-independent audit archived in [`evaluation/v3_release/p0_03_physical_truth_audit_report.json`](evaluation/v3_release/p0_03_physical_truth_audit_report.json) & `p0_03_event_level_physical_audit.tsv.gz`. |
 
 ## Repository Structure (`src/v3/`, `scripts/`, `evaluation/v3_release/`)
 
@@ -46,7 +50,10 @@ Full consolidated metrics and P0 audit tables are tracked in [`evaluation/v3_rel
 - `src/v3/full_01_freeze_and_generate_tabular.py`: Freeze Config B `.npz` and deterministically generate the 10,000-record GRCh38 V3 tabular cohort.
 - `src/v3/full_02_single_shot_blind_tabular_and_liftover.py`: Single-shot locked 20% blind-test evaluation.
 - `src/v3/full_03_generate_and_call_ngs.py`: Full 1,248-sample PE150 NGS simulation, minimap2 alignment, LoFreq/CNVkit/Delly calling, and U4 2×2 read-vs-table evaluation.
-- `src/v3/p0_honesty_audit.py`: Post-hoc P0 stratified audit (CNA exon/purity/PPV, Indel subclasses, MNV 3-line split, U1–U3 paired bootstrap, 2,031-feature 5-fold CV discriminator, exact Poisson/Clopper-Pearson FPR upper bounds, unified TMB KS table).
+- `src/v3/p0_honesty_audit.py`: Post-hoc stratified audit (CNA exon/purity/PPV, Indel subclasses, MNV 3-line split, U1–U3 paired bootstrap, 2,031-feature 5-fold CV discriminator, exact Poisson/Clopper-Pearson FPR upper bounds, unified TMB KS table).
+- `src/v3/p0_01_unique_value_and_fair_comparison.py`: Unique allele/locus & combination novelty vs. Train & full `10,945` public source, equal-budget multi-modality coverage, and Fig. 5c covariate standardisation.
+- `src/v3/p0_02_unified_manifest_and_verify.py`: Unified 18-column `manifests/v3_sequencing_sample_manifest_1248.tsv` generator and exhaustive disk/SHA-256/TAR/truth-key verifier.
+- `src/v3/p0_03_physical_truth_audit.py`: Caller- and aligner-independent 5-layer physical truth audit (`Intended -> Injected -> Raw FASTQ -> Independent BAM -> Called`) and CNVkit `chrX` diploid FP audit.
 - `src/v3/full_04_figures_and_release_bundle.py`: Publication figures (`fig1–fig5`, 300-DPI PNG + vector PDF) and release manifest generation.
 - `scripts/v3_reproducibility_smoke_test.sh`: `<2 min` bitwise reproducibility verification script.
 - `scripts/build_v3_upload_bundle.py` & `scripts/upload_v3_to_scidb_ftp.py`: ScienceDB 44-file packaging and zero-copy tar-streaming FTP upload tooling.

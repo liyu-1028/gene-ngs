@@ -1,0 +1,1023 @@
+{
+  "audit": "P0-03_Caller_and_Aligner_Independent_5Layer_Physical_Truth_Audit",
+  "elapsed_seconds": 938.97,
+  "event_level_table": "evaluation/v3_release/p0_03_event_level_physical_audit.tsv.gz",
+  "total_events_audited_raw_fastq": 6719,
+  "layer1_to_layer2_all_1248_samples": {
+    "short_var:SNV": {
+      "injected:ok": 10416
+    },
+    "short_var:INS_1_5bp": {
+      "injected:ok": 369
+    },
+    "short_var:DEL_gt5bp": {
+      "injected:ok": 352
+    },
+    "cna:AMP_CN6": {
+      "injected:ok": 2770
+    },
+    "cna:HOMDEL_CN0": {
+      "injected:ok": 981
+    },
+    "short_var:MNV": {
+      "injected:ok": 229
+    },
+    "sv:5to5": {
+      "injected:ok": 28
+    },
+    "short_var:DEL_1_5bp": {
+      "injected:ok": 857
+    },
+    "short_var:INS_gt5bp": {
+      "injected:ok": 45
+    },
+    "cna:HEMDEL_CN1_LOH": {
+      "injected:depth_only_cn1_no_germline_baf_loh": 31
+    },
+    "sv:3to5": {
+      "injected:ok": 154
+    },
+    "sv:5to3": {
+      "injected:ok": 69
+    },
+    "sv:3to3": {
+      "injected:ok": 88
+    }
+  },
+  "v3_main_120x_by_modality_fastq_and_caller": {
+    "AMP_CN6": {
+      "intended": 1139,
+      "injected": 1139,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 1123,
+      "read_supported_ge2": 1114,
+      "read_support_rate_of_injected_ge2": 0.97805,
+      "read_support_rate_of_intended_ge2": 0.97805,
+      "called_primary": 1064,
+      "called_exact": 1064,
+      "called_sensitive": 1064,
+      "caller_recall_of_intended": 0.93415,
+      "conditional_detection_given_read_support_ge2": 0.95512,
+      "fn_root_causes_primary": {
+        "weak_depth_shift_low_purity_or_variance": 21,
+        "caller_threshold_missed_despite_depth_shift": 47,
+        "low_exon_count_lt3": 6,
+        "no_cnvkit_bin_coverage_in_bed": 1
+      }
+    },
+    "DEL_1_5bp": {
+      "intended": 256,
+      "injected": 256,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 255,
+      "read_supported_ge2": 246,
+      "read_support_rate_of_injected_ge2": 0.96094,
+      "read_support_rate_of_intended_ge2": 0.96094,
+      "called_primary": 225,
+      "called_exact": 225,
+      "called_sensitive": 238,
+      "caller_recall_of_intended": 0.87891,
+      "conditional_detection_given_read_support_ge2": 0.91463,
+      "fn_root_causes_primary": {
+        "single_alt_read_in_fastq": 9,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 11,
+        "below_op_a_4pct_recovered_at_op_b": 9,
+        "below_op_a_4pct_threshold_with_fastq_support": 1,
+        "zero_alt_reads_in_fastq_stochastic_sampling": 1
+      }
+    },
+    "DEL_gt5bp": {
+      "intended": 116,
+      "injected": 116,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 114,
+      "read_supported_ge2": 113,
+      "read_support_rate_of_injected_ge2": 0.97414,
+      "read_support_rate_of_intended_ge2": 0.97414,
+      "called_primary": 100,
+      "called_exact": 100,
+      "called_sensitive": 105,
+      "caller_recall_of_intended": 0.86207,
+      "conditional_detection_given_read_support_ge2": 0.88496,
+      "fn_root_causes_primary": {
+        "zero_alt_reads_in_fastq_stochastic_sampling": 1,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 12,
+        "low_fastq_coverage_lt10": 1,
+        "single_alt_read_in_fastq": 1,
+        "below_op_a_4pct_threshold_with_fastq_support": 1
+      }
+    },
+    "HEMDEL_CN1_LOH": {
+      "intended": 9,
+      "injected": 9,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 7,
+      "read_supported_ge2": 8,
+      "read_support_rate_of_injected_ge2": 0.88889,
+      "read_support_rate_of_intended_ge2": 0.88889,
+      "called_primary": 7,
+      "called_exact": 7,
+      "called_sensitive": 7,
+      "caller_recall_of_intended": 0.77778,
+      "conditional_detection_given_read_support_ge2": 0.875,
+      "fn_root_causes_primary": {
+        "no_cnvkit_bin_coverage_in_bed": 1,
+        "caller_threshold_missed_despite_depth_shift": 1
+      }
+    },
+    "HOMDEL_CN0": {
+      "intended": 501,
+      "injected": 501,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 440,
+      "read_supported_ge2": 440,
+      "read_support_rate_of_injected_ge2": 0.87824,
+      "read_support_rate_of_intended_ge2": 0.87824,
+      "called_primary": 411,
+      "called_exact": 411,
+      "called_sensitive": 411,
+      "caller_recall_of_intended": 0.82036,
+      "conditional_detection_given_read_support_ge2": 0.93409,
+      "fn_root_causes_primary": {
+        "caller_threshold_missed_despite_depth_shift": 28,
+        "no_cnvkit_bin_coverage_in_bed": 51,
+        "weak_depth_shift_low_purity_or_variance": 9,
+        "low_exon_count_lt3": 2
+      }
+    },
+    "INS_1_5bp": {
+      "intended": 115,
+      "injected": 115,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 114,
+      "read_supported_ge2": 109,
+      "read_support_rate_of_injected_ge2": 0.94783,
+      "read_support_rate_of_intended_ge2": 0.94783,
+      "called_primary": 96,
+      "called_exact": 96,
+      "called_sensitive": 103,
+      "caller_recall_of_intended": 0.83478,
+      "conditional_detection_given_read_support_ge2": 0.88073,
+      "fn_root_causes_primary": {
+        "below_op_a_4pct_recovered_at_op_b": 6,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 5,
+        "single_alt_read_in_fastq": 5,
+        "zero_alt_reads_in_fastq_stochastic_sampling": 1,
+        "below_op_a_4pct_threshold_with_fastq_support": 2
+      }
+    },
+    "INS_gt5bp": {
+      "intended": 16,
+      "injected": 16,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 16,
+      "read_supported_ge2": 16,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 15,
+      "called_exact": 15,
+      "called_sensitive": 16,
+      "caller_recall_of_intended": 0.9375,
+      "conditional_detection_given_read_support_ge2": 0.9375,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 1
+      }
+    },
+    "MNV": {
+      "intended": 94,
+      "injected": 94,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 93,
+      "read_supported_ge2": 90,
+      "read_support_rate_of_injected_ge2": 0.95745,
+      "read_support_rate_of_intended_ge2": 0.95745,
+      "called_primary": 82,
+      "called_exact": 0,
+      "called_sensitive": 82,
+      "caller_recall_of_intended": 0.87234,
+      "conditional_detection_given_read_support_ge2": 0.91111,
+      "fn_root_causes_primary": {
+        "single_alt_read_in_fastq": 3,
+        "below_op_a_4pct_threshold_with_fastq_support": 5,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 3,
+        "zero_alt_reads_in_fastq_stochastic_sampling": 1
+      }
+    },
+    "SNV": {
+      "intended": 3115,
+      "injected": 3115,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 3077,
+      "read_supported_ge2": 3004,
+      "read_support_rate_of_injected_ge2": 0.96437,
+      "read_support_rate_of_intended_ge2": 0.96437,
+      "called_primary": 2735,
+      "called_exact": 2735,
+      "called_sensitive": 2763,
+      "caller_recall_of_intended": 0.87801,
+      "conditional_detection_given_read_support_ge2": 0.91045,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 94,
+        "zero_alt_reads_in_fastq_stochastic_sampling": 38,
+        "single_alt_read_in_fastq": 73,
+        "below_op_a_4pct_threshold_with_fastq_support": 151,
+        "below_op_a_4pct_recovered_at_op_b": 24
+      }
+    },
+    "SV_3to3": {
+      "intended": 31,
+      "injected": 31,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 31,
+      "read_supported_ge2": 31,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 30,
+      "called_exact": 30,
+      "called_sensitive": 30,
+      "caller_recall_of_intended": 0.96774,
+      "conditional_detection_given_read_support_ge2": 0.96774,
+      "fn_root_causes_primary": {
+        "delly_missed_despite_ge2_fastq_junction_reads": 1
+      }
+    },
+    "SV_3to5": {
+      "intended": 84,
+      "injected": 84,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 84,
+      "read_supported_ge2": 83,
+      "read_support_rate_of_injected_ge2": 0.9881,
+      "read_support_rate_of_intended_ge2": 0.9881,
+      "called_primary": 81,
+      "called_exact": 81,
+      "called_sensitive": 81,
+      "caller_recall_of_intended": 0.96429,
+      "conditional_detection_given_read_support_ge2": 0.9759,
+      "fn_root_causes_primary": {
+        "delly_missed_despite_ge2_fastq_junction_reads": 2,
+        "single_junction_read_in_fastq": 1
+      }
+    },
+    "SV_5to3": {
+      "intended": 38,
+      "injected": 38,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 38,
+      "read_supported_ge2": 38,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 38,
+      "called_exact": 38,
+      "called_sensitive": 38,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "SV_5to5": {
+      "intended": 22,
+      "injected": 22,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 22,
+      "read_supported_ge2": 22,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 22,
+      "called_exact": 22,
+      "called_sensitive": 22,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    }
+  },
+  "v3_main_120x_short_variants_by_vaf_bin": {
+    "0.05-0.10": {
+      "intended": 515,
+      "injected": 515,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 511,
+      "read_supported_ge2": 506,
+      "read_support_rate_of_injected_ge2": 0.98252,
+      "read_support_rate_of_intended_ge2": 0.98252,
+      "called_primary": 444,
+      "called_exact": 439,
+      "called_sensitive": 463,
+      "caller_recall_of_intended": 0.86214,
+      "conditional_detection_given_read_support_ge2": 0.87747,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 28,
+        "below_op_a_4pct_recovered_at_op_b": 12,
+        "below_op_a_4pct_threshold_with_fastq_support": 22,
+        "zero_alt_reads_in_fastq_stochastic_sampling": 3,
+        "low_fastq_coverage_lt10": 1,
+        "single_alt_read_in_fastq": 5
+      }
+    },
+    "0.10-0.20": {
+      "intended": 1398,
+      "injected": 1398,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 1398,
+      "read_supported_ge2": 1396,
+      "read_support_rate_of_injected_ge2": 0.99857,
+      "read_support_rate_of_intended_ge2": 0.99857,
+      "called_primary": 1359,
+      "called_exact": 1329,
+      "called_sensitive": 1361,
+      "caller_recall_of_intended": 0.9721,
+      "conditional_detection_given_read_support_ge2": 0.9735,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 35,
+        "below_op_a_4pct_recovered_at_op_b": 1,
+        "single_alt_read_in_fastq": 2,
+        "below_op_a_4pct_threshold_with_fastq_support": 1
+      }
+    },
+    "<0.05": {
+      "intended": 411,
+      "injected": 411,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 372,
+      "read_supported_ge2": 288,
+      "read_support_rate_of_injected_ge2": 0.70073,
+      "read_support_rate_of_intended_ge2": 0.70073,
+      "called_primary": 98,
+      "called_exact": 95,
+      "called_sensitive": 130,
+      "caller_recall_of_intended": 0.23844,
+      "conditional_detection_given_read_support_ge2": 0.34028,
+      "fn_root_causes_primary": {
+        "zero_alt_reads_in_fastq_stochastic_sampling": 39,
+        "single_alt_read_in_fastq": 84,
+        "below_op_a_4pct_threshold_with_fastq_support": 137,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 27,
+        "below_op_a_4pct_recovered_at_op_b": 26
+      }
+    },
+    ">=0.20": {
+      "intended": 1388,
+      "injected": 1388,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 1388,
+      "read_supported_ge2": 1388,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 1352,
+      "called_exact": 1308,
+      "called_sensitive": 1353,
+      "caller_recall_of_intended": 0.97406,
+      "conditional_detection_given_read_support_ge2": 0.97406,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 36
+      }
+    }
+  },
+  "real_paired_direct_by_modality_fastq_and_caller": {
+    "AMP_CN6": {
+      "intended": 163,
+      "injected": 163,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 160,
+      "read_supported_ge2": 158,
+      "read_support_rate_of_injected_ge2": 0.96933,
+      "read_support_rate_of_intended_ge2": 0.96933,
+      "called_primary": 158,
+      "called_exact": 158,
+      "called_sensitive": 158,
+      "caller_recall_of_intended": 0.96933,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {
+        "low_exon_count_lt3": 1,
+        "weak_depth_shift_low_purity_or_variance": 4
+      }
+    },
+    "DEL_1_5bp": {
+      "intended": 62,
+      "injected": 62,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 62,
+      "read_supported_ge2": 62,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 57,
+      "called_exact": 57,
+      "called_sensitive": 57,
+      "caller_recall_of_intended": 0.91935,
+      "conditional_detection_given_read_support_ge2": 0.91935,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 5
+      }
+    },
+    "DEL_gt5bp": {
+      "intended": 28,
+      "injected": 28,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 28,
+      "read_supported_ge2": 28,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 21,
+      "called_exact": 21,
+      "called_sensitive": 25,
+      "caller_recall_of_intended": 0.75,
+      "conditional_detection_given_read_support_ge2": 0.75,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 5,
+        "below_op_a_4pct_recovered_at_op_b": 1,
+        "below_op_a_4pct_threshold_with_fastq_support": 1
+      }
+    },
+    "HEMDEL_CN1_LOH": {
+      "intended": 2,
+      "injected": 2,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 2,
+      "read_supported_ge2": 2,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 2,
+      "called_exact": 2,
+      "called_sensitive": 2,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "HOMDEL_CN0": {
+      "intended": 51,
+      "injected": 51,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 43,
+      "read_supported_ge2": 43,
+      "read_support_rate_of_injected_ge2": 0.84314,
+      "read_support_rate_of_intended_ge2": 0.84314,
+      "called_primary": 43,
+      "called_exact": 43,
+      "called_sensitive": 43,
+      "caller_recall_of_intended": 0.84314,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {
+        "no_cnvkit_bin_coverage_in_bed": 8
+      }
+    },
+    "INS_1_5bp": {
+      "intended": 28,
+      "injected": 28,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 28,
+      "read_supported_ge2": 28,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 27,
+      "called_exact": 27,
+      "called_sensitive": 27,
+      "caller_recall_of_intended": 0.96429,
+      "conditional_detection_given_read_support_ge2": 0.96429,
+      "fn_root_causes_primary": {
+        "below_op_a_4pct_threshold_with_fastq_support": 1
+      }
+    },
+    "INS_gt5bp": {
+      "intended": 1,
+      "injected": 1,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 1,
+      "read_supported_ge2": 1,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 1,
+      "called_exact": 1,
+      "called_sensitive": 1,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "MNV": {
+      "intended": 18,
+      "injected": 18,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 17,
+      "read_supported_ge2": 17,
+      "read_support_rate_of_injected_ge2": 0.94444,
+      "read_support_rate_of_intended_ge2": 0.94444,
+      "called_primary": 16,
+      "called_exact": 1,
+      "called_sensitive": 16,
+      "caller_recall_of_intended": 0.88889,
+      "conditional_detection_given_read_support_ge2": 0.94118,
+      "fn_root_causes_primary": {
+        "zero_alt_reads_in_fastq_stochastic_sampling": 1,
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 1
+      }
+    },
+    "SNV": {
+      "intended": 811,
+      "injected": 811,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 811,
+      "read_supported_ge2": 810,
+      "read_support_rate_of_injected_ge2": 0.99877,
+      "read_support_rate_of_intended_ge2": 0.99877,
+      "called_primary": 780,
+      "called_exact": 780,
+      "called_sensitive": 781,
+      "caller_recall_of_intended": 0.96178,
+      "conditional_detection_given_read_support_ge2": 0.96296,
+      "fn_root_causes_primary": {
+        "caller_missed_despite_ge2_fastq_reads_and_ge4pct_vaf": 22,
+        "single_alt_read_in_fastq": 1,
+        "below_op_a_4pct_threshold_with_fastq_support": 7,
+        "below_op_a_4pct_recovered_at_op_b": 1
+      }
+    },
+    "SV_3to3": {
+      "intended": 6,
+      "injected": 6,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 6,
+      "read_supported_ge2": 6,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 6,
+      "called_exact": 6,
+      "called_sensitive": 6,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "SV_3to5": {
+      "intended": 8,
+      "injected": 8,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 8,
+      "read_supported_ge2": 8,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 8,
+      "called_exact": 8,
+      "called_sensitive": 8,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "SV_5to3": {
+      "intended": 2,
+      "injected": 2,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 2,
+      "read_supported_ge2": 2,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 2,
+      "called_exact": 2,
+      "called_sensitive": 2,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    },
+    "SV_5to5": {
+      "intended": 3,
+      "injected": 3,
+      "injection_rate": 1.0,
+      "read_supported_ge1": 3,
+      "read_supported_ge2": 3,
+      "read_support_rate_of_injected_ge2": 1.0,
+      "read_support_rate_of_intended_ge2": 1.0,
+      "called_primary": 3,
+      "called_exact": 3,
+      "called_sensitive": 3,
+      "caller_recall_of_intended": 1.0,
+      "conditional_detection_given_read_support_ge2": 1.0,
+      "fn_root_causes_primary": {}
+    }
+  },
+  "cna_diploid_homdel_chrX_root_cause": {
+    "total_diploid_homdel_fps": 5304,
+    "chrX_diploid_homdel_fps": 4964,
+    "autosomal_diploid_homdel_fps": 340,
+    "autosomal_homdel_tp": 400,
+    "autosomal_homdel_n": 489,
+    "chrX_homdel_tp": 11,
+    "chrX_homdel_n": 12,
+    "chrX_share_of_diploid_homdel_fps": 0.9359,
+    "autosomal_only_homdel_ppv_approx": 0.54054,
+    "top_15_fp_genes": [
+      [
+        "EIF1AX",
+        345
+      ],
+      [
+        "ARAF",
+        337
+      ],
+      [
+        "AMER1",
+        332
+      ],
+      [
+        "BCOR",
+        322
+      ],
+      [
+        "SH2D1A",
+        319
+      ],
+      [
+        "ATRX",
+        315
+      ],
+      [
+        "RBM10",
+        313
+      ],
+      [
+        "STAG2",
+        305
+      ],
+      [
+        "GATA1",
+        304
+      ],
+      [
+        "MED12",
+        304
+      ],
+      [
+        "AR",
+        300
+      ],
+      [
+        "KDM5C",
+        297
+      ],
+      [
+        "XIAP",
+        296
+      ],
+      [
+        "KDM6A",
+        293
+      ],
+      [
+        "ZRSR2",
+        279
+      ]
+    ]
+  },
+  "hemdel_cn1_loh_semantics_note": "HEMDEL_CN1_LOH simulates depth-level hemizygous copy-number reduction (CN=1) across target exons without heterozygous germline SNP phasing; it is a depth-only CN=1 benchmark and does not provide germline BAF-LOH evidence.",
+  "independent_bam_crosscheck": {
+    "n_pon_aligned": 8,
+    "n_tumor_bams_aligned": 42,
+    "pon_mean_raw_nm_base_error_rate": 0.001195,
+    "bam_support_by_modality": {
+      "SNV": {
+        "n": 432,
+        "bam_ge1": 414,
+        "bam_ge2": 382,
+        "bam_ge2_rate": 0.88426
+      },
+      "INS_1_5bp": {
+        "n": 18,
+        "bam_ge1": 17,
+        "bam_ge2": 13,
+        "bam_ge2_rate": 0.72222
+      },
+      "DEL_gt5bp": {
+        "n": 15,
+        "bam_ge1": 13,
+        "bam_ge2": 13,
+        "bam_ge2_rate": 0.86667
+      },
+      "AMP_CN6": {
+        "n": 161,
+        "bam_ge1": 158,
+        "bam_ge2": 161,
+        "bam_ge2_rate": 1.0
+      },
+      "HOMDEL_CN0": {
+        "n": 79,
+        "bam_ge1": 74,
+        "bam_ge2": 77,
+        "bam_ge2_rate": 0.97468
+      },
+      "MNV": {
+        "n": 15,
+        "bam_ge1": 15,
+        "bam_ge2": 11,
+        "bam_ge2_rate": 0.73333
+      },
+      "DEL_1_5bp": {
+        "n": 41,
+        "bam_ge1": 41,
+        "bam_ge2": 38,
+        "bam_ge2_rate": 0.92683
+      },
+      "SV_all": {
+        "n": 28,
+        "bam_ge1": 28,
+        "bam_ge2": 27,
+        "bam_ge2_rate": 0.96429
+      },
+      "HEMDEL_CN1_LOH": {
+        "n": 9,
+        "bam_ge1": 7,
+        "bam_ge2": 8,
+        "bam_ge2_rate": 0.88889
+      },
+      "INS_gt5bp": {
+        "n": 3,
+        "bam_ge1": 3,
+        "bam_ge2": 3,
+        "bam_ge2_rate": 1.0
+      }
+    },
+    "direct_bam_cna_log2_mae": {
+      "AMP_CN6": 0.03102,
+      "HOMDEL_CN0": 0.05255,
+      "HEMDEL_CN1_LOH": 0.03461
+    },
+    "delly_missed_fusions_bam_evidence": [
+      {
+        "sample_id": "V3_SYN_01632",
+        "fusion": "B2M--TRIM69",
+        "conn_type": "3to5",
+        "junction_af": 0.1055,
+        "bam_split_reads": 5,
+        "bam_discordant_pairs": 5,
+        "bam_union_support": 5,
+        "delly_detected_any": false
+      },
+      {
+        "sample_id": "V3_SYN_02371",
+        "fusion": "CDKN2A--CDKN2A",
+        "conn_type": "3to5",
+        "junction_af": 0.0229,
+        "bam_split_reads": 1,
+        "bam_discordant_pairs": 1,
+        "bam_union_support": 1,
+        "delly_detected_any": false
+      },
+      {
+        "sample_id": "V3_SYN_03107",
+        "fusion": "TERT--ZNF595",
+        "conn_type": "3to3",
+        "junction_af": 0.1093,
+        "bam_split_reads": 10,
+        "bam_discordant_pairs": 13,
+        "bam_union_support": 14,
+        "delly_detected_any": false
+      },
+      {
+        "sample_id": "V3_SYN_09361",
+        "fusion": "TERT--SLC6A3",
+        "conn_type": "3to5",
+        "junction_af": 0.3276,
+        "bam_split_reads": 29,
+        "bam_discordant_pairs": 37,
+        "bam_union_support": 39,
+        "delly_detected_any": false
+      }
+    ],
+    "mnv_non_cis_bam_evidence": [
+      {
+        "sample_id": "V3_SYN_00185",
+        "gene": "TSC2",
+        "chrom": "chr16",
+        "pos": 2071830,
+        "expected_vaf": 0.02371,
+        "bam_depth": 125,
+        "bam_cis_reads": 1
+      },
+      {
+        "sample_id": "V3_SYN_00543",
+        "gene": "INHBA",
+        "chrom": "chr7",
+        "pos": 41700085,
+        "expected_vaf": 0.03169,
+        "bam_depth": 121,
+        "bam_cis_reads": 1
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "gene": "NOTCH2",
+        "chrom": "chr1",
+        "pos": 120069399,
+        "expected_vaf": 0.02212,
+        "bam_depth": 101,
+        "bam_cis_reads": 1
+      },
+      {
+        "sample_id": "V3_SYN_09442",
+        "gene": "XIAP",
+        "chrom": "chrX",
+        "pos": 123888618,
+        "expected_vaf": 0.1179,
+        "bam_depth": 91,
+        "bam_cis_reads": 1
+      }
+    ]
+  },
+  "mnv_non_supported_fastq_cases_in_v3_main": [
+    {
+      "sequencing_sample_id": "V3_SYN_00185",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.05,
+      "target_depth": 120.0,
+      "modality": "MNV",
+      "gene": "TSC2",
+      "chrom": "chr16",
+      "pos": 2071830,
+      "is_de_novo": false,
+      "repeat_ctx": true,
+      "expected_signal": 0.02371,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 104,
+      "fastq_support_reads": 1,
+      "fastq_obs_signal": 0.00962,
+      "read_supported_ge1": true,
+      "read_supported_ge2": false,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "single_alt_read_in_fastq"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_00543",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.0650992085709097,
+      "target_depth": 120.0,
+      "modality": "MNV",
+      "gene": "INHBA",
+      "chrom": "chr7",
+      "pos": 41700085,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.03169,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 91,
+      "fastq_support_reads": 1,
+      "fastq_obs_signal": 0.01099,
+      "read_supported_ge1": true,
+      "read_supported_ge2": false,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "single_alt_read_in_fastq"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_04515",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM3",
+      "purity": 0.05,
+      "target_depth": 120.0,
+      "modality": "MNV",
+      "gene": "NOTCH2",
+      "chrom": "chr1",
+      "pos": 120069399,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.02212,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 82,
+      "fastq_support_reads": 0,
+      "fastq_obs_signal": 0.0,
+      "read_supported_ge1": false,
+      "read_supported_ge2": false,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "zero_alt_reads_in_fastq_stochastic_sampling"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_09442",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.2568179640706241,
+      "target_depth": 120.0,
+      "modality": "MNV",
+      "gene": "XIAP",
+      "chrom": "chrX",
+      "pos": 123888618,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.1179,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 80,
+      "fastq_support_reads": 1,
+      "fastq_obs_signal": 0.0125,
+      "read_supported_ge1": true,
+      "read_supported_ge2": false,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "single_alt_read_in_fastq"
+    }
+  ],
+  "delly_missed_fusions_fastq_evidence_in_v3_main": [
+    {
+      "sequencing_sample_id": "V3_SYN_01632",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.2905469851132952,
+      "target_depth": 120.0,
+      "modality": "SV_3to5",
+      "gene": "B2M--TRIM69",
+      "chrom": "chr15:chr15",
+      "pos": 44711545,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.1055,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 116,
+      "fastq_support_reads": 20,
+      "fastq_obs_signal": 20.0,
+      "read_supported_ge1": true,
+      "read_supported_ge2": true,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "delly_missed_despite_ge2_fastq_junction_reads"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_02371",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.06375822033257,
+      "target_depth": 120.0,
+      "modality": "SV_3to5",
+      "gene": "CDKN2A--CDKN2A",
+      "chrom": "chr9:chr9",
+      "pos": 21968242,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.0229,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 116,
+      "fastq_support_reads": 1,
+      "fastq_obs_signal": 1.0,
+      "read_supported_ge1": true,
+      "read_supported_ge2": false,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "single_junction_read_in_fastq"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_03107",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.2929221033448186,
+      "target_depth": 120.0,
+      "modality": "SV_3to3",
+      "gene": "TERT--ZNF595",
+      "chrom": "chr5:chr4",
+      "pos": 1295008,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.1093,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 116,
+      "fastq_support_reads": 21,
+      "fastq_obs_signal": 21.0,
+      "read_supported_ge1": true,
+      "read_supported_ge2": true,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "delly_missed_despite_ge2_fastq_junction_reads"
+    },
+    {
+      "sequencing_sample_id": "V3_SYN_09361",
+      "cohort": "V3_Main_120x",
+      "panel_id": "IM5",
+      "purity": 0.8222192854216585,
+      "target_depth": 120.0,
+      "modality": "SV_3to5",
+      "gene": "TERT--SLC6A3",
+      "chrom": "chr5:chr5",
+      "pos": 1295230,
+      "is_de_novo": false,
+      "repeat_ctx": false,
+      "expected_signal": 0.3276,
+      "injection_status": "injected",
+      "injection_reason": "ok",
+      "fastq_total_depth": 116,
+      "fastq_support_reads": 63,
+      "fastq_obs_signal": 63.0,
+      "read_supported_ge1": true,
+      "read_supported_ge2": true,
+      "called_primary": false,
+      "called_exact": false,
+      "called_sensitive": false,
+      "fn_root_cause": "delly_missed_despite_ge2_fastq_junction_reads"
+    }
+  ]
+}

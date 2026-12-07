@@ -1,0 +1,283 @@
+{
+  "uniform35": {
+    "exit_code": 0,
+    "wall_seconds": 9.893847307990654,
+    "time_output": "elapsed=7.76 rss_kb=3572\n",
+    "log_tail": ""
+  },
+  "index": {
+    "exit_code": 0,
+    "wall_seconds": 1.2523426029947586,
+    "time_output": "elapsed=1.23 rss_kb=5656\n",
+    "log_tail": ""
+  },
+  "nobaq": {
+    "exit_code": 0,
+    "wall_seconds": 9.585803741996642,
+    "time_output": "elapsed=9.57 rss_kb=250672\n",
+    "log_tail": "INFO [2026-12-06 09:09:07,107]: Using 10 threads with following basic args: lofreq call -B -f /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa --call-indels /tmp/lf_input.bam\n\nINFO [2026-12-06 09:09:07,119]: Adding 32 commands to mp-pool\nNumber of substitution tests performed: 459078\nNumber of indel tests performed: 10\nINFO [2026-12-06 09:09:16,640]: Executing lofreq filter -i /tmp/lofreq2_call_parallel0ayszkqk/concat.vcf.gz -o /tmp/lf_nobaq.vcf --snvqual-thresh 77 --indelqual-thresh 30\n\n",
+    "repeat_for_header_repair": {
+      "exit_code": 0,
+      "wall_seconds": 9.547894887000439,
+      "time_output": "elapsed=9.51 rss_kb=250576\n",
+      "log_tail": "INFO [2026-12-06 09:10:07,216]: Using 10 threads with following basic args: lofreq call -B -f /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa --call-indels /tmp/lf_input.bam\n\nINFO [2026-12-06 09:10:07,228]: Adding 32 commands to mp-pool\nNumber of substitution tests performed: 459078\nNumber of indel tests performed: 10\nINFO [2026-12-06 09:10:16,678]: Executing lofreq filter -i /tmp/lofreq2_call_parallelc9qguv30/concat.vcf.gz -o /tmp/lf_nobaq.vcf --snvqual-thresh 77 --indelqual-thresh 30\n\n",
+      "summary": {
+        "OP_A": {
+          "n_truth": 17,
+          "exact_tp": 15,
+          "exact_recall": 0.8823529411764706,
+          "constituent_inclusive_tp": 17,
+          "constituent_inclusive_recall": 1.0,
+          "fp": 5,
+          "fp_after_constituent_attribution": 0,
+          "precision": 0.75,
+          "constituent_inclusive_precision": 1.0,
+          "mnv_constituent_recovered": 2,
+          "vaf_n": 15,
+          "vaf_pearson_r": 0.5135720287392841,
+          "vaf_mae": 0.026002532382726665,
+          "by_fine_class": {
+            "SNV": {
+              "n_truth": 8,
+              "exact_tp": 8,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 8,
+              "constituent_inclusive_recall": 1.0
+            },
+            "MNV": {
+              "n_truth": 2,
+              "exact_tp": 0,
+              "exact_recall": 0.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "DEL_1_5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "INS_1_5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "INS_gt5bp": {
+              "n_truth": 1,
+              "exact_tp": 1,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 1,
+              "constituent_inclusive_recall": 1.0
+            }
+          }
+        },
+        "OP_B": {
+          "n_truth": 17,
+          "exact_tp": 15,
+          "exact_recall": 0.8823529411764706,
+          "constituent_inclusive_tp": 17,
+          "constituent_inclusive_recall": 1.0,
+          "fp": 5,
+          "fp_after_constituent_attribution": 0,
+          "precision": 0.75,
+          "constituent_inclusive_precision": 1.0,
+          "mnv_constituent_recovered": 2,
+          "vaf_n": 15,
+          "vaf_pearson_r": 0.5135720287392841,
+          "vaf_mae": 0.026002532382726665,
+          "by_fine_class": {
+            "SNV": {
+              "n_truth": 8,
+              "exact_tp": 8,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 8,
+              "constituent_inclusive_recall": 1.0
+            },
+            "MNV": {
+              "n_truth": 2,
+              "exact_tp": 0,
+              "exact_recall": 0.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "DEL_1_5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "INS_1_5bp": {
+              "n_truth": 2,
+              "exact_tp": 2,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 2,
+              "constituent_inclusive_recall": 1.0
+            },
+            "INS_gt5bp": {
+              "n_truth": 1,
+              "exact_tp": 1,
+              "exact_recall": 1.0,
+              "constituent_inclusive_tp": 1,
+              "constituent_inclusive_recall": 1.0
+            }
+          }
+        }
+      },
+      "n_raw_records": 20
+    },
+    "summary": {
+      "OP_A": {
+        "n_truth": 17,
+        "exact_tp": 15,
+        "exact_recall": 0.8823529411764706,
+        "constituent_inclusive_tp": 17,
+        "constituent_inclusive_recall": 1.0,
+        "fp": 5,
+        "fp_after_constituent_attribution": 0,
+        "precision": 0.75,
+        "constituent_inclusive_precision": 1.0,
+        "mnv_constituent_recovered": 2,
+        "vaf_n": 15,
+        "vaf_pearson_r": 0.5135720287392841,
+        "vaf_mae": 0.026002532382726665,
+        "by_fine_class": {
+          "SNV": {
+            "n_truth": 8,
+            "exact_tp": 8,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 8,
+            "constituent_inclusive_recall": 1.0
+          },
+          "MNV": {
+            "n_truth": 2,
+            "exact_tp": 0,
+            "exact_recall": 0.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "DEL_1_5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "DEL_gt5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "INS_1_5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "INS_gt5bp": {
+            "n_truth": 1,
+            "exact_tp": 1,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 1,
+            "constituent_inclusive_recall": 1.0
+          }
+        }
+      },
+      "OP_B": {
+        "n_truth": 17,
+        "exact_tp": 15,
+        "exact_recall": 0.8823529411764706,
+        "constituent_inclusive_tp": 17,
+        "constituent_inclusive_recall": 1.0,
+        "fp": 5,
+        "fp_after_constituent_attribution": 0,
+        "precision": 0.75,
+        "constituent_inclusive_precision": 1.0,
+        "mnv_constituent_recovered": 2,
+        "vaf_n": 15,
+        "vaf_pearson_r": 0.5135720287392841,
+        "vaf_mae": 0.026002532382726665,
+        "by_fine_class": {
+          "SNV": {
+            "n_truth": 8,
+            "exact_tp": 8,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 8,
+            "constituent_inclusive_recall": 1.0
+          },
+          "MNV": {
+            "n_truth": 2,
+            "exact_tp": 0,
+            "exact_recall": 0.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "DEL_1_5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "DEL_gt5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "INS_1_5bp": {
+            "n_truth": 2,
+            "exact_tp": 2,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 2,
+            "constituent_inclusive_recall": 1.0
+          },
+          "INS_gt5bp": {
+            "n_truth": 1,
+            "exact_tp": 1,
+            "exact_recall": 1.0,
+            "constituent_inclusive_tp": 1,
+            "constituent_inclusive_recall": 1.0
+          }
+        }
+      }
+    }
+  },
+  "baq": {
+    "exit_code": 0,
+    "wall_seconds": 19.879759211005876,
+    "time_output": "elapsed=17.69 rss_kb=250640\n",
+    "log_tail": "INFO [2026-12-06 09:09:16,701]: Using 10 threads with following basic args: lofreq call -f /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa --call-indels /tmp/lf_input.bam\n\nINFO [2026-12-06 09:09:16,714]: Adding 32 commands to mp-pool\nNumber of substitution tests performed: 459078\nNumber of indel tests performed: 10\nINFO [2026-12-06 09:09:34,343]: Executing lofreq filter -i /tmp/lofreq2_call_parallelvi0vijvx/concat.vcf.gz -o /tmp/lf_baq.vcf --snvqual-thresh 77 --indelqual-thresh 30\n\n",
+    "scoring_error": "exit 255: [W::bcf_hdr_check_sanity] AF should be declared as Number=A\n[W::bcf_hdr_check_sanity] SB should be declared as Number=4\n[W::vcf_parse] Contig 'chr10' is not defined in the header. (Quick workaround: index the file with tabix.)\n[W::vcf_parse] Missing headers may cause later processing to fail\n[W::vcf_parse] Contig 'chr11' is not defined in the header. (Quick workaround: index the file with tabix.)\n[W::vcf_parse] Missing headers may cause later processing to fail\n[E::vcf_format] Invalid BCF, CONTIG id=0 not present in the header\n[write_norm_record] Error: cannot write to /tmp/lf_score_baq.norm.vcf\n",
+    "repeat_for_header_repair": {
+      "exit_code": 124,
+      "wall_seconds": 18.93054338800721,
+      "time_output": "Command exited with non-zero status 124\nelapsed=16.84 rss_kb=17924\n",
+      "log_tail": "INFO [2026-12-06 09:10:17,065]: Using 10 threads with following basic args: lofreq call -f /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa --call-indels /tmp/lf_input.bam\n\nINFO [2026-12-06 09:10:17,077]: Adding 32 commands to mp-pool\n"
+    }
+  },
+  "elapsed_total": 50.596626181009924,
+  "normalization_header_repair": "bcftools reheader -f hg38.fa.fai before bcftools norm",
+  "operating_point_caveat": "Default call-parallel prefilters SNVs at QUAL 77 and indels at QUAL 30; OP_A/B metrics apply to those emitted calls."
+}

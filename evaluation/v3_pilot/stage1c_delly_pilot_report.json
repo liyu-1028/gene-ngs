@@ -1,0 +1,692 @@
+{
+  "complete": true,
+  "workers": 4,
+  "truth_source": "/home/lyl/research/gene-ngs/data/v3_pilot/isolated_dev",
+  "matching": "Both breakpoints <=50 bp and exact CT, allowing reversed breakends with reversed CT",
+  "samples": [
+    {
+      "sample_id": "PoN_Normal_01",
+      "status": "complete",
+      "events": [],
+      "is_normal": true,
+      "n_calls": 0,
+      "n_pass_calls": 0,
+      "normal_false_positive_calls": 0,
+      "calls": [],
+      "wall_seconds": 1.6420384240045678
+    },
+    {
+      "sample_id": "PoN_Normal_02",
+      "status": "complete",
+      "events": [],
+      "is_normal": true,
+      "n_calls": 0,
+      "n_pass_calls": 0,
+      "normal_false_positive_calls": 0,
+      "calls": [],
+      "wall_seconds": 1.466776557994308
+    },
+    {
+      "sample_id": "PoN_Normal_03",
+      "status": "complete",
+      "events": [],
+      "is_normal": true,
+      "n_calls": 0,
+      "n_pass_calls": 0,
+      "normal_false_positive_calls": 0,
+      "calls": [],
+      "wall_seconds": 1.3523924679902848
+    },
+    {
+      "sample_id": "PoN_Normal_04",
+      "status": "complete",
+      "events": [],
+      "is_normal": true,
+      "n_calls": 0,
+      "n_pass_calls": 0,
+      "normal_false_positive_calls": 0,
+      "calls": [],
+      "wall_seconds": 1.46394054099801
+    },
+    {
+      "sample_id": "V3_Pilot_01",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0001128-T01-IM3",
+            "chrom1": "chr21",
+            "pos1": 38465859,
+            "chrom2": "chr21",
+            "pos2": 41498133,
+            "conn_type": "3to5",
+            "gene1": "ERG",
+            "gene2": "TMPRSS2",
+            "sv_class": "DELETION",
+            "junction_af": 0.135
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0006535-T01-IM5",
+            "chrom1": "chr13",
+            "pos1": 20983544,
+            "chrom2": "chr13",
+            "pos2": 21029252,
+            "conn_type": "5to3",
+            "gene1": "LATS2",
+            "gene2": "LATS2",
+            "sv_class": "DUPLICATION",
+            "junction_af": 0.135
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 2,
+      "n_pass_calls": 2,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr13",
+          "pos1": 20983544,
+          "chrom2": "chr13",
+          "pos2": 21029252,
+          "ct": "5to3",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr21",
+          "pos1": 38465859,
+          "chrom2": "chr21",
+          "pos2": 41498133,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 1.483439189993078
+    },
+    {
+      "sample_id": "V3_Pilot_02",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0007515-T01-IM5",
+            "chrom1": "chr17",
+            "pos1": 16101357,
+            "chrom2": "chr17",
+            "pos2": 35431150,
+            "conn_type": "5to5",
+            "gene1": "NCOR1",
+            "gene2": "SLFN12",
+            "sv_class": "INVERSION",
+            "junction_af": 0.153
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0003408-T01-IM5",
+            "chrom1": "chr22",
+            "pos1": 41162709,
+            "chrom2": "chr7",
+            "pos2": 157597334,
+            "conn_type": "3to3",
+            "gene1": "EP300",
+            "gene2": "PTPRN2",
+            "sv_class": "TRANSLOCATION",
+            "junction_af": 0.153
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 2,
+      "n_pass_calls": 2,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr17",
+          "pos1": 16101357,
+          "chrom2": "chr17",
+          "pos2": 35431150,
+          "ct": "5to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr7",
+          "pos1": 157597333,
+          "chrom2": "chr22",
+          "pos2": 41162710,
+          "ct": "3to3",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 4.189566739005386
+    },
+    {
+      "sample_id": "V3_Pilot_03",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0008431-T01-IM5",
+            "chrom1": "chr21",
+            "pos1": 38498239,
+            "chrom2": "chr21",
+            "pos2": 41500169,
+            "conn_type": "3to5",
+            "gene1": "ERG",
+            "gene2": "TMPRSS2",
+            "sv_class": "DELETION",
+            "junction_af": 0.171
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0004659-T01-IM5",
+            "chrom1": "chr8",
+            "pos1": 89947293,
+            "chrom2": "chr8",
+            "pos2": 89955385,
+            "conn_type": "5to3",
+            "gene1": "NBN",
+            "gene2": "NBN",
+            "sv_class": "DUPLICATION",
+            "junction_af": 0.171
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 2,
+      "n_pass_calls": 2,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr21",
+          "pos1": 38498239,
+          "chrom2": "chr21",
+          "pos2": 41500169,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr8",
+          "pos1": 89947293,
+          "chrom2": "chr8",
+          "pos2": 89955385,
+          "ct": "5to3",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 2.1429601849959
+    },
+    {
+      "sample_id": "V3_Pilot_04",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0010099-T01-IM5",
+            "chrom1": "chr16",
+            "pos1": 68819304,
+            "chrom2": "chr16",
+            "pos2": 81398266,
+            "conn_type": "5to5",
+            "gene1": "CDH1",
+            "gene2": "CMIP",
+            "sv_class": "INVERSION",
+            "junction_af": 0.189
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0009353-T01-IM5",
+            "chrom1": "chr2",
+            "pos1": 29223599,
+            "chrom2": "chr2",
+            "pos2": 42267138,
+            "conn_type": "3to3",
+            "gene1": "ALK",
+            "gene2": "EML4",
+            "sv_class": "INVERSION",
+            "junction_af": 0.189
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 3,
+      "n_pass_calls": 3,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr11",
+          "pos1": 118502786,
+          "chrom2": "chr11",
+          "pos2": 118502822,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr16",
+          "pos1": 68819304,
+          "chrom2": "chr16",
+          "pos2": 81398266,
+          "ct": "5to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr2",
+          "pos1": 29223599,
+          "chrom2": "chr2",
+          "pos2": 42267138,
+          "ct": "3to3",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 5.208114619992557
+    },
+    {
+      "sample_id": "V3_Pilot_05",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0010222-T01-IM5",
+            "chrom1": "chr9",
+            "pos1": 21971040,
+            "chrom2": "chr9",
+            "pos2": 22027268,
+            "conn_type": "3to5",
+            "gene1": "CDKN2A",
+            "gene2": "CDKN2BAS",
+            "sv_class": "DELETION",
+            "junction_af": 0.207
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0001340-T01-IM3",
+            "chrom1": "chr3",
+            "pos1": 71002519,
+            "chrom2": "chr3",
+            "pos2": 71015710,
+            "conn_type": "5to3",
+            "gene1": "FOXP1",
+            "gene2": "FOXP1",
+            "sv_class": "DUPLICATION",
+            "junction_af": 0.207
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 2,
+      "n_pass_calls": 2,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr3",
+          "pos1": 71002516,
+          "chrom2": "chr3",
+          "pos2": 71015707,
+          "ct": "5to3",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr9",
+          "pos1": 21971040,
+          "chrom2": "chr9",
+          "pos2": 22027268,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 15.59123133099638
+    },
+    {
+      "sample_id": "V3_Pilot_06",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0002784-T01-IM3",
+            "chrom1": "chr14",
+            "pos1": 67822963,
+            "chrom2": "chr14",
+            "pos2": 67885958,
+            "conn_type": "5to5",
+            "gene1": "RAD51B",
+            "gene2": "RAD51B",
+            "sv_class": "INVERSION",
+            "junction_af": 0.225
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0006689-T01-IM5",
+            "chrom1": "chr21",
+            "pos1": 38477337,
+            "chrom2": "chr21",
+            "pos2": 41495293,
+            "conn_type": "3to3",
+            "gene1": "ERG",
+            "gene2": "TMPRSS2",
+            "sv_class": "INVERSION",
+            "junction_af": 0.225
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 3,
+      "n_pass_calls": 3,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr12",
+          "pos1": 49047984,
+          "chrom2": "chr12",
+          "pos2": 49048044,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr14",
+          "pos1": 67822963,
+          "chrom2": "chr14",
+          "pos2": 67885958,
+          "ct": "5to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr21",
+          "pos1": 38477337,
+          "chrom2": "chr21",
+          "pos2": 41495293,
+          "ct": "3to3",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 16.34297589599737
+    },
+    {
+      "sample_id": "V3_Pilot_07",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0003216-T01-IM5",
+            "chrom1": "chr6",
+            "pos1": 26115779,
+            "chrom2": "chr6",
+            "pos2": 26158416,
+            "conn_type": "3to5",
+            "gene1": "H2BC4",
+            "gene2": "H2BC5",
+            "sv_class": "DELETION",
+            "junction_af": 0.243
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0012073-T01-IM5",
+            "chrom1": "chr12",
+            "pos1": 45814821,
+            "chrom2": "chr12",
+            "pos2": 45858831,
+            "conn_type": "5to3",
+            "gene1": "ARID2",
+            "gene2": "ARID2",
+            "sv_class": "DUPLICATION",
+            "junction_af": 0.243
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 4,
+      "n_pass_calls": 4,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr1",
+          "pos1": 26779649,
+          "chrom2": "chr1",
+          "pos2": 26779680,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr12",
+          "pos1": 45814821,
+          "chrom2": "chr12",
+          "pos2": 45858831,
+          "ct": "5to3",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr2",
+          "pos1": 214781159,
+          "chrom2": "chr2",
+          "pos2": 214781197,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr6",
+          "pos1": 26115779,
+          "chrom2": "chr6",
+          "pos2": 26158416,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 13.681726998998784
+    },
+    {
+      "sample_id": "V3_Pilot_08",
+      "status": "complete",
+      "events": [
+        {
+          "truth": {
+            "source_sample_id": "P-0009065-T01-IM5",
+            "chrom1": "chr8",
+            "pos1": 143374727,
+            "chrom2": "chr8",
+            "pos2": 144514429,
+            "conn_type": "5to5",
+            "gene1": "RHPN1",
+            "gene2": "RECQL4",
+            "sv_class": "INVERSION",
+            "junction_af": 0.261
+          },
+          "detected": true,
+          "pass_detected": true
+        },
+        {
+          "truth": {
+            "source_sample_id": "P-0010159-T01-IM5",
+            "chrom1": "chrX",
+            "pos1": 47145458,
+            "chrom2": "chr6",
+            "pos2": 78968933,
+            "conn_type": "3to3",
+            "gene1": "RBM10",
+            "gene2": "PHIP",
+            "sv_class": "TRANSLOCATION",
+            "junction_af": 0.261
+          },
+          "detected": true,
+          "pass_detected": true
+        }
+      ],
+      "is_normal": false,
+      "n_calls": 3,
+      "n_pass_calls": 3,
+      "normal_false_positive_calls": null,
+      "calls": [
+        {
+          "chrom1": "chr12",
+          "pos1": 45731288,
+          "chrom2": "chr12",
+          "pos2": 45731323,
+          "ct": "3to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chr8",
+          "pos1": 143374727,
+          "chrom2": "chr8",
+          "pos2": 144514429,
+          "ct": "5to5",
+          "filters": [
+            "PASS"
+          ]
+        },
+        {
+          "chrom1": "chrX",
+          "pos1": 47145458,
+          "chrom2": "chr6",
+          "pos2": 78968933,
+          "ct": "3to3",
+          "filters": [
+            "PASS"
+          ]
+        }
+      ],
+      "wall_seconds": 13.724197762989206
+    }
+  ],
+  "all_calls": {
+    "overall": {
+      "n_truth": 16,
+      "evaluated": 16,
+      "tp": 16,
+      "recall": 1.0
+    },
+    "orientations": {
+      "3to5": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "5to3": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "5to5": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "3to3": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      }
+    }
+  },
+  "pass_only": {
+    "overall": {
+      "n_truth": 16,
+      "evaluated": 16,
+      "tp": 16,
+      "recall": 1.0
+    },
+    "orientations": {
+      "3to5": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "5to3": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "5to5": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      },
+      "3to3": {
+        "n_truth": 4,
+        "evaluated": 4,
+        "tp": 4,
+        "recall": 1.0
+      }
+    }
+  },
+  "normal_all_fp": 0,
+  "normal_pass_fp": 0
+}

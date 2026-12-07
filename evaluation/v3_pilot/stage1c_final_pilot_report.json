@@ -1,0 +1,1710 @@
+{
+  "stage": "Mission1_Stage1c_Finalization",
+  "isolation": {
+    "patient_overlap": 0,
+    "sample_overlap": 0,
+    "files_scanned": 6,
+    "scope": "Materialized copies; raw source remains accessible to this trusted process.",
+    "bam_samples_scanned": 28,
+    "bam_identifier_overlap": 0,
+    "dev_patients": 8268,
+    "dev_samples": 8741,
+    "blind_patients": 2068,
+    "blind_samples": 2204,
+    "pilot_source_provenance": "Finalizer reconstructs truth from isolated_dev and verifies all source IDs."
+  },
+  "pilot_source_ids_verified_against_dev": true,
+  "bam_count": 28,
+  "bam_sha256_before_after_identical": true,
+  "bam_sha256": {
+    "PoN_Normal_01": "16e3b3de09cb59bf2cd701425ab2465e8b5c28340f93f39e83a8d920aaba9a63",
+    "PoN_Normal_02": "66ea4c8ff3fce33390fddc1993437b98883d98d6bee06ec6d57255e3872c9224",
+    "PoN_Normal_03": "fbbf86014246a605d3624489f492d1d56684522ad88b959c315c27e5a27b3f30",
+    "PoN_Normal_04": "a7a9321cdf8cd8d8bde74fc25a2059c251011d1488e9578fcd2c808b4567199e",
+    "V3_Pilot_01": "3985bcb372dcf216bc5a52bf880af48eae49ac0f2edea052e3a51b54b74f2e22",
+    "V3_Pilot_02": "a2a455689725a950de833dd3ee01f412e7b501bfe49f36cbc9fb0107562c494c",
+    "V3_Pilot_03": "3986d376234fd6516c3546acd5d65d37826f6d4e5c710079f51d2b44cbb4b2b8",
+    "V3_Pilot_04": "6438ea0e4b3a069ac158a4188ac2f20c96195f86b479a19d7446abe435d53aad",
+    "V3_Pilot_05": "38dae65a17a7a20bd3154821c1feb4070e3e04c2f3a05a84bb0a31b6273f0e72",
+    "V3_Pilot_06": "12b08eba64d50db4252beaa3c14bfa2521d7767b9421a0672abbca56a48522ae",
+    "V3_Pilot_07": "d405a7b36ca79b21644b82d3f330a57eeea15fd7cf8b7031b770fc89f1886b5d",
+    "V3_Pilot_08": "df3899bffbfdb4daa77cfc84d3f108e32f98c251b82cea297e066cfca99915d5",
+    "RealPaired_01_Direct": "1425d67056690b07425608bf018ed17d9cc8d7780d6a041630dab7f1ecf36015",
+    "RealPaired_01_V3Schema": "8c9bd9f9d997b0217c5a849bd379c537e21d2c0c0989e9272e37ad8edf8cc6de",
+    "RealPaired_02_Direct": "86931d9145f6c4615f7596f0b585e0c609a037929c2c69efa7c835e54950e008",
+    "RealPaired_02_V3Schema": "cb6ba8c43266cc1d94fd3736f51dcc7dda001841977ff481294a72cb54d51b59",
+    "Grid_p10_d030_t1": "4c0617a11a60ad2851ba41939ddfb6d9c052074a63a453c82098b9b81db0e09a",
+    "Grid_p10_d030_t2": "1af9ef25a5fc0147e8d19da2bf2d44f6255667bf720389a0cd82e5a6b460ac76",
+    "Grid_p10_d080_t1": "0a49840773f4dc4cb53fb220baa2d7308da57f149e5505aa1dbbc4df2c6ab2ac",
+    "Grid_p10_d080_t2": "a339b67028391149abab1da6c22bb9cfd116f82d67c619ea16bb66f943391c7f",
+    "Grid_p10_d180_t1": "0c441e32597eedacf377ff135a9b4cb89387bc1fa5b9e3aab112c4de8b0b9266",
+    "Grid_p10_d180_t2": "e81cb7939878779e0755786a4c6b640339868654391794f0891e57adca3444ad",
+    "Grid_p25_d030_t1": "5ac7d9c04b21ad6e93bcbe00dc8e5db45ace0731839b09cc6515de742c5c6f9a",
+    "Grid_p25_d030_t2": "3b712ee7e05b122c8d662cbeffff8b5e718a62261f6ecf2ce509886da32656c4",
+    "Grid_p25_d080_t1": "7f228806d7112ee02b7be1210e64e7297141f7fb200f3f7003f269c21e7f1fd8",
+    "Grid_p25_d080_t2": "abf5677bece1f67e3988ab0cb8d52f80eae308cf9f85bb400359a2d6365867ee",
+    "Grid_p25_d180_t1": "34793747d24df0491f845ef451f30f225e3ebc85c84333b36f3a35bf62d59ebd",
+    "Grid_p25_d180_t2": "846c9eb240dce258976964849b6ec92ea9fe02a794652c572e1ce54aa3d9d162"
+  },
+  "fastq_determinism_md5": {
+    "DetCheck_A": {
+      "DetCheck_RunA.R1.fastq.gz": "d9915d27aa6f48d0caabe93543c554eb",
+      "DetCheck_RunA.R2.fastq.gz": "fb12666a8d86f2bbe4d69473cf4b8c1a"
+    },
+    "DetCheck_B": {
+      "DetCheck_RunA.R1.fastq.gz": "d9915d27aa6f48d0caabe93543c554eb",
+      "DetCheck_RunA.R2.fastq.gz": "fb12666a8d86f2bbe4d69473cf4b8c1a"
+    }
+  },
+  "fastq_bitwise_identical": true,
+  "cnvkit": {
+    "diagnosis": "Original PATH omitted env/bin; Rscript not found during CBS. Corrected PATH includes v3-bio/bin; DNAcopy verified. Checked batch reused existing 4-normal reference.",
+    "by_class": {
+      "AMP_CN6": {
+        "n": 8,
+        "detected": 8,
+        "recall": 1.0,
+        "log2_mae": 0.02004433652939612
+      },
+      "HEMDEL_CN1_CHALLENGE": {
+        "n": 8,
+        "detected": 8,
+        "recall": 1.0,
+        "log2_mae": 0.037039432563612446
+      },
+      "HOMDEL_CN0": {
+        "n": 8,
+        "detected": 8,
+        "recall": 1.0,
+        "log2_mae": 0.07111744578308449
+      }
+    },
+    "diploid_background": {
+      "n": 3248,
+      "false_amp_rate": 0.0024630541871921183,
+      "false_homdel_rate": 0.0,
+      "false_hemdel_rate": 0.0083128078817734
+    },
+    "per_event": [
+      {
+        "sample_id": "V3_Pilot_01",
+        "gene": "ERBB2",
+        "class": "AMP_CN6",
+        "log2": 0.7106790000000001,
+        "expected_log2": 0.6780719051126375,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_01",
+        "gene": "MYC",
+        "class": "HOMDEL_CN0",
+        "log2": -0.4871565,
+        "expected_log2": -0.5145731728297583,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_01",
+        "gene": "EGFR",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.247829,
+        "expected_log2": -0.23446525363702297,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_02",
+        "gene": "EGFR",
+        "class": "AMP_CN6",
+        "log2": 0.740362,
+        "expected_log2": 0.7484612330040356,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_02",
+        "gene": "CCND1",
+        "class": "HOMDEL_CN0",
+        "log2": -0.715304,
+        "expected_log2": -0.5994620704162714,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_02",
+        "gene": "PIK3CA",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.24218,
+        "expected_log2": -0.2688167584278,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_03",
+        "gene": "PIK3CA",
+        "class": "AMP_CN6",
+        "log2": 0.861895,
+        "expected_log2": 0.8155754288625727,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_03",
+        "gene": "CDK4",
+        "class": "HOMDEL_CN0",
+        "log2": -0.650639,
+        "expected_log2": -0.6896598793878495,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_03",
+        "gene": "MDM2",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.295893,
+        "expected_log2": -0.3040061868900999,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_04",
+        "gene": "MDM2",
+        "class": "AMP_CN6",
+        "log2": 0.8703635,
+        "expected_log2": 0.8797057662822882,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_04",
+        "gene": "KRAS",
+        "class": "HOMDEL_CN0",
+        "log2": -0.8048960000000001,
+        "expected_log2": -0.7858751946471524,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_04",
+        "gene": "PTEN",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.37600449999999996,
+        "expected_log2": -0.3400754415976217,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_05",
+        "gene": "PTEN",
+        "class": "AMP_CN6",
+        "log2": 0.911197,
+        "expected_log2": 0.9411063109464316,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_05",
+        "gene": "CDKN2A",
+        "class": "HOMDEL_CN0",
+        "log2": -0.9732435,
+        "expected_log2": -0.888968687611256,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_05",
+        "gene": "RB1",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.36250499999999997,
+        "expected_log2": -0.3770696490798233,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_06",
+        "gene": "RB1",
+        "class": "AMP_CN6",
+        "log2": 1.015075,
+        "expected_log2": 1.0,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_06",
+        "gene": "BRCA2",
+        "class": "HOMDEL_CN0",
+        "log2": -0.957156,
+        "expected_log2": -1.0,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_06",
+        "gene": "SMAD4",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.56098,
+        "expected_log2": -0.4150374992788438,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_07",
+        "gene": "ERBB2",
+        "class": "AMP_CN6",
+        "log2": 1.0549300000000001,
+        "expected_log2": 1.0565835283663676,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_07",
+        "gene": "MYC",
+        "class": "HOMDEL_CN0",
+        "log2": -1.079545,
+        "expected_log2": -1.120294233717712,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_07",
+        "gene": "EGFR",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.434817,
+        "expected_log2": -0.4540316308947075,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_08",
+        "gene": "EGFR",
+        "class": "AMP_CN6",
+        "log2": 1.12838,
+        "expected_log2": 1.1110313123887436,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_08",
+        "gene": "CCND1",
+        "class": "HOMDEL_CN0",
+        "log2": -1.45131,
+        "expected_log2": -1.2515387669959643,
+        "detected": true
+      },
+      {
+        "sample_id": "V3_Pilot_08",
+        "gene": "PIK3CA",
+        "class": "HEMDEL_CN1_CHALLENGE",
+        "log2": -0.52666,
+        "expected_log2": -0.4941090702700427,
+        "detected": true
+      }
+    ]
+  },
+  "delly": {
+    "status": [
+      {
+        "sample_id": "V3_Pilot_01",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_02",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_03",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_04",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_05",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_06",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_07",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      },
+      {
+        "sample_id": "V3_Pilot_08",
+        "exit_code": 127,
+        "error": "/home/lyl/.micromamba/envs/v3-bio/bin/delly: error while loading shared libraries: libboost_iostreams.so.1.85.0: cannot open shared object file: No such file or directory\n"
+      }
+    ],
+    "complete": false,
+    "per_event": [
+      {
+        "source_sample_id": "P-0001128-T01-IM3",
+        "chrom1": "chr21",
+        "pos1": 38465859,
+        "chrom2": "chr21",
+        "pos2": 41498133,
+        "conn_type": "3to5",
+        "gene1": "ERG",
+        "gene2": "TMPRSS2",
+        "sv_class": "DELETION",
+        "junction_af": 0.135,
+        "sample_id": "V3_Pilot_01",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 11,
+        "supplementary_fragments_near_breakpoints": 11
+      },
+      {
+        "source_sample_id": "P-0006535-T01-IM5",
+        "chrom1": "chr13",
+        "pos1": 20983544,
+        "chrom2": "chr13",
+        "pos2": 21029252,
+        "conn_type": "5to3",
+        "gene1": "LATS2",
+        "gene2": "LATS2",
+        "sv_class": "DUPLICATION",
+        "junction_af": 0.135,
+        "sample_id": "V3_Pilot_01",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 25,
+        "supplementary_fragments_near_breakpoints": 25
+      },
+      {
+        "source_sample_id": "P-0007515-T01-IM5",
+        "chrom1": "chr17",
+        "pos1": 16101357,
+        "chrom2": "chr17",
+        "pos2": 35431150,
+        "conn_type": "5to5",
+        "gene1": "NCOR1",
+        "gene2": "SLFN12",
+        "sv_class": "INVERSION",
+        "junction_af": 0.153,
+        "sample_id": "V3_Pilot_02",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 21,
+        "supplementary_fragments_near_breakpoints": 21
+      },
+      {
+        "source_sample_id": "P-0003408-T01-IM5",
+        "chrom1": "chr22",
+        "pos1": 41162709,
+        "chrom2": "chr7",
+        "pos2": 157597334,
+        "conn_type": "3to3",
+        "gene1": "EP300",
+        "gene2": "PTPRN2",
+        "sv_class": "TRANSLOCATION",
+        "junction_af": 0.153,
+        "sample_id": "V3_Pilot_02",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 26,
+        "supplementary_fragments_near_breakpoints": 26
+      },
+      {
+        "source_sample_id": "P-0008431-T01-IM5",
+        "chrom1": "chr21",
+        "pos1": 38498239,
+        "chrom2": "chr21",
+        "pos2": 41500169,
+        "conn_type": "3to5",
+        "gene1": "ERG",
+        "gene2": "TMPRSS2",
+        "sv_class": "DELETION",
+        "junction_af": 0.171,
+        "sample_id": "V3_Pilot_03",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 29,
+        "supplementary_fragments_near_breakpoints": 29
+      },
+      {
+        "source_sample_id": "P-0004659-T01-IM5",
+        "chrom1": "chr8",
+        "pos1": 89947293,
+        "chrom2": "chr8",
+        "pos2": 89955385,
+        "conn_type": "5to3",
+        "gene1": "NBN",
+        "gene2": "NBN",
+        "sv_class": "DUPLICATION",
+        "junction_af": 0.171,
+        "sample_id": "V3_Pilot_03",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 25,
+        "supplementary_fragments_near_breakpoints": 25
+      },
+      {
+        "source_sample_id": "P-0010099-T01-IM5",
+        "chrom1": "chr16",
+        "pos1": 68819304,
+        "chrom2": "chr16",
+        "pos2": 81398266,
+        "conn_type": "5to5",
+        "gene1": "CDH1",
+        "gene2": "CMIP",
+        "sv_class": "INVERSION",
+        "junction_af": 0.189,
+        "sample_id": "V3_Pilot_04",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 30,
+        "supplementary_fragments_near_breakpoints": 30
+      },
+      {
+        "source_sample_id": "P-0009353-T01-IM5",
+        "chrom1": "chr2",
+        "pos1": 29223599,
+        "chrom2": "chr2",
+        "pos2": 42267138,
+        "conn_type": "3to3",
+        "gene1": "ALK",
+        "gene2": "EML4",
+        "sv_class": "INVERSION",
+        "junction_af": 0.189,
+        "sample_id": "V3_Pilot_04",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 28,
+        "supplementary_fragments_near_breakpoints": 28
+      },
+      {
+        "source_sample_id": "P-0010222-T01-IM5",
+        "chrom1": "chr9",
+        "pos1": 21971040,
+        "chrom2": "chr9",
+        "pos2": 22027268,
+        "conn_type": "3to5",
+        "gene1": "CDKN2A",
+        "gene2": "CDKN2BAS",
+        "sv_class": "DELETION",
+        "junction_af": 0.207,
+        "sample_id": "V3_Pilot_05",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 30,
+        "supplementary_fragments_near_breakpoints": 30
+      },
+      {
+        "source_sample_id": "P-0001340-T01-IM3",
+        "chrom1": "chr3",
+        "pos1": 71002519,
+        "chrom2": "chr3",
+        "pos2": 71015710,
+        "conn_type": "5to3",
+        "gene1": "FOXP1",
+        "gene2": "FOXP1",
+        "sv_class": "DUPLICATION",
+        "junction_af": 0.207,
+        "sample_id": "V3_Pilot_05",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 36,
+        "supplementary_fragments_near_breakpoints": 36
+      },
+      {
+        "source_sample_id": "P-0002784-T01-IM3",
+        "chrom1": "chr14",
+        "pos1": 67822963,
+        "chrom2": "chr14",
+        "pos2": 67885958,
+        "conn_type": "5to5",
+        "gene1": "RAD51B",
+        "gene2": "RAD51B",
+        "sv_class": "INVERSION",
+        "junction_af": 0.225,
+        "sample_id": "V3_Pilot_06",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 48,
+        "supplementary_fragments_near_breakpoints": 48
+      },
+      {
+        "source_sample_id": "P-0006689-T01-IM5",
+        "chrom1": "chr21",
+        "pos1": 38477337,
+        "chrom2": "chr21",
+        "pos2": 41495293,
+        "conn_type": "3to3",
+        "gene1": "ERG",
+        "gene2": "TMPRSS2",
+        "sv_class": "INVERSION",
+        "junction_af": 0.225,
+        "sample_id": "V3_Pilot_06",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 25,
+        "supplementary_fragments_near_breakpoints": 25
+      },
+      {
+        "source_sample_id": "P-0003216-T01-IM5",
+        "chrom1": "chr6",
+        "pos1": 26115779,
+        "chrom2": "chr6",
+        "pos2": 26158416,
+        "conn_type": "3to5",
+        "gene1": "H2BC4",
+        "gene2": "H2BC5",
+        "sv_class": "DELETION",
+        "junction_af": 0.243,
+        "sample_id": "V3_Pilot_07",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 21,
+        "supplementary_fragments_near_breakpoints": 21
+      },
+      {
+        "source_sample_id": "P-0012073-T01-IM5",
+        "chrom1": "chr12",
+        "pos1": 45814821,
+        "chrom2": "chr12",
+        "pos2": 45858831,
+        "conn_type": "5to3",
+        "gene1": "ARID2",
+        "gene2": "ARID2",
+        "sv_class": "DUPLICATION",
+        "junction_af": 0.243,
+        "sample_id": "V3_Pilot_07",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 34,
+        "supplementary_fragments_near_breakpoints": 34
+      },
+      {
+        "source_sample_id": "P-0009065-T01-IM5",
+        "chrom1": "chr8",
+        "pos1": 143374727,
+        "chrom2": "chr8",
+        "pos2": 144514429,
+        "conn_type": "5to5",
+        "gene1": "RHPN1",
+        "gene2": "RECQL4",
+        "sv_class": "INVERSION",
+        "junction_af": 0.261,
+        "sample_id": "V3_Pilot_08",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 43,
+        "supplementary_fragments_near_breakpoints": 43
+      },
+      {
+        "source_sample_id": "P-0010159-T01-IM5",
+        "chrom1": "chrX",
+        "pos1": 47145458,
+        "chrom2": "chr6",
+        "pos2": 78968933,
+        "conn_type": "3to3",
+        "gene1": "RBM10",
+        "gene2": "PHIP",
+        "sv_class": "TRANSLOCATION",
+        "junction_af": 0.261,
+        "sample_id": "V3_Pilot_08",
+        "delly_detected": null,
+        "sa_junction_support_fragments": 34,
+        "supplementary_fragments_near_breakpoints": 34
+      }
+    ],
+    "support_caveat": "SA partner alignments within 500bp support junction proximity, not exact breakpoint or orientation correctness. Failed caller yields null detection."
+  },
+  "operating_points": {
+    "A": {
+      "thresholds": {
+        "qual": 20,
+        "ao": 3,
+        "vaf": 0.04
+      },
+      "groups": {
+        "Normal_PoN": {
+          "n_truth": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": null,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 4,
+          "fpr_per_mb": 0.0
+        },
+        "V3_Main_120x": {
+          "n_truth": 136,
+          "tp": 69,
+          "fp": 0,
+          "recall": 0.5073529411764706,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.5985473403232471,
+          "vaf_spearman_rho": 0.6025122241740952,
+          "vaf_mae_detected": 0.029066357115046623,
+          "n_samples": 8,
+          "by_subclass": {
+            "DEL_1_5bp": {
+              "n_truth": 16,
+              "tp": 11,
+              "fp": 0,
+              "recall": 0.6875,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.4853200240354771,
+              "vaf_spearman_rho": 0.3727272727272728,
+              "vaf_mae_detected": 0.029704807029587263
+            },
+            "DEL_gt5bp": {
+              "n_truth": 16,
+              "tp": 5,
+              "fp": 0,
+              "recall": 0.3125,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.8730954018457543,
+              "vaf_spearman_rho": 0.9999999999999999,
+              "vaf_mae_detected": 0.012181302482957656
+            },
+            "INS_1_5bp": {
+              "n_truth": 16,
+              "tp": 8,
+              "fp": 0,
+              "recall": 0.5,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.9563681847046176,
+              "vaf_spearman_rho": 0.9761904761904763,
+              "vaf_mae_detected": 0.009885500068201901
+            },
+            "INS_gt5bp": {
+              "n_truth": 8,
+              "tp": 2,
+              "fp": 0,
+              "recall": 0.25,
+              "precision": 1.0,
+              "vaf_pearson_r": null,
+              "vaf_spearman_rho": null,
+              "vaf_mae_detected": 0.024732491877842752
+            },
+            "MNV": {
+              "n_truth": 16,
+              "tp": 10,
+              "fp": 0,
+              "recall": 0.625,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.4125467692376549,
+              "vaf_spearman_rho": 0.406060606060606,
+              "vaf_mae_detected": 0.03391444532647587
+            },
+            "SNV": {
+              "n_truth": 64,
+              "tp": 33,
+              "fp": 0,
+              "recall": 0.515625,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.6023099383776299,
+              "vaf_spearman_rho": 0.6068712391634833,
+              "vaf_mae_detected": 0.034855327685815424
+            }
+          }
+        },
+        "RealPaired_Direct": {
+          "n_truth": 157,
+          "tp": 133,
+          "fp": 0,
+          "recall": 0.8471337579617835,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.8714560995538567,
+          "vaf_spearman_rho": 0.7586892011126435,
+          "vaf_mae_detected": 0.03696180948534037,
+          "n_samples": 2
+        },
+        "RealPaired_V3Schema": {
+          "n_truth": 157,
+          "tp": 134,
+          "fp": 0,
+          "recall": 0.8535031847133758,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.8577339448928624,
+          "vaf_spearman_rho": 0.7850864669500274,
+          "vaf_mae_detected": 0.035932617080104104,
+          "n_samples": 2
+        },
+        "StressGrid_p0.10_d30x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.10_d80x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.10_d180x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d30x": {
+          "n_truth": 50,
+          "tp": 7,
+          "fp": 0,
+          "recall": 0.14,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.12069891874790896,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 7,
+              "recall": 0.175,
+              "wilson_95ci": [
+                0.0874541374603592,
+                0.31949990331787714
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.15,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.1545480957649856,
+                  0.1975260546267921
+                ],
+                "width": 0.0429779588618065
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.12860515066273331,
+                  0.23364431148248993
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d80x": {
+          "n_truth": 50,
+          "tp": 7,
+          "fp": 0,
+          "recall": 0.14,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.06355928334056248,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 6,
+              "recall": 0.15,
+              "wilson_95ci": [
+                0.07061187717320358,
+                0.2907232436648971
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.1,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.13091536681882934,
+                  0.1713183336030851
+                ],
+                "width": 0.040402966784255756
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.10713593562241995,
+                  0.20605579284166659
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 1,
+              "recall": 0.1,
+              "wilson_95ci": [
+                0.017876213095072896,
+                0.4041500267952385
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  0.07094791459501532,
+                  0.1391664623846215
+                ],
+                "width": 0.06821854778960618
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  0.04347576493189041,
+                  0.21360231437479654
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d180x": {
+          "n_truth": 50,
+          "tp": 5,
+          "fp": 0,
+          "recall": 0.1,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.047444685975904746,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 5,
+              "recall": 0.125,
+              "wilson_95ci": [
+                0.05459500250945401,
+                0.261121198388511
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.05,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.10747637942486975,
+                  0.14491687102718143
+                ],
+                "width": 0.03744049160231168
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.08611974475712644,
+                  0.17801425002582347
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        }
+      },
+      "paired_equivalence": {
+        "n_paired_variants": 157,
+        "mean_absolute_vaf_error_difference": 0.0023961144765370685,
+        "tost_margin": 0.01,
+        "tost_p_lower": 0.003570873941243604,
+        "tost_p_upper": 0.04824245040466386,
+        "tost_p": 0.04824245040466386,
+        "equivalent_at_alpha_0_05": true,
+        "difference_90ci": [
+          -0.005128001324818089,
+          0.009920230277892227
+        ],
+        "detection_discordance_count": 11,
+        "exact_observed_vaf_discordance_count": 139,
+        "caveat": "Only two biological pairs; variant-level TOST assumes independent differences. Missed calls use VAF=0. Routes used different sequencing seeds; equivalence is not schema-only evidence."
+      }
+    },
+    "B": {
+      "thresholds": {
+        "qual": 15,
+        "ao": 2,
+        "vaf": 0.02
+      },
+      "groups": {
+        "Normal_PoN": {
+          "n_truth": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": null,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 4,
+          "fpr_per_mb": 0.0
+        },
+        "V3_Main_120x": {
+          "n_truth": 136,
+          "tp": 74,
+          "fp": 0,
+          "recall": 0.5441176470588235,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.6223697477032676,
+          "vaf_spearman_rho": 0.6263061671607365,
+          "vaf_mae_detected": 0.02829310211989778,
+          "n_samples": 8,
+          "by_subclass": {
+            "DEL_1_5bp": {
+              "n_truth": 16,
+              "tp": 12,
+              "fp": 0,
+              "recall": 0.75,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.5675608578195703,
+              "vaf_spearman_rho": 0.5174825174825175,
+              "vaf_mae_detected": 0.028414406443788325
+            },
+            "DEL_gt5bp": {
+              "n_truth": 16,
+              "tp": 6,
+              "fp": 0,
+              "recall": 0.375,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.9188046681831347,
+              "vaf_spearman_rho": 1.0,
+              "vaf_mae_detected": 0.011938393094772404
+            },
+            "INS_1_5bp": {
+              "n_truth": 16,
+              "tp": 10,
+              "fp": 0,
+              "recall": 0.625,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.9527847219401022,
+              "vaf_spearman_rho": 0.9393939393939393,
+              "vaf_mae_detected": 0.010198006115167583
+            },
+            "INS_gt5bp": {
+              "n_truth": 8,
+              "tp": 2,
+              "fp": 0,
+              "recall": 0.25,
+              "precision": 1.0,
+              "vaf_pearson_r": null,
+              "vaf_spearman_rho": null,
+              "vaf_mae_detected": 0.024732491877842752
+            },
+            "MNV": {
+              "n_truth": 16,
+              "tp": 10,
+              "fp": 0,
+              "recall": 0.625,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.4125467692376549,
+              "vaf_spearman_rho": 0.406060606060606,
+              "vaf_mae_detected": 0.03391444532647587
+            },
+            "SNV": {
+              "n_truth": 64,
+              "tp": 34,
+              "fp": 0,
+              "recall": 0.53125,
+              "precision": 1.0,
+              "vaf_pearson_r": 0.5949420882444467,
+              "vaf_spearman_rho": 0.595643910509291,
+              "vaf_mae_detected": 0.035014612435477085
+            }
+          }
+        },
+        "RealPaired_Direct": {
+          "n_truth": 157,
+          "tp": 133,
+          "fp": 0,
+          "recall": 0.8471337579617835,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.8714560995538567,
+          "vaf_spearman_rho": 0.7586892011126435,
+          "vaf_mae_detected": 0.03696180948534037,
+          "n_samples": 2
+        },
+        "RealPaired_V3Schema": {
+          "n_truth": 157,
+          "tp": 134,
+          "fp": 0,
+          "recall": 0.8535031847133758,
+          "precision": 1.0,
+          "vaf_pearson_r": 0.8577339448928624,
+          "vaf_spearman_rho": 0.7850864669500274,
+          "vaf_mae_detected": 0.035932617080104104,
+          "n_samples": 2
+        },
+        "StressGrid_p0.10_d30x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.10_d80x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.10_d180x": {
+          "n_truth": 50,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "precision": null,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": null,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.08762160119728664
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  2.168404344971009e-19,
+                  0.003191000602734924
+                ],
+                "width": 0.003191000602734924
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  1.734723475976807e-18,
+                  0.018845326377266575
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d30x": {
+          "n_truth": 50,
+          "tp": 9,
+          "fp": 0,
+          "recall": 0.18,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.11301273927306497,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 9,
+              "recall": 0.225,
+              "wilson_95ci": [
+                0.12316091323540743,
+                0.37503096742310027
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.2,
+                0.25
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.20227242443479926,
+                  0.24948262589670495
+                ],
+                "width": 0.04721020146190569
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.17262369715089126,
+                  0.2877412323566053
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d80x": {
+          "n_truth": 50,
+          "tp": 9,
+          "fp": 0,
+          "recall": 0.18,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.0593876997731391,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 8,
+              "recall": 0.2,
+              "wilson_95ci": [
+                0.10499989725437704,
+                0.347573063463995
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.15,
+                0.25
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.1783414535224752,
+                  0.22357314683916574
+                ],
+                "width": 0.045231693316690524
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.15045200926098115,
+                  0.2608551865653788
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 1,
+              "recall": 0.1,
+              "wilson_95ci": [
+                0.017876213095072896,
+                0.4041500267952385
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  0.07094791459501532,
+                  0.1391664623846215
+                ],
+                "width": 0.06821854778960618
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  0.04347576493189041,
+                  0.21360231437479654
+                ]
+              }
+            }
+          }
+        },
+        "StressGrid_p0.25_d180x": {
+          "n_truth": 50,
+          "tp": 5,
+          "fp": 0,
+          "recall": 0.1,
+          "precision": 1.0,
+          "vaf_pearson_r": null,
+          "vaf_spearman_rho": null,
+          "vaf_mae_detected": 0.047444685975904746,
+          "n_samples": 2,
+          "uncertainty": {
+            "SNV": {
+              "n": 40,
+              "detected": 5,
+              "recall": 0.125,
+              "wilson_95ci": [
+                0.05459500250945401,
+                0.261121198388511
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.05,
+                0.2
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 1200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.10747637942486975,
+                  0.14491687102718143
+                ],
+                "width": 0.03744049160231168
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 200,
+                "wilson_95ci_at_pilot_rate": [
+                  0.08611974475712644,
+                  0.17801425002582347
+                ]
+              }
+            },
+            "Indel": {
+              "n": 10,
+              "detected": 0,
+              "recall": 0.0,
+              "wilson_95ci": [
+                0.0,
+                0.2775327998628892
+              ],
+              "sample_cluster_bootstrap_95ci": [
+                0.0,
+                0.0
+              ],
+              "n_clusters": 2,
+              "projection_60_samples_per_cell": {
+                "n_variants": 300,
+                "wilson_95ci_at_pilot_rate": [
+                  8.673617379884035e-19,
+                  0.012642971224546034
+                ],
+                "width": 0.012642971224546034
+              },
+              "projection_10_samples_per_cell_60_total": {
+                "n_variants": 50,
+                "wilson_95ci_at_pilot_rate": [
+                  6.938893903907228e-18,
+                  0.07134759913335872
+                ]
+              }
+            }
+          }
+        }
+      },
+      "paired_equivalence": {
+        "n_paired_variants": 157,
+        "mean_absolute_vaf_error_difference": 0.0023961144765370685,
+        "tost_margin": 0.01,
+        "tost_p_lower": 0.003570873941243604,
+        "tost_p_upper": 0.04824245040466386,
+        "tost_p": 0.04824245040466386,
+        "equivalent_at_alpha_0_05": true,
+        "difference_90ci": [
+          -0.005128001324818089,
+          0.009920230277892227
+        ],
+        "detection_discordance_count": 11,
+        "exact_observed_vaf_discordance_count": 139,
+        "caveat": "Only two biological pairs; variant-level TOST assumes independent differences. Missed calls use VAF=0. Routes used different sequencing seeds; equivalence is not schema-only evidence."
+      }
+    }
+  },
+  "method_notes": [
+    "Precision uses truth-event TP and unmatched call-record FP; MNV components are matched only if all differing bases are called. VAF metrics are conditional on detection.",
+    "Wilson intervals use the exact Wilson score formula, not exact-coverage Clopper-Pearson intervals. Bootstrap has 10000 sample-cluster replicates; only two pilot samples per grid cell.",
+    "Projection explicitly gives 60 samples per cell and 60 total over six measured cells. 540 FASTQs implies 270 paired-end libraries; its mapping to 60 samples was not specified, so no unique 540-FASTQ design is inferred."
+  ]
+}

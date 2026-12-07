@@ -1,5 +1,6 @@
 # Data (never commit patient-derived or bulk synthetic data)
 data/
+cache/
 *.csv
 *.tsv
 *.fastq
@@ -11,11 +12,14 @@ data/
 *.pbe.gz
 *.qm.gz
 
-# Secrets
+# Secrets & local agent/cloud configs
 .env
 *.token
+.agents/
+.aws/
+.codex/
 
-# Runtime artifacts
+# Runtime & OS artifacts
 *.log
 logs/
 out/
@@ -23,3 +27,5 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .venv/
+.DS_Store
+*:Zone.Identifier

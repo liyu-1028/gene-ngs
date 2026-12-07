@@ -1,0 +1,33 @@
+{
+  "delly": {
+    "exit_code": 1,
+    "timing": "Command exited with non-zero status 1\nelapsed=0.00 rss_kb=6088",
+    "log_tail": "Unrecognized command call\n"
+  },
+  "dindel": {
+    "exit_code": 124,
+    "timing": "Command exited with non-zero status 124\nelapsed=12.04 rss_kb=1219200",
+    "log_tail": ""
+  },
+  "uniform": {
+    "exit_code": 0,
+    "timing": "elapsed=6.95 rss_kb=3788",
+    "log_tail": ""
+  },
+  "original_call": {
+    "exit_code": 124,
+    "timing": "Command exited with non-zero status 124\nelapsed=2.13 rss_kb=492264",
+    "log_tail": ""
+  },
+  "uniform_index": {
+    "exit_code": 0,
+    "timing": "elapsed=0.51 rss_kb=5632",
+    "log_tail": ""
+  },
+  "uniform_call": {
+    "exit_code": 124,
+    "timing": "Command exited with non-zero status 124\nelapsed=4.01 rss_kb=492608",
+    "log_tail": ""
+  },
+  "total_elapsed": 29.15
+}

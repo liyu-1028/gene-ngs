@@ -1,0 +1,429 @@
+{
+  "patch": "Patch_5_Three_Space_Generator_Memorization_Audit",
+  "framing": "Generator Memorization & Generalization Audit ONLY \u2014 NOT formal privacy or differential privacy certification (source MSK-IMPACT 2017 is already public ODbL).",
+  "positive_control_verified_all_3_spaces": true,
+  "v3_max_dcr_mia_across_all_spaces_and_metrics": 0.5172140251283432,
+  "boot_min_dcr_mia_across_all_spaces_and_metrics": 0.7195006792387499,
+  "arms": {
+    "V2_Decoupled": {
+      "S1_Full_1640_Somatic": {
+        "dim": 1640,
+        "manhattan": {
+          "dcr_mia_auroc": 0.6788383970244736,
+          "nndr_mia_auroc": 0.6917479472748773,
+          "train_dcr_p05_p50": [
+            0.0,
+            2.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "train_nndr_p50": 0.800000011920929,
+          "val_nndr_p50": 1.0
+        },
+        "jaccard": {
+          "dcr_mia_auroc": 0.7963132274940209,
+          "nndr_mia_auroc": 0.7253792707223665,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.307692289352417
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.6666666269302368
+          ],
+          "train_nndr_p50": 0.7619046866893768,
+          "val_nndr_p50": 0.9807692170143127
+        },
+        "equal_n_exact_match_train": 0.03054141601110597,
+        "equal_n_exact_match_val": 0.002776492364645997,
+        "equal_n_exact_match_delta": 0.027764923646459973
+      },
+      "S2_Joint_Clinical_Somatic": {
+        "dim": 1964,
+        "weighted_euclidean": {
+          "dcr_mia_auroc": 0.5279572016759676,
+          "nndr_mia_auroc": 0.5773537402808824,
+          "train_dcr_p05_p50": [
+            1.8177969455718994,
+            3.041454553604126
+          ],
+          "val_dcr_p05_p50": [
+            1.8288697719573974,
+            3.080321788787842
+          ],
+          "train_nndr_p50": 0.94760861992836,
+          "val_nndr_p50": 0.964789628982544
+        }
+      },
+      "S3_Dense_Driver_Burden": {
+        "dim": 64,
+        "standardized_euclidean": {
+          "dcr_mia_auroc": 0.521923948994964,
+          "nndr_mia_auroc": 0.5438270600899415,
+          "train_dcr_p05_p50": [
+            0.0013810679083690047,
+            2.906810998916626
+          ],
+          "val_dcr_p05_p50": [
+            0.0013810679083690047,
+            3.0577306747436523
+          ],
+          "train_nndr_p50": 0.8421952128410339,
+          "val_nndr_p50": 0.8840476870536804
+        },
+        "cosine": {
+          "dcr_mia_auroc": 0.5505949796367993,
+          "nndr_mia_auroc": 0.5396757106177652,
+          "train_dcr_p05_p50": [
+            1.1920928955078125e-07,
+            0.08393055200576782
+          ],
+          "val_dcr_p05_p50": [
+            5.960464477539063e-08,
+            0.10216039419174194
+          ],
+          "train_nndr_p50": 0.7116957902908325,
+          "val_nndr_p50": 0.7737962007522583
+        }
+      }
+    },
+    "W0_Pure_CondIndep": {
+      "S1_Full_1640_Somatic": {
+        "dim": 1640,
+        "manhattan": {
+          "dcr_mia_auroc": 0.4941197680116944,
+          "nndr_mia_auroc": 0.5054079411596344,
+          "train_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "jaccard": {
+          "dcr_mia_auroc": 0.5037724976020708,
+          "nndr_mia_auroc": 0.5052232273125182,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.6666666269302368
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.6666666269302368
+          ],
+          "train_nndr_p50": 0.9779411554336548,
+          "val_nndr_p50": 0.9790210127830505
+        },
+        "equal_n_exact_match_train": 0.0017109970446414684,
+        "equal_n_exact_match_val": 0.001244361487011977,
+        "equal_n_exact_match_delta": 0.0004666355576294914
+      },
+      "S2_Joint_Clinical_Somatic": {
+        "dim": 1964,
+        "weighted_euclidean": {
+          "dcr_mia_auroc": 0.5040866717022016,
+          "nndr_mia_auroc": 0.5192981990748949,
+          "train_dcr_p05_p50": [
+            1.4417885839939117,
+            2.939322590827942
+          ],
+          "val_dcr_p05_p50": [
+            1.4242990255355834,
+            2.994814157485962
+          ],
+          "train_nndr_p50": 0.9655768573284149,
+          "val_nndr_p50": 0.9677678346633911
+        }
+      },
+      "S3_Dense_Driver_Burden": {
+        "dim": 64,
+        "standardized_euclidean": {
+          "dcr_mia_auroc": 0.4924983211005203,
+          "nndr_mia_auroc": 0.5124207147574218,
+          "train_dcr_p05_p50": [
+            0.0,
+            2.290805459022522
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            2.2109971046447754
+          ],
+          "train_nndr_p50": 0.9073048830032349,
+          "val_nndr_p50": 0.9169297814369202
+        },
+        "cosine": {
+          "dcr_mia_auroc": 0.5000281678145545,
+          "nndr_mia_auroc": 0.5133246677454439,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.059477657079696655
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.061749041080474854
+          ],
+          "train_nndr_p50": 0.8101643323898315,
+          "val_nndr_p50": 0.8269874453544617
+        }
+      }
+    },
+    "Burden_Only_NoPathway": {
+      "S1_Full_1640_Somatic": {
+        "dim": 1640,
+        "manhattan": {
+          "dcr_mia_auroc": 0.4947438229762804,
+          "nndr_mia_auroc": 0.5077011572887973,
+          "train_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "jaccard": {
+          "dcr_mia_auroc": 0.507969536875055,
+          "nndr_mia_auroc": 0.5081110391305744,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.6363636255264282
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.6666666269302368
+          ],
+          "train_nndr_p50": 0.9795917868614197,
+          "val_nndr_p50": 0.9818181991577148
+        },
+        "equal_n_exact_match_train": 0.007629789351467905,
+        "equal_n_exact_match_val": 0.007961519323270858,
+        "equal_n_exact_match_delta": -0.00033172997180295344
+      },
+      "S2_Joint_Clinical_Somatic": {
+        "dim": 1964,
+        "weighted_euclidean": {
+          "dcr_mia_auroc": 0.5025999905060154,
+          "nndr_mia_auroc": 0.5187660472772508,
+          "train_dcr_p05_p50": [
+            1.1030258238315582,
+            2.638762950897217
+          ],
+          "val_dcr_p05_p50": [
+            1.069761872291565,
+            2.676438808441162
+          ],
+          "train_nndr_p50": 0.9614087641239166,
+          "val_nndr_p50": 0.9651737809181213
+        }
+      },
+      "S3_Dense_Driver_Burden": {
+        "dim": 64,
+        "standardized_euclidean": {
+          "dcr_mia_auroc": 0.48579853485479085,
+          "nndr_mia_auroc": 0.5099700799868201,
+          "train_dcr_p05_p50": [
+            0.0,
+            2.1598122119903564
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            2.0543031692504883
+          ],
+          "train_nndr_p50": 0.9239264130592346,
+          "val_nndr_p50": 0.9342384338378906
+        },
+        "cosine": {
+          "dcr_mia_auroc": 0.49059188013006766,
+          "nndr_mia_auroc": 0.5074811551386889,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.05126011371612549
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.04516702890396118
+          ],
+          "train_nndr_p50": 0.8472223579883575,
+          "val_nndr_p50": 0.8611651062965393
+        }
+      }
+    },
+    "Stratified_Bootstrap": {
+      "S1_Full_1640_Somatic": {
+        "dim": 1640,
+        "manhattan": {
+          "dcr_mia_auroc": 0.7761628036853415,
+          "nndr_mia_auroc": 0.6312259596254344,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "jaccard": {
+          "dcr_mia_auroc": 0.7780620892630015,
+          "nndr_mia_auroc": 0.6000564752465294,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.6000000238418579
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "equal_n_exact_match_train": 0.35653679653679654,
+        "equal_n_exact_match_val": 0.026493506493506493,
+        "equal_n_exact_match_delta": 0.33004329004329
+      },
+      "S2_Joint_Clinical_Somatic": {
+        "dim": 1964,
+        "weighted_euclidean": {
+          "dcr_mia_auroc": 0.8126911187962744,
+          "nndr_mia_auroc": 0.6142760208476733,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.0
+          ],
+          "val_dcr_p05_p50": [
+            1.0,
+            2.611837863922119
+          ],
+          "train_nndr_p50": 0.9753336906433105,
+          "val_nndr_p50": 0.9968939423561096
+        }
+      },
+      "S3_Dense_Driver_Burden": {
+        "dim": 64,
+        "standardized_euclidean": {
+          "dcr_mia_auroc": 0.7195006792387499,
+          "nndr_mia_auroc": 0.5587047273062354,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.0027621358167380095
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            2.028547525405884
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "cosine": {
+          "dcr_mia_auroc": 0.7387277781423345,
+          "nndr_mia_auroc": 0.5575518015533834,
+          "train_dcr_p05_p50": [
+            0.0,
+            5.960464477539063e-08
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.0451430082321167
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        }
+      }
+    },
+    "V3_Full_Latent": {
+      "S1_Full_1640_Somatic": {
+        "dim": 1640,
+        "manhattan": {
+          "dcr_mia_auroc": 0.4951851187376351,
+          "nndr_mia_auroc": 0.5020650812643195,
+          "train_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            4.0
+          ],
+          "train_nndr_p50": 1.0,
+          "val_nndr_p50": 1.0
+        },
+        "jaccard": {
+          "dcr_mia_auroc": 0.5172140251283432,
+          "nndr_mia_auroc": 0.5059198135269733,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.6000000238418579
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.625
+          ],
+          "train_nndr_p50": 0.9811930358409882,
+          "val_nndr_p50": 0.9834961891174316
+        },
+        "equal_n_exact_match_train": 0.011195846178809022,
+        "equal_n_exact_match_val": 0.012493915300989778,
+        "equal_n_exact_match_delta": -0.0012980691221807557
+      },
+      "S2_Joint_Clinical_Somatic": {
+        "dim": 1964,
+        "weighted_euclidean": {
+          "dcr_mia_auroc": 0.5025720321175914,
+          "nndr_mia_auroc": 0.506592280832064,
+          "train_dcr_p05_p50": [
+            1.1324087381362915,
+            2.6467896699905396
+          ],
+          "val_dcr_p05_p50": [
+            1.071843934059143,
+            2.6703686714172363
+          ],
+          "train_nndr_p50": 0.9630324244499207,
+          "val_nndr_p50": 0.9644191265106201
+        }
+      },
+      "S3_Dense_Driver_Burden": {
+        "dim": 64,
+        "standardized_euclidean": {
+          "dcr_mia_auroc": 0.49475851770977164,
+          "nndr_mia_auroc": 0.5090847310200588,
+          "train_dcr_p05_p50": [
+            0.0,
+            2.0303025245666504
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            2.0044963359832764
+          ],
+          "train_nndr_p50": 0.9246623814105988,
+          "val_nndr_p50": 0.931432843208313
+        },
+        "cosine": {
+          "dcr_mia_auroc": 0.5007126073134396,
+          "nndr_mia_auroc": 0.5079362381203028,
+          "train_dcr_p05_p50": [
+            0.0,
+            0.037270694971084595
+          ],
+          "val_dcr_p05_p50": [
+            0.0,
+            0.036445677280426025
+          ],
+          "train_nndr_p50": 0.8423277139663696,
+          "val_nndr_p50": 0.8566918969154358
+        }
+      }
+    }
+  }
+}

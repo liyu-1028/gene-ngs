@@ -1,0 +1,111 @@
+{
+  "stage": "Stage_0b_Preflight_Split_TMB_and_V2_Pathway_Audit",
+  "patient_split_guard": {
+    "split_seed": 20261205,
+    "patient_splits_sha256": "9aa8725adf8db0606413f9bd3dbbb2a101cd43c3ad52ccf5fe0eacd288a28b60",
+    "sample_splits_sha256": "617944439822bcb256615f564b1147b64360ff4c2f133b266b8c02980437f6e3",
+    "patients_per_split": {
+      "train": 6201,
+      "locked_blind_test": 2068,
+      "val": 2067
+    },
+    "samples_per_split": {
+      "train": 6556,
+      "locked_blind_test": 2204,
+      "val": 2185
+    },
+    "multi_sample_patients_total": 562,
+    "zero_cross_split_patient_leakage": true,
+    "blind_test_policy": "LOCKED during Stage 0 and Stage 1 pilot; pilot scripts must pass allow_blind_test=False"
+  },
+  "source_tmb_and_provenance_audit": {
+    "mutations_file_provenance_headers": [
+      "#version reconstructed-from-cbioportal-api-2026-11-12",
+      "#source: POST /api/molecular-profiles/msk_impact_2017_mutations/mutations/fetch projection=DETAILED; HGVSc not provided by API"
+    ],
+    "mutations_file_sha256": "eff9a7c9cb328d254ee2f032e8bca2978da13a77c0a92f971bcd67ff8b831f93",
+    "train_val_sample_count": 8741,
+    "panels_in_train_val": {
+      "IM5": 6490,
+      "IM3": 2251
+    },
+    "estimated_coding_mb_from_train": {
+      "strict_9_nonsynonymous_classes": {
+        "IM3": 0.901587,
+        "IM5": 1.021743
+      },
+      "all_maf_rows_including_5flank_spliceregion": {
+        "IM3": 0.901587,
+        "IM5": 1.021743
+      }
+    },
+    "validation_split_tmb_reproduction": {
+      "n_val_samples": 2185,
+      "rule_A_strict_9_classes": {
+        "r2": 0.999347,
+        "mae": 0.035027,
+        "max_abs_err": 16.63733,
+        "within_0.05_mut_per_mb_rate": 0.973913,
+        "n_discrepant_gt_0.05": 57
+      },
+      "rule_B_all_maf_classes_incl_promoter_5flank": {
+        "r2": 0.998814,
+        "mae": 0.160385,
+        "max_abs_err": 15.528174,
+        "within_0.05_mut_per_mb_rate": 0.857208,
+        "n_discrepant_gt_0.05": 312
+      },
+      "discrepancies_explained_by_5flank_or_spliceregion": -255
+    }
+  },
+  "v2_two_pathway_selection_bias_audit": {
+    "audited_csv_md5": "deb319f33b5f2230389e9be69b667df6",
+    "matches_published_v1_md5": false,
+    "counts": {
+      "raw_total": 7667,
+      "sampled_for_llm": 0,
+      "unsampled_hardrule_only": 7667,
+      "llm_pass": 0,
+      "llm_content_reject": 0,
+      "llm_api_402_error_excluded": 0,
+      "released_total": 7667
+    },
+    "check_1_randomization_balance_sampled2000_vs_unsampled8945": {
+      "n_group_a": 0,
+      "n_group_b": 7667,
+      "status": "skipped_empty_group"
+    },
+    "check_2_causal_filter_shift_llmpass1383_vs_prefilter1991": {
+      "n_group_a": 0,
+      "n_group_b": 0,
+      "status": "skipped_empty_group"
+    },
+    "check_3_rejected608_vs_passed1383": {
+      "n_group_a": 0,
+      "n_group_b": 0,
+      "status": "skipped_empty_group"
+    },
+    "check_4_published_two_pathways_llmpass1383_vs_hardrule8945": {
+      "n_group_a": 0,
+      "n_group_b": 7667,
+      "status": "skipped_empty_group"
+    },
+    "objective_input_predicate_audit": {
+      "anatomical_sex_organ_conflict": {
+        "unsampled_hardrule_positive": 340,
+        "unsampled_hardrule_rate": 0.04435,
+        "status": "no_llm_split_in_this_file"
+      },
+      "tmb_ge20_with_le2_variants": {
+        "unsampled_hardrule_positive": 16,
+        "unsampled_hardrule_rate": 0.00209,
+        "status": "no_llm_split_in_this_file"
+      },
+      "tmb_lt0.5_with_ge8_variants": {
+        "unsampled_hardrule_positive": 831,
+        "unsampled_hardrule_rate": 0.10839,
+        "status": "no_llm_split_in_this_file"
+      }
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "patch": "Patch_4_Complete_CNA_and_SV_Funnel",
+  "cna_funnel": {
+    "source_file": "data/v3_pilot/isolated_dev/cna_dev.tsv",
+    "n_samples_train_val": 8741,
+    "n_matrix_genes": 410,
+    "n_hugo2017_aliases_resolved": 29,
+    "aliases_resolved_map": {
+      "FAM175A": "ABRAXAS1",
+      "FAM46C": "TENT5C",
+      "H3F3A": "H3-3A",
+      "H3F3B": "H3-3B",
+      "H3F3C": "H3-5",
+      "HIST1H1C": "H1-2",
+      "HIST1H2BD": "H2BC5",
+      "HIST1H3A": "H3C1",
+      "HIST1H3B": "H3C2",
+      "HIST1H3C": "H3C3",
+      "HIST1H3D": "H3C4",
+      "HIST1H3E": "H3C6",
+      "HIST1H3F": "H3C7",
+      "HIST1H3G": "H3C8",
+      "HIST1H3H": "H3C10",
+      "HIST1H3I": "H3C11",
+      "HIST1H3J": "H3C12",
+      "HIST2H3C": "H3C14",
+      "HIST2H3D": "H3C13",
+      "HIST3H3": "H3-4",
+      "MLL": "KMT2A",
+      "MLL2": "KMT2D",
+      "MLL3": "KMT2C",
+      "MRE11A": "MRE11",
+      "MYCL1": "MYCL",
+      "PAK7": "PAK5",
+      "PARK2": "PRKN",
+      "RFWD2": "COP1",
+      "TCEB1": "ELOC"
+    },
+    "in_panel_im5_genes": 410,
+    "in_panel_im3_genes": 341,
+    "out_of_panel_cna_genes": [],
+    "gistic_value_distribution": {
+      "0": 3565289,
+      "-2": 5554,
+      "2": 12967,
+      "NaN": 0
+    },
+    "high_level_amp_plus2_events": 12967,
+    "deep_del_minus2_events": 5554,
+    "low_level_gain_loss_pm1_events_excluded_in_binary_gistic": 0,
+    "compact_bed_footprint_coverage": {
+      "IM3_panel_genes_in_bed": "341/341",
+      "IM5_panel_genes_in_bed": "410/410",
+      "IM5_exons_per_gene_median": 11.0,
+      "IM5_exons_per_gene_min": 1,
+      "IM5_genes_with_lt3_exons_low_bin_cnvkit_risk": {
+        "count": 45,
+        "genes": [
+          "AMER1",
+          "BCL2",
+          "BCL2L1",
+          "CDKN1A",
+          "CDKN1B",
+          "CDKN2B",
+          "CDKN2C",
+          "CEBPA",
+          "CXCR4",
+          "FOXA1",
+          "FOXL2",
+          "FOXO1",
+          "GREM1",
+          "H1-2",
+          "H2BC5",
+          "H3-4",
+          "H3-5",
+          "H3C1",
+          "H3C10",
+          "H3C11",
+          "H3C12",
+          "H3C13",
+          "H3C14",
+          "H3C2",
+          "H3C3",
+          "H3C4",
+          "H3C6",
+          "H3C7",
+          "H3C8",
+          "HOXB13",
+          "ID3",
+          "INHA",
+          "IRS1",
+          "IRS2",
+          "JUN",
+          "MYCL",
+          "MYCN",
+          "NKX3-1",
+          "PMAIP1",
+          "PNRC1",
+          "SOCS1",
+          "SOX17",
+          "SOX2",
+          "SRSF2",
+          "TENT5C"
+        ]
+      }
+    },
+    "truth_boundary_disclosure": "Public MSK-IMPACT 2017 releases gene-level discrete GISTIC2 calls (data_cna.txt: +2 Amp, -2 DeepDel) without public .seg chromosomal breakpoint files. Therefore, V3 CNA physical truth is strictly defined at gene-footprint level over compact GRCh38 exon targets (CN=6 Amp, CN=0 HomDel, CN=1 HemDel challenge), NOT chromosomal arm/segment breakpoints."
+  },
+  "sv_funnel": {
+    "source_file": "data/v3_pilot/isolated_dev/sv_dev.tsv",
+    "total_input_svs_train_val": 1542,
+    "mapped_and_verified": 1537,
+    "excluded_count": 5,
+    "exclusion_rate_pct": 0.3243,
+    "by_sv_class": {
+      "DELETION": {
+        "total": 666,
+        "mapped": 666
+      },
+      "DUPLICATION": {
+        "total": 219,
+        "mapped": 218
+      },
+      "INVERSION": {
+        "total": 352,
+        "mapped": 349
+      },
+      "TRANSLOCATION": {
+        "total": 305,
+        "mapped": 304
+      }
+    },
+    "by_connection_type": {
+      "3to3": {
+        "total": 278,
+        "mapped": 278
+      },
+      "3to5": {
+        "total": 752,
+        "mapped": 752
+      },
+      "5to3": {
+        "total": 276,
+        "mapped": 276
+      },
+      "5to5": {
+        "total": 231,
+        "mapped": 231
+      },
+      "NA": {
+        "total": 5,
+        "mapped": 0
+      }
+    },
+    "chromosomal_topology_mapped": {
+      "intrachromosomal": 1233,
+      "interchromosomal": 304
+    },
+    "breakpoint_proximity_to_compact_exon_bed_2N": {
+      "in_exon_target_0bp": 765,
+      "distal_gt_10kb": 1115,
+      "flanking_1_500bp": 555,
+      "intronic_501_10000bp": 639
+    },
+    "excluded_rows_exact": [
+      {
+        "row_index": 836,
+        "sample_id": "P-0003055-T01-IM3",
+        "gene1": "BRCA2",
+        "gene2": "BRCA2",
+        "class": "DUPLICATION",
+        "conn_type": "NA",
+        "reason": "missing_coord"
+      },
+      {
+        "row_index": 894,
+        "sample_id": "P-0001913-T02-IM5",
+        "gene1": "ASXL1",
+        "gene2": "CDH26",
+        "class": "INVERSION",
+        "conn_type": "NA",
+        "reason": "missing_coord"
+      },
+      {
+        "row_index": 895,
+        "sample_id": "P-0010083-T01-IM5",
+        "gene1": "PARP12",
+        "gene2": "BRAF",
+        "class": "INVERSION",
+        "conn_type": "NA",
+        "reason": "missing_coord"
+      },
+      {
+        "row_index": 1086,
+        "sample_id": "P-0002694-T02-IM3",
+        "gene1": "KIF5B",
+        "gene2": "RET",
+        "class": "INVERSION",
+        "conn_type": "NA",
+        "reason": "missing_coord"
+      },
+      {
+        "row_index": 1491,
+        "sample_id": "P-0003052-T01-IM3",
+        "gene1": "TMPRSS2",
+        "gene2": "ERG",
+        "class": "TRANSLOCATION",
+        "conn_type": "NA",
+        "reason": "missing_coord"
+      }
+    ],
+    "truth_boundary_disclosure": "MSK-IMPACT 2017 data_sv.txt provides DNA-level breakpoint coordinates (Site1_Position, Site2_Position) and junction orientation (3to5/5to3/5to5/3to3). Most real clinical fusion breakpoints lie in introns captured by MSK-IMPACT tiling introns rather than RefSeq coding exons; therefore, V3 physical fusion simulation explicitly adds local junction-capture windows around each active SV's GRCh38 DNA breakpoints so Delly sr evaluates DNA split/spanning read support at exact lifted coordinates."
+  }
+}

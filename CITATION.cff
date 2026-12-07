@@ -1,14 +1,27 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "gene-ngs: synthetic cancer NGS cohort generation pipeline"
+message: "If you use this software or benchmark pipeline, please cite it as below."
+title: "gene-ngs: synthetic pan-cancer genomic records and controllable GRCh38 targeted sequencing benchmark"
 authors:
   - family-names: Li
     given-names: Yanlong
+    email: liyanlong8468@ahnu.edu.cn
     affiliation: Anhui Normal University
   - family-names: Shen
     given-names: Zhangyi
     email: shenzhangyi@ahnu.edu.cn
     affiliation: Anhui Normal University
-version: v1.0.0
-date-released: "2026-09-17"
+version: v3.0.0
+date-released: "2026-12-07"
 license: MIT
+repository-code: "https://github.com/liyu-1028/gene-ngs"
+references:
+  - type: dataset
+    title: "Synthetic pan-cancer genomic records linked to controllable targeted sequencing reads (MSK-IMPACT 2017 V3 benchmark)"
+    authors:
+      - family-names: Li
+        given-names: Yanlong
+      - family-names: Shen
+        given-names: Zhangyi
+    doi: 10.57760/sciencedb.0131a
+    version: V3
+    year: 2026

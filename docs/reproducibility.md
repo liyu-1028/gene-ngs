@@ -1,35 +1,83 @@
-# V2 reproducibility and verification guide
+# V3 Reproducibility & Verification Guide
 
-## Version and access status
+## 1. Dataset Version & Access Status
 
-The dataset record is [ScienceDB DOI 10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a). Version 1 is public. Version 2 (V2) has been submitted for ScienceDB review and is the package described by the revised manuscript. V2 should be verified after it is approved and publicly downloadable; a local or reviewer-visible package is not a substitute for that final external check.
+- **ScienceDB Record**: [DOI 10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)
+- **Version 3 (V3)**: Submitted for ScienceDB platform review (`44` files, `24.60 GB`). Once ScienceDB approves V3 for public download, verify all downloaded files against `MANIFEST_V3_UPLOAD_SHA256.txt` before citing V3 as an externally verified public archive.
+- **Historical V2 Reference**: For V2 archival checks, see [`V2_CODE_RELEASE.md`](../V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
 
-The V2 package retains the V1 CSV and FASTQ tar. It adds `sample_index.tsv`, `fastq_patient_mapping_v2.csv`, classified spike-in truth and specification files, quality flags, corrected analyses, V1 archive-audit outputs, independent public-read recount outputs, figure data and `MANIFEST_V2.md5`.
+---
 
-## Source bundle
+## 2. Software Environments
 
-`gene-ngs-v2.0.0-source.tar.gz` contains the source scripts used to prepare the V2 data package and manuscript-derived outputs. Its contents are listed in [V2_CODE_RELEASE.md](../V2_CODE_RELEASE.md). It does not include source clinical records, the 36.46-GB FASTQ archive, API credentials or any unavailable historical generator asset.
+V3 uses two clean Python 3.10 / bioinformatics environments (tested on Ubuntu 22.04 via `micromamba`):
 
-Install only the packages needed for the bounded V2 checks:
+1. **Core Python & Alignment/CNA Environment (`v3-bio`)**:
+   - Python 3.10 packages pinned in [`requirements.txt`](../requirements.txt) (`numpy==1.26.4`, `pandas==2.3.3`, `scipy==1.15.3`, `scikit-learn==1.7.2`, `matplotlib==3.10.9`, `pysam`, `pyliftover`)
+   - CLI tools: `minimap2`, `samtools`, `bcftools`, `cnvkit`
+2. **Somatic Variant & Structural Variant Callers Environment (`v3-callers`)**:
+   - `lofreq==2.1.5`
+   - `delly==2.8.2`
+   - `samtools>=1.20`, `bcftools>=1.20`
+
+---
+
+## 3. Verifying a Downloaded ScienceDB V3 Release
+
+After downloading all 44 files from ScienceDB V3 into `<V3_DIR>`:
 
 ```bash
-python3 -m pip install -r requirements-v2-quick.txt
+cd <V3_DIR>
+
+# Step 1: Verify every uploaded file (including all 10 .tar FASTQ bundles)
+sha256sum -c MANIFEST_V3_UPLOAD_SHA256.txt
+
+# Step 2: Unpack all 10 FASTQ archives into fastq/{pon,main_v3,real_paired,stress_grid}/
+for f in fastq_archives/*.tar; do tar -xf "$f"; done
+
+# Step 3: Verify all 2,508 unpacked core + FASTQ files byte-for-byte
+sha256sum -c MANIFEST_V3_ORIGINAL_2508_SHA256.txt
 ```
 
-## Verification workflow
+To verify bitwise tabular sampling determinism (`PCG64`), `0 REF=ALT`, and dual-run PE150 FASTQ MD5 identity (requires local GRCh38 FASTA for Step 2 of the smoke test):
 
-1. Download the approved V2 package and retain its `MANIFEST_V2.md5`.
-2. Verify all downloaded small objects against that manifest; verify the retained CSV and FASTQ tar against the identities recorded in `V2_RETAINED_CORE_ASSETS.tsv`.
-3. Run `scripts/audit_fastq_archive.py` against the full retained FASTQ tar and V2 mapping. This checks archive identity, all 2,000 member paths/MD5s, gzip integrity, FASTQ structure, read counts and read lengths.
-4. Run `scripts/verify_fastq_anchor_signatures.py` using the V2 independent hg38 contexts and mapping, then use `scripts/prepare_public_read_validation_figure_data.py` to produce the two public-read figure panels.
-5. Run `scripts/check_v2_release_candidate.py` using the archive and recount reports. It checks the index, mapping, manifest and release structure.
+```bash
+V3_RELEASE_DIR=<V3_DIR> bash scripts/v3_reproducibility_smoke_test.sh
+```
 
-The 21-mer recount evaluates a preselected diagnostic subset. It demonstrates that the retained file-level mapping and saved counts agree for 183 distinguishable REF/ALT anchors; it does not establish that every listed clinical-table variant was realized as an observed read-level event.
+---
 
-## Interpretation limits
+## 4. Full End-to-End Pipeline Reproduction (From Public cBioPortal Source)
 
-The `fastq_spikein_truth.tsv` table records inputs and transformations into simulator specifications, not an observed call set. Only `exact_snv` has an alteration-specific coordinate. `gene_fallback_pm`, `heuristic_indel`, conflict, simulator-error and independent-hg38 REF=ALT statuses must be excluded from unambiguous variant-positive scoring.
+Download the public MSK-IMPACT 2017 source cohort (`msk_impact_2017.tar.gz`, ODbL) from cBioPortal DataHub and GRCh38 reference FASTA (`GRCh38.primary_assembly.genome.fa` + `hg19ToHg38.over.chain.gz`), then run:
 
-The exact historical reference FASTA, target BED, WES error models, simulator binary and high-depth mini-simulation reads are unavailable. V2 therefore supports controlled mapping, integrity and bounded read-signature checks. It does not make a byte-for-byte historical regeneration claim or provide an all-variant benchmark.
+```bash
+# Stage 0: Patient-level 60/20/20 split & isolated vault materialization
+python3 src/v3/stage0_split_and_audit.py
+python3 src/v3/materialize_isolated_splits.py
 
-The corrected V2 analyses identify one normalized full-record real--synthetic match. DCR/NNDR are descriptive diagnostics, and the historical real-versus-synthetic discriminator is not a membership-inference attack. The V2 documentation records the corrected values and their scope.
+# Stage 1: Gated liftover, Config B latent-factor pilot, and pre-freeze audits
+python3 src/v3/stage1a_liftover_and_bed_pilot.py
+python3 src/v3/stage1b_v3_clean_pilot.py
+python3 src/v3/patch_pre_freeze_audit.py
+
+# Full V3 Release: Freeze Config B, generate 10,000 records, single-shot blind test
+python3 src/v3/full_01_freeze_and_generate_tabular.py
+python3 src/v3/full_02_single_shot_blind_tabular_and_liftover.py
+
+# Full 1,248-sample PE150 NGS cohort, callers, U4 2x2, P0 audit, and figures
+python3 src/v3/full_03_generate_and_call_ngs.py
+python3 src/v3/p0_honesty_audit.py
+python3 src/v3/full_04_figures_and_release_bundle.py
+```
+
+---
+
+## 5. Explicit Interpretation Limits
+
+- **Not a Clinical / ML Replacement**: Non-circular held-out driver prediction (`U1 = 0.6827` vs. `TRTR 0.7403`, gap `-0.0576`), cancer-type classification (`U2 = 0.8372` vs. cancer-marginal baseline `W0 0.8328`, `p = 0.2444` NS), and 2,031-feature 5-fold CV discriminability (`HGB AUROC = 0.6524`) show that V3 captures marginals and canonical pathway pairs without eliminating multivariate separability.
+- **Not a Formal Privacy Guarantee**: Source MSK-IMPACT 2017 data are publicly licensed under ODbL. The 3-space DCR MIA (`0.491–0.522` vs. bootstrap `0.721–0.815`) is a **memorization audit**, not differential privacy (DP).
+- **Caller-Specific Boundaries**:
+  - **MNV**: LoFreq 2.1.5 splits MNVs into adjacent SNVs (`0/94` exact MNV), despite `94.68% (89/94)` BAM cis-phasing; dedicated haplotype callers are required for exact MNV benchmarking.
+  - **CNA**: `AMP_CN6` achieves `93.42%` recall / `92.60%` PPV, whereas `HOMDEL_CN0` achieves `82.04%` overall recall (`90.59%` on `>=3`-exon genes) with only `7.19%` naive single-threshold gene-median PPV (requires segmented calling). `HEMDEL_CN1_LOH` (`n = 9`) is exploratory only.
+  - **Zero-Mutation Controls**: `0` FPs across `129` unique negative controls (`148.612 Mb`) yields `0.000 FP/Mb` with exact 95% upper bounds of `0.0202/Mb` (one-sided) and `0.0248/Mb` (two-sided).

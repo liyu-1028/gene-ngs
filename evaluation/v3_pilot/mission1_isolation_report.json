@@ -1,0 +1,13 @@
+{
+  "patient_overlap": 0,
+  "sample_overlap": 0,
+  "files_scanned": 6,
+  "scope": "Materialized copies; raw source remains accessible to this trusted process.",
+  "bam_samples_scanned": 28,
+  "bam_identifier_overlap": 0,
+  "dev_patients": 8268,
+  "dev_samples": 8741,
+  "blind_patients": 2068,
+  "blind_samples": 2204,
+  "pilot_source_provenance": "Finalizer reconstructs truth from isolated_dev and verifies all source IDs."
+}

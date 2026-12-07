@@ -1,0 +1,82 @@
+{
+  "patch": "Patch_2_V2_Archive_Inventory_and_2x2_Factorial",
+  "v2_archive_inventory": {
+    "status": "ARCHIVE_GAP_BLOCKED",
+    "published_v1_expected_rows": 10328,
+    "published_v1_expected_md5_prefix": "293b7374",
+    "published_v2_expected_llm_pass": 1383,
+    "published_v2_expected_hardrule_only": 8945,
+    "published_v2_expected_llm_reject": 608,
+    "local_files_found": {
+      "raw_synthetic_data.csv": {
+        "size_bytes": 7094352,
+        "md5": "9c681cbd8ddb9d00aae9daf69bf17a22"
+      },
+      "audited_synthetic_data.csv": {
+        "size_bytes": 7194035,
+        "md5": "deb319f33b5f2230389e9be69b667df6"
+      },
+      "audit_log.json": {
+        "size_bytes": 742589,
+        "md5": "91f20dee61f7c55f67bdbeba60002ff4"
+      }
+    },
+    "conclusion": "The 10,328-row V1/V2 CSV and 608-row LLM rejection log are NOT present in the local WSL workspace (only the 7,667-row HardRuleOnly synthetic_ch04 archive exists locally). Therefore, exact historical 1,383 LLM vs 8,945 HardRuleOnly vs 608 Rejected stratification CANNOT be executed locally and is explicitly marked ARCHIVE_GAP / BLOCKED (not PASS). Instead, we execute (a) the objective predicate audit on the local 7,667-row archive and (b) a clean 2x2 Generator x RuleSet factorial proving that V3's recovery is driven by the joint generator rather than dropping the old TMB>20&MSS rejection rule.",
+    "local_audit_log_stage_status_counts": {
+      "HardRuleOnly|PASS": 7667
+    }
+  },
+  "orthogonal_2x2_generator_vs_rules": {
+    "V2_Decoupled__Old_V2_Rules": {
+      "n_retained": 6262,
+      "tmb_mech_ks": 0.3862122116840015,
+      "tmb_reported_gt20_rate": 0.007824976045991696,
+      "val_tmb_gt20_rate": 0.057208237986270026,
+      "top30_gene_mae": 0.0709874313629045,
+      "anatomical_conflicts": 775,
+      "U2_cancer_type_auroc": 0.48793199874903037,
+      "U3_residual_tmb_auroc": 0.9200506283608694,
+      "retention_rate": 0.9551555826723612
+    },
+    "V2_Decoupled__Clean_V3_Rules": {
+      "n_retained": 5740,
+      "tmb_mech_ks": 0.3866838357824572,
+      "tmb_reported_gt20_rate": 0.05174216027874565,
+      "val_tmb_gt20_rate": 0.057208237986270026,
+      "top30_gene_mae": 0.07118432348102494,
+      "anatomical_conflicts": 0,
+      "U2_cancer_type_auroc": 0.48690143117694024,
+      "U3_residual_tmb_auroc": 0.9194527243949813,
+      "retention_rate": 0.8755338621110433
+    },
+    "V3_Full_Latent__Old_V2_Rules": {
+      "n_retained": 6255,
+      "tmb_mech_ks": 0.04553830619714754,
+      "tmb_reported_gt20_rate": 0.015507593924860112,
+      "val_tmb_gt20_rate": 0.057208237986270026,
+      "top30_gene_mae": 0.012157438046511685,
+      "anatomical_conflicts": 0,
+      "U2_cancer_type_auroc": 0.831758090282043,
+      "U3_residual_tmb_auroc": 0.9117748386033764,
+      "retention_rate": 0.9540878584502746
+    },
+    "V3_Full_Latent__Clean_V3_Rules": {
+      "n_retained": 6556,
+      "tmb_mech_ks": 0.05480458447761444,
+      "tmb_reported_gt20_rate": 0.06070774862721171,
+      "val_tmb_gt20_rate": 0.057208237986270026,
+      "top30_gene_mae": 0.01031399259748437,
+      "anatomical_conflicts": 0,
+      "U2_cancer_type_auroc": 0.8323800312197607,
+      "U3_residual_tmb_auroc": 0.915342290658718,
+      "retention_rate": 1.0
+    }
+  },
+  "attribution_summary": {
+    "U2_gain_from_rules_holding_V2_fixed": -0.0010305675720901353,
+    "U2_gain_from_generator_holding_V3_rules_fixed": 0.34547860004282044,
+    "top30_mae_delta_from_rules_holding_V2_fixed": 0.00019689211812043417,
+    "top30_mae_delta_from_generator_holding_V3_rules_fixed": -0.06087033088354057,
+    "tmb_gt20_loss_under_old_rules_on_V3": -0.0452001547023516
+  }
+}

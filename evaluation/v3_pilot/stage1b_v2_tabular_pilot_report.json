@@ -1,0 +1,278 @@
+{
+  "stage": "Stage_1b_v2_Conditional_Logistic_Latent_Generator_Pilot",
+  "blind_test_accessed": false,
+  "frozen_model_npz_sha256": "072e6b0dd4d7b08ae06e22e593df19854cd590ba4f9288906b29ec9cd62588b1",
+  "dual_run_determinism_verified": true,
+  "fidelity_structure_and_memorization": {
+    "V2_Decoupled": {
+      "marginals": {
+        "sex_tvd": 0.00374,
+        "panel_tvd": 0.00401,
+        "cancer_type_tvd": 0.03302,
+        "tmb_ks": 0.01636,
+        "top30_gene_mae": 0.04027,
+        "top30_gene_max_abs_diff": 0.14103,
+        "tp53_val_freq": 0.40366,
+        "tp53_syn_freq": 0.54469,
+        "anatomical_sex_conflict_count": 458
+      },
+      "joint_structure": {
+        "comutation_log_odds_spearman_rho": 0.7944,
+        "n_evaluated_gene_pairs": 189,
+        "full_1640dim_plus_clin_discriminator_auroc": 0.8527,
+        "somatic_plus_clin_1decimal_tmb_discriminator_auroc": 0.8527
+      },
+      "memorization_audit_train_vs_val": {
+        "mia_1640dim_hamming_auroc": 0.6122,
+        "mia_tpr_at_fpr_1pct": 0.0,
+        "nonempty_exact_4mod_match_rate_to_train": 0.04788,
+        "nonempty_exact_4mod_match_rate_to_val": 0.00462,
+        "excess_train_exact_match_delta": 0.04326
+      }
+    },
+    "W0_CondIndep": {
+      "marginals": {
+        "sex_tvd": 0.0016,
+        "panel_tvd": 0.00194,
+        "cancer_type_tvd": 0.03379,
+        "tmb_ks": 0.32989,
+        "top30_gene_mae": 0.00691,
+        "top30_gene_max_abs_diff": 0.04628,
+        "tp53_val_freq": 0.40366,
+        "tp53_syn_freq": 0.35738,
+        "anatomical_sex_conflict_count": 0
+      },
+      "joint_structure": {
+        "comutation_log_odds_spearman_rho": 0.6656,
+        "n_evaluated_gene_pairs": 189,
+        "full_1640dim_plus_clin_discriminator_auroc": 0.9493,
+        "somatic_plus_clin_1decimal_tmb_discriminator_auroc": 0.7335
+      },
+      "memorization_audit_train_vs_val": {
+        "mia_1640dim_hamming_auroc": 0.4945,
+        "mia_tpr_at_fpr_1pct": 0.0,
+        "nonempty_exact_4mod_match_rate_to_train": 0.0315,
+        "nonempty_exact_4mod_match_rate_to_val": 0.0244,
+        "excess_train_exact_match_delta": 0.0071
+      }
+    },
+    "Stratified_Bootstrap": {
+      "marginals": {
+        "sex_tvd": 0.00282,
+        "panel_tvd": 0.00401,
+        "cancer_type_tvd": 0.03304,
+        "tmb_ks": 0.11305,
+        "top30_gene_mae": 0.00614,
+        "top30_gene_max_abs_diff": 0.01931,
+        "tp53_val_freq": 0.40366,
+        "tp53_syn_freq": 0.42297,
+        "anatomical_sex_conflict_count": 0
+      },
+      "joint_structure": {
+        "comutation_log_odds_spearman_rho": 0.7903,
+        "n_evaluated_gene_pairs": 189,
+        "full_1640dim_plus_clin_discriminator_auroc": 0.9247,
+        "somatic_plus_clin_1decimal_tmb_discriminator_auroc": 0.5603
+      },
+      "memorization_audit_train_vs_val": {
+        "mia_1640dim_hamming_auroc": 0.5739,
+        "mia_tpr_at_fpr_1pct": 0.0,
+        "nonempty_exact_4mod_match_rate_to_train": 0.12959,
+        "nonempty_exact_4mod_match_rate_to_val": 0.01518,
+        "excess_train_exact_match_delta": 0.11441
+      }
+    },
+    "V3_Latent": {
+      "marginals": {
+        "sex_tvd": 0.0016,
+        "panel_tvd": 0.00194,
+        "cancer_type_tvd": 0.03379,
+        "tmb_ks": 0.12657,
+        "top30_gene_mae": 0.00948,
+        "top30_gene_max_abs_diff": 0.04265,
+        "tp53_val_freq": 0.40366,
+        "tp53_syn_freq": 0.44631,
+        "anatomical_sex_conflict_count": 0
+      },
+      "joint_structure": {
+        "comutation_log_odds_spearman_rho": 0.6188,
+        "n_evaluated_gene_pairs": 189,
+        "full_1640dim_plus_clin_discriminator_auroc": 0.9307,
+        "somatic_plus_clin_1decimal_tmb_discriminator_auroc": 0.6389
+      },
+      "memorization_audit_train_vs_val": {
+        "mia_1640dim_hamming_auroc": 0.4953,
+        "mia_tpr_at_fpr_1pct": 0.0,
+        "nonempty_exact_4mod_match_rate_to_train": 0.04431,
+        "nonempty_exact_4mod_match_rate_to_val": 0.03323,
+        "excess_train_exact_match_delta": 0.01108
+      }
+    }
+  },
+  "downstream_utility_on_val": {
+    "U1_heldout_driver_gene_imputation": {
+      "TRTR_Real_Train": {
+        "macro_auroc": 0.743,
+        "ci95": [
+          0.7301,
+          0.7554
+        ]
+      },
+      "V2_Decoupled": {
+        "macro_auroc": 0.7077,
+        "ci95": [
+          0.6931,
+          0.7209
+        ]
+      },
+      "W0_CondIndep": {
+        "macro_auroc": 0.6946,
+        "ci95": [
+          0.6814,
+          0.7047
+        ]
+      },
+      "Stratified_Bootstrap": {
+        "macro_auroc": 0.7101,
+        "ci95": [
+          0.699,
+          0.721
+        ]
+      },
+      "V3_Latent": {
+        "macro_auroc": 0.692,
+        "ci95": [
+          0.6785,
+          0.7037
+        ]
+      }
+    },
+    "U2_mutations_to_top10_cancer_type": {
+      "TRTR_Real_Train": {
+        "macro_auroc": 0.9348,
+        "top1_accuracy": 0.6929,
+        "ci95": [
+          0.9271,
+          0.9422
+        ]
+      },
+      "V2_Decoupled": {
+        "macro_auroc": 0.529,
+        "top1_accuracy": 0.2524,
+        "ci95": [
+          0.5138,
+          0.5469
+        ]
+      },
+      "W0_CondIndep": {
+        "macro_auroc": 0.887,
+        "top1_accuracy": 0.6149,
+        "ci95": [
+          0.8763,
+          0.8977
+        ]
+      },
+      "Stratified_Bootstrap": {
+        "macro_auroc": 0.9272,
+        "top1_accuracy": 0.6655,
+        "ci95": [
+          0.9191,
+          0.9353
+        ]
+      },
+      "V3_Latent": {
+        "macro_auroc": 0.9053,
+        "top1_accuracy": 0.6436,
+        "ci95": [
+          0.8946,
+          0.9152
+        ]
+      }
+    },
+    "U3_residual_tmb_rest_ge10": {
+      "TRTR_Real_Train": {
+        "auroc": 0.8943,
+        "f1": 0.5742,
+        "ci95": [
+          0.861,
+          0.9228
+        ]
+      },
+      "V2_Decoupled": {
+        "auroc": 0.598,
+        "f1": 0.0188,
+        "ci95": [
+          0.5513,
+          0.6454
+        ]
+      },
+      "W0_CondIndep": {
+        "auroc": 0.9125,
+        "f1": 0.6128,
+        "ci95": [
+          0.8842,
+          0.9333
+        ]
+      },
+      "Stratified_Bootstrap": {
+        "auroc": 0.913,
+        "f1": 0.5714,
+        "ci95": [
+          0.8852,
+          0.9404
+        ]
+      },
+      "V3_Latent": {
+        "auroc": 0.8913,
+        "f1": 0.6006,
+        "ci95": [
+          0.8601,
+          0.9183
+        ]
+      }
+    },
+    "legacy_top10_tmb_ge10_auroc": {
+      "TRTR_Real_Train": 0.7811,
+      "V2_Decoupled": 0.4839,
+      "W0_CondIndep": 0.814,
+      "Stratified_Bootstrap": 0.7756,
+      "V3_Latent": 0.8109
+    },
+    "paired_gain_V3_over_W0_CondIndep": {
+      "U1_delta_auroc": -0.0026,
+      "U1_one_sided_bootstrap_pvalue": 0.65,
+      "U2_delta_auroc": 0.0183,
+      "U2_one_sided_bootstrap_pvalue": 0.0
+    }
+  },
+  "orthogonal_2x2_generator_vs_audit_ablation": {
+    "G_V2__R_V2_TMBle20": {
+      "retained_n": 6182,
+      "tmb_ks": 0.06216,
+      "top30_gene_mae": 0.04032,
+      "comutation_rho": 0.7894,
+      "anatomical_conflicts": 424
+    },
+    "G_V2__R_V3_AnatPhys": {
+      "retained_n": 6098,
+      "tmb_ks": 0.0176,
+      "top30_gene_mae": 0.04021,
+      "comutation_rho": 0.7871,
+      "anatomical_conflicts": 0
+    },
+    "G_V3__R_V2_TMBle20": {
+      "retained_n": 5974,
+      "tmb_ks": 0.15945,
+      "top30_gene_mae": 0.01041,
+      "comutation_rho": 0.5041,
+      "anatomical_conflicts": 0
+    },
+    "G_V3__R_V3_AnatPhys": {
+      "retained_n": 6556,
+      "tmb_ks": 0.12657,
+      "top30_gene_mae": 0.00948,
+      "comutation_rho": 0.6188,
+      "anatomical_conflicts": 0
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "stage": "Full_01_Freeze_ConfigB_and_Generate_10k_Tabular",
+  "elapsed_seconds": 7.57,
+  "blind_test_accessed": false,
+  "frozen_model_sha256": "c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018",
+  "load_npz_bitwise_identical": true,
+  "n_records": 10000,
+  "anatomical_conflicts": 0,
+  "total_truth_variants": 69958,
+  "ref_eq_alt_count": 0,
+  "de_novo_coding_snv_count": 3569,
+  "de_novo_pct": 5.1,
+  "variants_by_fine_class": {
+    "SNV": 59917,
+    "DEL_1_5bp": 4769,
+    "INS_1_5bp": 2142,
+    "DEL_gt5bp": 1848,
+    "MNV": 980,
+    "INS_gt5bp": 302
+  },
+  "total_truth_cnas": 26375,
+  "cnas_by_class": {
+    "AMP_CN6": 18481,
+    "HOMDEL_CN0": 7751,
+    "HEMDEL_CN1_LOH": 143
+  },
+  "total_truth_svs": 1690,
+  "svs_by_conn_type": {
+    "3to5": 876,
+    "5to3": 327,
+    "3to3": 306,
+    "5to5": 181
+  },
+  "main_500_panel_counts": {
+    "IM5": 380,
+    "IM3": 120
+  },
+  "main_500_zero_mut": 62,
+  "main_500_with_sv": 137,
+  "main_500_with_cna": 340,
+  "stress_grid_60_strata": {
+    "low_tmb_1_4": 18,
+    "mid_tmb_5_15": 18,
+    "high_tmb_ge16": 18,
+    "zero_mut_neg_ctrl": 6
+  }
+}

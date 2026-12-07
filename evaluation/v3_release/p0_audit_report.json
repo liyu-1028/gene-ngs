@@ -1,0 +1,4613 @@
+{
+  "methodology": {
+    "post_hoc": true,
+    "generator_retraining": false,
+    "utility_retraining": false,
+    "diagnostic_classifier_fitting_only": true,
+    "reference_discrepancies": [
+      "U3 TRTR gap and Blind self float KS taken exactly from frozen report, not requested rounded assertions."
+    ],
+    "checkpoint_count": 1248,
+    "exon_definition": "Number of compact BED intervals per gene; no transcript exon annotation inferred.",
+    "panel_gene_exon_counts": {
+      "IM3": {
+        "TNFRSF14": 8,
+        "PIK3CD": 22,
+        "MTOR": 57,
+        "SPEN": 15,
+        "SDHB": 8,
+        "ARID1A": 20,
+        "STK40": 10,
+        "MYCL": 2,
+        "MPL": 12,
+        "MUTYH": 15,
+        "PIK3R3": 10,
+        "RAD54L": 18,
+        "CDKN2C": 2,
+        "JUN": 1,
+        "JAK1": 24,
+        "FUBP1": 19,
+        "NRAS": 4,
+        "VTCN1": 5,
+        "TENT5C": 1,
+        "NOTCH2": 34,
+        "MCL1": 3,
+        "RIT1": 5,
+        "NTRK1": 17,
+        "SDHC": 6,
+        "DDR2": 16,
+        "COP1": 20,
+        "CDC73": 17,
+        "MDM4": 10,
+        "IKBKE": 20,
+        "IL10": 5,
+        "PARP1": 23,
+        "FH": 10,
+        "AKT3": 13,
+        "MYCN": 2,
+        "DNMT3A": 22,
+        "ASXL2": 13,
+        "ALK": 29,
+        "EPCAM": 9,
+        "MSH2": 16,
+        "MSH6": 10,
+        "REL": 11,
+        "XPO1": 24,
+        "TMEM127": 3,
+        "INPP4A": 23,
+        "BCL2L11": 3,
+        "ERCC3": 15,
+        "NFE2L2": 5,
+        "PMS1": 12,
+        "SF3B1": 25,
+        "CASP8": 9,
+        "CTLA4": 4,
+        "IDH1": 8,
+        "ERBB4": 28,
+        "BARD1": 11,
+        "CUL3": 16,
+        "IRS1": 1,
+        "PDCD1": 5,
+        "VHL": 3,
+        "RAF1": 16,
+        "TGFBR2": 8,
+        "MLH1": 19,
+        "MYD88": 5,
+        "CTNNB1": 14,
+        "SETD2": 21,
+        "RHOA": 4,
+        "BAP1": 17,
+        "PBRM1": 31,
+        "MITF": 10,
+        "FOXP1": 16,
+        "RYBP": 4,
+        "SHQ1": 11,
+        "EPHA3": 17,
+        "GSK3B": 11,
+        "GATA2": 5,
+        "EPHB1": 16,
+        "PIK3CB": 22,
+        "FOXL2": 1,
+        "ATR": 47,
+        "PIK3CA": 20,
+        "SOX2": 1,
+        "DCUN1D1": 7,
+        "MAP3K13": 13,
+        "BCL6": 8,
+        "TP63": 14,
+        "FGFR3": 16,
+        "PHOX2B": 3,
+        "PDGFRA": 22,
+        "KIT": 21,
+        "KDR": 30,
+        "EPHA5": 18,
+        "ABRAXAS1": 9,
+        "TET2": 9,
+        "INPP4B": 23,
+        "FBXW7": 11,
+        "FAT1": 26,
+        "SDHA": 15,
+        "TERT": 18,
+        "IL7R": 8,
+        "RICTOR": 38,
+        "MAP3K1": 20,
+        "PLK2": 14,
+        "PIK3R1": 15,
+        "RASA1": 25,
+        "APC": 15,
+        "RAD50": 25,
+        "CSF1R": 21,
+        "PDGFRB": 22,
+        "NPM1": 11,
+        "FGFR4": 17,
+        "NSD1": 22,
+        "FLT4": 30,
+        "IRF4": 9,
+        "E2F3": 7,
+        "H3C2": 1,
+        "H1-2": 1,
+        "H2BC5": 1,
+        "MDC1": 14,
+        "NOTCH4": 30,
+        "DAXX": 7,
+        "CDKN1A": 2,
+        "PIM1": 6,
+        "CCND3": 5,
+        "PNRC1": 2,
+        "PRDM1": 7,
+        "ROS1": 44,
+        "IFNGR1": 7,
+        "TNFAIP3": 8,
+        "LATS1": 7,
+        "ESR1": 8,
+        "ARID1B": 21,
+        "PRKN": 12,
+        "CARD11": 24,
+        "PMS2": 15,
+        "RAC1": 6,
+        "ETV1": 12,
+        "IKZF1": 7,
+        "EGFR": 28,
+        "HGF": 18,
+        "CDK6": 7,
+        "PIK3CG": 10,
+        "MET": 20,
+        "SMO": 12,
+        "BRAF": 18,
+        "EZH2": 19,
+        "KMT2C": 59,
+        "NKX3-1": 2,
+        "FGFR1": 18,
+        "SOX17": 2,
+        "NBN": 16,
+        "MYC": 3,
+        "RECQL4": 21,
+        "JAK2": 23,
+        "CD274": 6,
+        "PTPRD": 35,
+        "CDKN2A": 4,
+        "CDKN2B": 2,
+        "PAX5": 10,
+        "GNAQ": 7,
+        "NTRK2": 18,
+        "SYK": 13,
+        "FANCC": 14,
+        "PTCH1": 23,
+        "TGFBR1": 9,
+        "KLF4": 5,
+        "ABL1": 11,
+        "TSC1": 21,
+        "NOTCH1": 33,
+        "EGFL7": 8,
+        "GATA3": 5,
+        "RET": 20,
+        "ARID5B": 10,
+        "TET1": 11,
+        "BMPR1A": 11,
+        "PTEN": 9,
+        "SUFU": 12,
+        "FGFR2": 17,
+        "HRAS": 4,
+        "IGF2": 4,
+        "LMO1": 4,
+        "MYOD1": 3,
+        "WT1": 10,
+        "SDHAF2": 4,
+        "RPS6KA4": 17,
+        "MEN1": 9,
+        "RPS6KB2": 15,
+        "CCND1": 5,
+        "FGF19": 3,
+        "FGF4": 3,
+        "FGF3": 3,
+        "PAK1": 14,
+        "EED": 12,
+        "MRE11": 19,
+        "YAP1": 9,
+        "ATM": 62,
+        "SDHD": 4,
+        "KMT2A": 36,
+        "CBL": 16,
+        "CHEK1": 12,
+        "KDM5A": 28,
+        "RAD52": 11,
+        "CCND2": 5,
+        "ETV6": 8,
+        "CDKN1B": 2,
+        "PIK3C2G": 32,
+        "KRAS": 5,
+        "H3-5": 1,
+        "ARID2": 21,
+        "KMT2D": 54,
+        "SMARCD1": 12,
+        "ERBB3": 28,
+        "CDK4": 7,
+        "MDM2": 11,
+        "IGF1": 5,
+        "PTPN11": 15,
+        "TBX3": 8,
+        "HNF1A": 10,
+        "POLE": 49,
+        "LATS2": 7,
+        "CDK8": 13,
+        "FLT3": 24,
+        "FLT1": 30,
+        "BRCA2": 26,
+        "RB1": 27,
+        "DIS3": 21,
+        "ERCC5": 15,
+        "IRS2": 2,
+        "NKX2-1": 3,
+        "FOXA1": 2,
+        "MAX": 5,
+        "RAD51B": 11,
+        "TSHR": 10,
+        "DICER1": 26,
+        "AKT1": 13,
+        "GREM1": 1,
+        "RAD51": 9,
+        "B2M": 3,
+        "MAP2K1": 11,
+        "SMAD3": 9,
+        "CD276": 9,
+        "NTRK3": 18,
+        "IDH2": 11,
+        "BLM": 21,
+        "IGF1R": 21,
+        "AXIN1": 10,
+        "TSC2": 41,
+        "TRAF7": 20,
+        "PDPK1": 14,
+        "CREBBP": 31,
+        "GRIN2A": 12,
+        "SOCS1": 1,
+        "ERCC4": 11,
+        "PALB2": 13,
+        "CBFB": 6,
+        "CTCF": 10,
+        "CDH1": 16,
+        "FANCA": 43,
+        "TP53": 10,
+        "ALOX12B": 15,
+        "AURKB": 8,
+        "MAP2K4": 11,
+        "NCOR1": 45,
+        "FLCN": 11,
+        "NF1": 58,
+        "SUZ12": 16,
+        "RAD51D": 10,
+        "CDK12": 14,
+        "ERBB2": 27,
+        "RARA": 8,
+        "BRCA1": 22,
+        "SPOP": 9,
+        "RNF43": 9,
+        "RAD51C": 9,
+        "BRIP1": 19,
+        "CD79B": 6,
+        "AXIN2": 10,
+        "PRKAR1A": 10,
+        "SOX9": 3,
+        "RPTOR": 34,
+        "YES1": 11,
+        "PIK3C3": 25,
+        "SMAD2": 10,
+        "SMAD4": 11,
+        "PMAIP1": 2,
+        "BCL2": 2,
+        "STK11": 9,
+        "DOT1L": 28,
+        "GNA11": 7,
+        "MAP2K2": 11,
+        "PTPRS": 37,
+        "INSR": 22,
+        "DNMT1": 41,
+        "KEAP1": 5,
+        "SMARCA4": 34,
+        "NOTCH3": 33,
+        "BRD4": 19,
+        "JAK3": 23,
+        "PIK3R2": 15,
+        "MEF2B": 8,
+        "CCNE1": 11,
+        "AKT2": 13,
+        "AXL": 20,
+        "CIC": 21,
+        "ERCC2": 23,
+        "BBC3": 4,
+        "PPP2R1A": 15,
+        "PAK5": 8,
+        "BCL2L1": 2,
+        "ASXL1": 13,
+        "DNMT3B": 22,
+        "SRC": 11,
+        "TOP1": 21,
+        "PTPRT": 32,
+        "AURKA": 8,
+        "GNAS": 13,
+        "RUNX1": 8,
+        "ERG": 10,
+        "TMPRSS2": 14,
+        "U2AF1": 8,
+        "ICOSLG": 7,
+        "CRKL": 3,
+        "MAPK1": 8,
+        "SMARCB1": 9,
+        "CHEK2": 14,
+        "NF2": 16,
+        "EP300": 31,
+        "CRLF2": 16,
+        "EIF1AX": 7,
+        "BCOR": 14,
+        "KDM6A": 30,
+        "RBM10": 23,
+        "ARAF": 15,
+        "GATA1": 5,
+        "KDM5C": 26,
+        "AMER1": 1,
+        "AR": 8,
+        "MED12": 45,
+        "ATRX": 35,
+        "BTK": 18,
+        "XIAP": 6,
+        "STAG2": 33,
+        "SH2D1A": 4
+      },
+      "IM5": {
+        "TNFRSF14": 8,
+        "ERRFI1": 3,
+        "PIK3CD": 22,
+        "MTOR": 57,
+        "SPEN": 15,
+        "SDHB": 8,
+        "ID3": 2,
+        "ARID1A": 20,
+        "STK40": 10,
+        "CSF3R": 15,
+        "MYCL": 2,
+        "MPL": 12,
+        "MUTYH": 15,
+        "PIK3R3": 10,
+        "RAD54L": 18,
+        "CDKN2C": 2,
+        "JUN": 1,
+        "JAK1": 24,
+        "NEGR1": 7,
+        "FUBP1": 19,
+        "BCL10": 3,
+        "NRAS": 4,
+        "VTCN1": 5,
+        "TENT5C": 1,
+        "NOTCH2": 34,
+        "H3C13": 1,
+        "H3C14": 1,
+        "MCL1": 3,
+        "RIT1": 5,
+        "NTRK1": 17,
+        "SDHC": 6,
+        "DDR2": 16,
+        "COP1": 20,
+        "CDC73": 17,
+        "MDM4": 10,
+        "IKBKE": 20,
+        "IL10": 5,
+        "H3-3A": 3,
+        "PARP1": 23,
+        "H3-4": 1,
+        "FH": 10,
+        "AKT3": 13,
+        "MYCN": 2,
+        "DNMT3A": 22,
+        "ASXL2": 13,
+        "CENPA": 4,
+        "ALK": 29,
+        "EPCAM": 9,
+        "MSH2": 16,
+        "MSH6": 10,
+        "REL": 11,
+        "XPO1": 24,
+        "TMEM127": 3,
+        "INPP4A": 23,
+        "BCL2L11": 3,
+        "ERCC3": 15,
+        "CXCR4": 2,
+        "ACVR1": 9,
+        "NFE2L2": 5,
+        "PMS1": 12,
+        "SF3B1": 25,
+        "CASP8": 9,
+        "CTLA4": 4,
+        "IDH1": 8,
+        "ERBB4": 28,
+        "BARD1": 11,
+        "INHA": 2,
+        "CUL3": 16,
+        "IRS1": 1,
+        "PDCD1": 5,
+        "VHL": 3,
+        "RAF1": 16,
+        "TGFBR2": 8,
+        "MLH1": 19,
+        "MYD88": 5,
+        "CTNNB1": 14,
+        "SETD2": 21,
+        "RHOA": 4,
+        "MST1": 18,
+        "MST1R": 20,
+        "BAP1": 17,
+        "PBRM1": 31,
+        "MITF": 10,
+        "FOXP1": 16,
+        "RYBP": 4,
+        "SHQ1": 11,
+        "EPHA3": 17,
+        "GSK3B": 11,
+        "GATA2": 5,
+        "EPHB1": 16,
+        "PIK3CB": 22,
+        "FOXL2": 1,
+        "ATR": 47,
+        "PIK3CA": 20,
+        "SOX2": 1,
+        "DCUN1D1": 7,
+        "MAP3K13": 13,
+        "EIF4A2": 11,
+        "BCL6": 8,
+        "TP63": 14,
+        "FGFR3": 16,
+        "PHOX2B": 3,
+        "PDGFRA": 22,
+        "KIT": 21,
+        "KDR": 30,
+        "EPHA5": 18,
+        "ABRAXAS1": 9,
+        "EIF4E": 7,
+        "TET2": 9,
+        "INPP4B": 23,
+        "FBXW7": 11,
+        "FAT1": 26,
+        "SDHA": 15,
+        "TERT": 18,
+        "IL7R": 8,
+        "RICTOR": 38,
+        "MAP3K1": 20,
+        "PLK2": 14,
+        "PIK3R1": 15,
+        "RASA1": 25,
+        "APC": 15,
+        "RAD50": 25,
+        "CSF1R": 21,
+        "PDGFRB": 22,
+        "NPM1": 11,
+        "FGFR4": 17,
+        "NSD1": 22,
+        "FLT4": 30,
+        "IRF4": 9,
+        "E2F3": 7,
+        "H3C1": 1,
+        "H3C2": 1,
+        "H3C3": 1,
+        "H1-2": 1,
+        "H2BC5": 1,
+        "H3C4": 1,
+        "H3C6": 1,
+        "H3C7": 1,
+        "H3C8": 1,
+        "H3C10": 1,
+        "H3C11": 1,
+        "H3C12": 1,
+        "HLA-A": 8,
+        "MDC1": 14,
+        "NOTCH4": 30,
+        "DAXX": 7,
+        "CDKN1A": 2,
+        "PIM1": 6,
+        "CCND3": 5,
+        "VEGFA": 8,
+        "PNRC1": 2,
+        "EPHA7": 17,
+        "PRDM1": 7,
+        "FYN": 12,
+        "ROS1": 44,
+        "IFNGR1": 7,
+        "TNFAIP3": 8,
+        "LATS1": 7,
+        "ESR1": 8,
+        "ARID1B": 21,
+        "PRKN": 12,
+        "CARD11": 24,
+        "PMS2": 15,
+        "RAC1": 6,
+        "ETV1": 12,
+        "INHBA": 3,
+        "IKZF1": 7,
+        "EGFR": 28,
+        "HGF": 18,
+        "CDK6": 7,
+        "PIK3CG": 10,
+        "MET": 20,
+        "SMO": 12,
+        "BRAF": 18,
+        "EZH2": 19,
+        "RHEB": 8,
+        "KMT2C": 59,
+        "XRCC2": 3,
+        "NKX3-1": 2,
+        "FGFR1": 18,
+        "SOX17": 2,
+        "ELOC": 3,
+        "NBN": 16,
+        "RAD21": 13,
+        "MYC": 3,
+        "RECQL4": 21,
+        "JAK2": 23,
+        "CD274": 6,
+        "PTPRD": 35,
+        "CDKN2A": 4,
+        "CDKN2B": 2,
+        "PAX5": 10,
+        "GNAQ": 7,
+        "NTRK2": 18,
+        "SYK": 13,
+        "FANCC": 14,
+        "PTCH1": 23,
+        "TGFBR1": 9,
+        "KLF4": 5,
+        "PPP6C": 7,
+        "ABL1": 11,
+        "TSC1": 21,
+        "NOTCH1": 33,
+        "EGFL7": 8,
+        "TRAF2": 10,
+        "GATA3": 5,
+        "RET": 20,
+        "ARID5B": 10,
+        "TET1": 11,
+        "BMPR1A": 11,
+        "PTEN": 9,
+        "SUFU": 12,
+        "TCF7L2": 16,
+        "FGFR2": 17,
+        "HRAS": 4,
+        "IGF2": 4,
+        "LMO1": 4,
+        "MYOD1": 3,
+        "WT1": 10,
+        "SDHAF2": 4,
+        "RPS6KA4": 17,
+        "MEN1": 9,
+        "RPS6KB2": 15,
+        "CCND1": 5,
+        "FGF19": 3,
+        "FGF4": 3,
+        "FGF3": 3,
+        "PAK1": 14,
+        "EED": 12,
+        "MRE11": 19,
+        "PGR": 8,
+        "YAP1": 9,
+        "BIRC3": 8,
+        "ATM": 62,
+        "SDHD": 4,
+        "KMT2A": 36,
+        "CBL": 16,
+        "CHEK1": 12,
+        "KDM5A": 28,
+        "RAD52": 11,
+        "CCND2": 5,
+        "ETV6": 8,
+        "CDKN1B": 2,
+        "PIK3C2G": 32,
+        "KRAS": 5,
+        "H3-5": 1,
+        "ARID2": 21,
+        "KMT2D": 54,
+        "SMARCD1": 12,
+        "ERBB3": 28,
+        "GLI1": 11,
+        "CDK4": 7,
+        "MDM2": 11,
+        "IGF1": 5,
+        "SH2B3": 7,
+        "PTPN11": 15,
+        "TBX3": 8,
+        "RAB35": 6,
+        "HNF1A": 10,
+        "POLE": 49,
+        "LATS2": 7,
+        "CDK8": 13,
+        "FLT3": 24,
+        "FLT1": 30,
+        "BRCA2": 26,
+        "FOXO1": 2,
+        "RB1": 27,
+        "DIS3": 21,
+        "ERCC5": 15,
+        "IRS2": 2,
+        "NFKBIA": 6,
+        "NKX2-1": 3,
+        "FOXA1": 2,
+        "MAX": 5,
+        "RAD51B": 11,
+        "TSHR": 10,
+        "DICER1": 26,
+        "AKT1": 13,
+        "GREM1": 1,
+        "RAD51": 9,
+        "MGA": 23,
+        "B2M": 3,
+        "MAP2K1": 11,
+        "SMAD3": 9,
+        "CD276": 9,
+        "NTRK3": 18,
+        "IDH2": 11,
+        "BLM": 21,
+        "IGF1R": 21,
+        "AXIN1": 10,
+        "TSC2": 41,
+        "TRAF7": 20,
+        "PDPK1": 14,
+        "CREBBP": 31,
+        "GRIN2A": 12,
+        "SOCS1": 1,
+        "ERCC4": 11,
+        "PALB2": 13,
+        "MAPK3": 8,
+        "NUP93": 21,
+        "CBFB": 6,
+        "CTCF": 10,
+        "CDH1": 16,
+        "ZFHX3": 9,
+        "PLCG2": 32,
+        "ANKRD11": 11,
+        "FANCA": 43,
+        "GPS2": 10,
+        "TP53": 10,
+        "ALOX12B": 15,
+        "AURKB": 8,
+        "MAP2K4": 11,
+        "NCOR1": 45,
+        "FLCN": 11,
+        "NF1": 58,
+        "SUZ12": 16,
+        "RAD51D": 10,
+        "CDK12": 14,
+        "ERBB2": 27,
+        "RARA": 8,
+        "STAT5B": 18,
+        "STAT5A": 18,
+        "STAT3": 23,
+        "BRCA1": 22,
+        "MAP3K14": 15,
+        "HOXB13": 2,
+        "SPOP": 9,
+        "RNF43": 9,
+        "RAD51C": 9,
+        "PPM1D": 6,
+        "BRIP1": 19,
+        "CD79B": 6,
+        "AXIN2": 10,
+        "PRKAR1A": 10,
+        "SOX9": 3,
+        "H3-3B": 3,
+        "SRSF2": 2,
+        "RPTOR": 34,
+        "YES1": 11,
+        "PIK3C3": 25,
+        "SMAD2": 10,
+        "SMAD4": 11,
+        "MALT1": 17,
+        "PMAIP1": 2,
+        "BCL2": 2,
+        "STK11": 9,
+        "TCF3": 19,
+        "DOT1L": 28,
+        "GNA11": 7,
+        "MAP2K2": 11,
+        "PTPRS": 37,
+        "INSR": 22,
+        "DNMT1": 41,
+        "KEAP1": 5,
+        "SMARCA4": 34,
+        "CALR": 9,
+        "DNAJB1": 3,
+        "NOTCH3": 33,
+        "BRD4": 19,
+        "JAK3": 23,
+        "PIK3R2": 15,
+        "MEF2B": 8,
+        "CCNE1": 11,
+        "CEBPA": 1,
+        "AKT2": 13,
+        "AXL": 20,
+        "CD79A": 5,
+        "CIC": 21,
+        "ERCC2": 23,
+        "BBC3": 4,
+        "POLD1": 26,
+        "PPP2R1A": 15,
+        "PAK5": 8,
+        "BCL2L1": 2,
+        "ASXL1": 13,
+        "DNMT3B": 22,
+        "SRC": 11,
+        "TOP1": 21,
+        "PTPRT": 32,
+        "NCOA3": 21,
+        "AURKA": 8,
+        "GNAS": 13,
+        "RUNX1": 8,
+        "ERG": 10,
+        "TMPRSS2": 14,
+        "U2AF1": 8,
+        "ICOSLG": 7,
+        "CRKL": 3,
+        "MAPK1": 8,
+        "SMARCB1": 9,
+        "CHEK2": 14,
+        "NF2": 16,
+        "EP300": 31,
+        "CRLF2": 16,
+        "ZRSR2": 11,
+        "EIF1AX": 7,
+        "BCOR": 14,
+        "KDM6A": 30,
+        "RBM10": 23,
+        "ARAF": 15,
+        "GATA1": 5,
+        "KDM5C": 26,
+        "AMER1": 1,
+        "AR": 8,
+        "MED12": 45,
+        "ATRX": 35,
+        "BTK": 18,
+        "XIAP": 6,
+        "STAG2": 33,
+        "SH2D1A": 4
+      }
+    }
+  },
+  "P0-1": {
+    "V3_Main_120x": {
+      "n_samples": 500,
+      "diploid_genes_total": 194624,
+      "denominator_definition": "Sum of checkpoint n_diploid_genes: diploid gene-sample pairs, never bins.",
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 1064,
+            "n": 1139,
+            "recall": 0.9341527655838455,
+            "ci95": [
+              0.9182404378623387,
+              0.9471464383020559
+            ],
+            "log2_mae": 0.05043492970123022,
+            "log2_mae_n": 1138
+          },
+          "exons_lt3": {
+            "tp": 83,
+            "n": 90,
+            "recall": 0.9222222222222223,
+            "ci95": [
+              0.8480613981740798,
+              0.9618151846827111
+            ],
+            "log2_mae": 0.06524101123595505,
+            "log2_mae_n": 89
+          },
+          "exons_ge3": {
+            "tp": 981,
+            "n": 1049,
+            "recall": 0.9351763584366063,
+            "ci95": [
+              0.9186316631979651,
+              0.9485454339337028
+            ],
+            "log2_mae": 0.049178741658722595,
+            "log2_mae_n": 1049
+          },
+          "purity_lt025": {
+            "tp": 178,
+            "n": 244,
+            "recall": 0.7295081967213115,
+            "ci95": [
+              0.6705330258225496,
+              0.7813687687074312
+            ],
+            "log2_mae": 0.06245399176954733,
+            "log2_mae_n": 243
+          },
+          "purity_ge025": {
+            "tp": 886,
+            "n": 895,
+            "recall": 0.9899441340782122,
+            "ci95": [
+              0.9809997435868715,
+              0.9947006887793094
+            ],
+            "log2_mae": 0.047171653631284914,
+            "log2_mae_n": 895
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 813,
+            "n": 822,
+            "recall": 0.9890510948905109,
+            "ci95": [
+              0.9793232582638248,
+              0.9942292213466274
+            ],
+            "log2_mae": 0.04586891727493918,
+            "log2_mae_n": 822
+          },
+          "verdict": "PASS",
+          "gate": 0.9
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 411,
+            "n": 501,
+            "recall": 0.8203592814371258,
+            "ci95": [
+              0.7843460763391055,
+              0.8514971064887344
+            ],
+            "log2_mae": 0.08335573333333333,
+            "log2_mae_n": 450
+          },
+          "exons_lt3": {
+            "tp": 55,
+            "n": 108,
+            "recall": 0.5092592592592593,
+            "ci95": [
+              0.4162913692842406,
+              0.6015910870167492
+            ],
+            "log2_mae": 0.09307614035087722,
+            "log2_mae_n": 57
+          },
+          "exons_ge3": {
+            "tp": 356,
+            "n": 393,
+            "recall": 0.905852417302799,
+            "ci95": [
+              0.8729239195231322,
+              0.9309235437635468
+            ],
+            "log2_mae": 0.08194590330788805,
+            "log2_mae_n": 393
+          },
+          "purity_lt025": {
+            "tp": 56,
+            "n": 103,
+            "recall": 0.5436893203883495,
+            "ci95": [
+              0.4476593463255318,
+              0.6365776165476932
+            ],
+            "log2_mae": 0.04647720430107527,
+            "log2_mae_n": 93
+          },
+          "purity_ge025": {
+            "tp": 355,
+            "n": 398,
+            "recall": 0.8919597989949749,
+            "ci95": [
+              0.8576304816841551,
+              0.9187951288430496
+            ],
+            "log2_mae": 0.09296274509803922,
+            "log2_mae_n": 357
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 307,
+            "n": 309,
+            "recall": 0.9935275080906149,
+            "ci95": [
+              0.9767115088097861,
+              0.9982232109992387
+            ],
+            "log2_mae": 0.09192656957928802,
+            "log2_mae_n": 309
+          },
+          "verdict": "FAIL/PARTIAL",
+          "gate": 0.9
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 7,
+            "n": 9,
+            "recall": 0.7777777777777778,
+            "ci95": [
+              0.45258896910698887,
+              0.9367748928821533
+            ],
+            "log2_mae": 0.06605375,
+            "log2_mae_n": 8
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 1,
+            "recall": 0.0,
+            "ci95": [
+              0.0,
+              0.7934506856227626
+            ],
+            "log2_mae": null,
+            "log2_mae_n": 0
+          },
+          "exons_ge3": {
+            "tp": 7,
+            "n": 8,
+            "recall": 0.875,
+            "ci95": [
+              0.5291118177871464,
+              0.9775825085499433
+            ],
+            "log2_mae": 0.06605375,
+            "log2_mae_n": 8
+          },
+          "purity_lt025": {
+            "tp": 1,
+            "n": 3,
+            "recall": 0.3333333333333333,
+            "ci95": [
+              0.06149194472039621,
+              0.7923403991979522
+            ],
+            "log2_mae": 0.03980499999999999,
+            "log2_mae_n": 2
+          },
+          "purity_ge025": {
+            "tp": 6,
+            "n": 6,
+            "recall": 1.0,
+            "ci95": [
+              0.6096657120978346,
+              1.0
+            ],
+            "log2_mae": 0.07480333333333332,
+            "log2_mae_n": 6
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 6,
+            "n": 6,
+            "recall": 1.0,
+            "ci95": [
+              0.6096657120978346,
+              1.0
+            ],
+            "log2_mae": 0.07480333333333332,
+            "log2_mae_n": 6
+          },
+          "verdict": "EXPLORATORY/UNDERPOWERED",
+          "gate": 0.9
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 1064,
+            "FP": 85,
+            "PPV": 0.9260226283724978,
+            "diploid_genes_total": 195071,
+            "diploid_FP": 85,
+            "false_rate_per_gene_sample": 0.00043573878228952533,
+            "specificity": 0.9995642612177105,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_lt3": {
+            "TP": 83,
+            "FP": 32,
+            "PPV": 0.7217391304347827,
+            "diploid_genes_total": 20021,
+            "diploid_FP": 32,
+            "false_rate_per_gene_sample": 0.0015983217621497428,
+            "specificity": 0.9984016782378503,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3": {
+            "TP": 981,
+            "FP": 53,
+            "PPV": 0.9487427466150871,
+            "diploid_genes_total": 175050,
+            "diploid_FP": 53,
+            "false_rate_per_gene_sample": 0.00030277063696086833,
+            "specificity": 0.9996972293630392,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_lt025": {
+            "TP": 178,
+            "FP": 62,
+            "PPV": 0.7416666666666667,
+            "diploid_genes_total": 38515,
+            "diploid_FP": 62,
+            "false_rate_per_gene_sample": 0.0016097624302219915,
+            "specificity": 0.998390237569778,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_ge025": {
+            "TP": 886,
+            "FP": 23,
+            "PPV": 0.9746974697469747,
+            "diploid_genes_total": 156556,
+            "diploid_FP": 23,
+            "false_rate_per_gene_sample": 0.00014691228697718387,
+            "specificity": 0.9998530877130228,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3_purity_ge025": {
+            "TP": 813,
+            "FP": 18,
+            "PPV": 0.9783393501805054,
+            "diploid_genes_total": 140478,
+            "diploid_FP": 18,
+            "false_rate_per_gene_sample": 0.0001281339426814163,
+            "specificity": 0.9998718660573186,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 411,
+            "FP": 5307,
+            "PPV": 0.07187827911857293,
+            "diploid_genes_total": 195071,
+            "diploid_FP": 5304,
+            "false_rate_per_gene_sample": 0.02719010001486638,
+            "specificity": 0.9728098999851336,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 1
+          },
+          "exons_lt3": {
+            "TP": 55,
+            "FP": 498,
+            "PPV": 0.09945750452079566,
+            "diploid_genes_total": 20021,
+            "diploid_FP": 498,
+            "false_rate_per_gene_sample": 0.02487388242345537,
+            "specificity": 0.9751261175765447,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3": {
+            "TP": 356,
+            "FP": 4809,
+            "PPV": 0.06892545982575024,
+            "diploid_genes_total": 175050,
+            "diploid_FP": 4806,
+            "false_rate_per_gene_sample": 0.027455012853470438,
+            "specificity": 0.9725449871465296,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 1
+          },
+          "purity_lt025": {
+            "TP": 56,
+            "FP": 1739,
+            "PPV": 0.03119777158774373,
+            "diploid_genes_total": 38515,
+            "diploid_FP": 1736,
+            "false_rate_per_gene_sample": 0.04507334804621576,
+            "specificity": 0.9549266519537842,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_ge025": {
+            "TP": 355,
+            "FP": 3568,
+            "PPV": 0.09049197043079277,
+            "diploid_genes_total": 156556,
+            "diploid_FP": 3568,
+            "false_rate_per_gene_sample": 0.022790566953677916,
+            "specificity": 0.9772094330463221,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 1
+          },
+          "exons_ge3_purity_ge025": {
+            "TP": 307,
+            "FP": 3287,
+            "PPV": 0.08542014468558709,
+            "diploid_genes_total": 140478,
+            "diploid_FP": 3287,
+            "false_rate_per_gene_sample": 0.023398681644100857,
+            "specificity": 0.9766013183558991,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 1
+          }
+        }
+      },
+      "denominator_reconciliation": {
+        "bed_gene_sample_pairs": 196720,
+        "bed_diploid_pairs": 195071,
+        "checkpoint_diploid_pairs": 194624
+      }
+    },
+    "RealPaired_Direct": {
+      "n_samples": 100,
+      "diploid_genes_total": 39243,
+      "denominator_definition": "Sum of checkpoint n_diploid_genes: diploid gene-sample pairs, never bins.",
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 158,
+            "n": 163,
+            "recall": 0.9693251533742331,
+            "ci95": [
+              0.9302104434665663,
+              0.9868278099835568
+            ],
+            "log2_mae": 0.06232337423312883,
+            "log2_mae_n": 163
+          },
+          "exons_lt3": {
+            "tp": 13,
+            "n": 14,
+            "recall": 0.9285714285714286,
+            "ci95": [
+              0.6853129557584889,
+              0.9872777847521093
+            ],
+            "log2_mae": 0.09899285714285712,
+            "log2_mae_n": 14
+          },
+          "exons_ge3": {
+            "tp": 145,
+            "n": 149,
+            "recall": 0.9731543624161074,
+            "ci95": [
+              0.9330127490514647,
+              0.9895118139037612
+            ],
+            "log2_mae": 0.05887791946308725,
+            "log2_mae_n": 149
+          },
+          "purity_lt025": {
+            "tp": 17,
+            "n": 17,
+            "recall": 1.0,
+            "ci95": [
+              0.8156818649911483,
+              1.0
+            ],
+            "log2_mae": 0.048081176470588224,
+            "log2_mae_n": 17
+          },
+          "purity_ge025": {
+            "tp": 141,
+            "n": 146,
+            "recall": 0.9657534246575342,
+            "ci95": [
+              0.9223410974481712,
+              0.9852848765003517
+            ],
+            "log2_mae": 0.06398171232876712,
+            "log2_mae_n": 146
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 131,
+            "n": 135,
+            "recall": 0.9703703703703703,
+            "ci95": [
+              0.9262938277804393,
+              0.9884185432845556
+            ],
+            "log2_mae": 0.06158962962962962,
+            "log2_mae_n": 135
+          },
+          "verdict": "PASS",
+          "gate": 0.9
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 43,
+            "n": 51,
+            "recall": 0.8431372549019608,
+            "ci95": [
+              0.7198955322701224,
+              0.9183077677995128
+            ],
+            "log2_mae": 0.13347139534883723,
+            "log2_mae_n": 43
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 8,
+            "recall": 0.0,
+            "ci95": [
+              0.0,
+              0.32440756488388023
+            ],
+            "log2_mae": null,
+            "log2_mae_n": 0
+          },
+          "exons_ge3": {
+            "tp": 43,
+            "n": 43,
+            "recall": 1.0,
+            "ci95": [
+              0.9179901967742088,
+              1.0
+            ],
+            "log2_mae": 0.13347139534883723,
+            "log2_mae_n": 43
+          },
+          "purity_lt025": {
+            "tp": 1,
+            "n": 2,
+            "recall": 0.5,
+            "ci95": [
+              0.09453120573423074,
+              0.9054687942657693
+            ],
+            "log2_mae": 0.16415000000000002,
+            "log2_mae_n": 1
+          },
+          "purity_ge025": {
+            "tp": 42,
+            "n": 49,
+            "recall": 0.8571428571428571,
+            "ci95": [
+              0.7333229377608557,
+              0.9290357627959323
+            ],
+            "log2_mae": 0.1327409523809524,
+            "log2_mae_n": 42
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 42,
+            "n": 42,
+            "recall": 1.0,
+            "ci95": [
+              0.916201209134296,
+              0.9999999999999999
+            ],
+            "log2_mae": 0.1327409523809524,
+            "log2_mae_n": 42
+          },
+          "verdict": "FAIL/PARTIAL",
+          "gate": 0.9
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 2,
+            "n": 2,
+            "recall": 1.0,
+            "ci95": [
+              0.34238022750665303,
+              1.0
+            ],
+            "log2_mae": 0.006209999999999993,
+            "log2_mae_n": 2
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 0,
+            "recall": null,
+            "ci95": null,
+            "log2_mae": null,
+            "log2_mae_n": 0
+          },
+          "exons_ge3": {
+            "tp": 2,
+            "n": 2,
+            "recall": 1.0,
+            "ci95": [
+              0.34238022750665303,
+              1.0
+            ],
+            "log2_mae": 0.006209999999999993,
+            "log2_mae_n": 2
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 0,
+            "recall": null,
+            "ci95": null,
+            "log2_mae": null,
+            "log2_mae_n": 0
+          },
+          "purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "recall": 1.0,
+            "ci95": [
+              0.34238022750665303,
+              1.0
+            ],
+            "log2_mae": 0.006209999999999993,
+            "log2_mae_n": 2
+          },
+          "exons_ge3_purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "recall": 1.0,
+            "ci95": [
+              0.34238022750665303,
+              1.0
+            ],
+            "log2_mae": 0.006209999999999993,
+            "log2_mae_n": 2
+          },
+          "verdict": "EXPLORATORY/UNDERPOWERED",
+          "gate": 0.9
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 158,
+            "FP": 15,
+            "PPV": 0.9132947976878613,
+            "diploid_genes_total": 39335,
+            "diploid_FP": 15,
+            "false_rate_per_gene_sample": 0.0003813397737384009,
+            "specificity": 0.9996186602262616,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_lt3": {
+            "TP": 13,
+            "FP": 8,
+            "PPV": 0.6190476190476191,
+            "diploid_genes_total": 4079,
+            "diploid_FP": 8,
+            "false_rate_per_gene_sample": 0.001961265015935278,
+            "specificity": 0.9980387349840647,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3": {
+            "TP": 145,
+            "FP": 7,
+            "PPV": 0.9539473684210527,
+            "diploid_genes_total": 35256,
+            "diploid_FP": 7,
+            "false_rate_per_gene_sample": 0.00019854776491944634,
+            "specificity": 0.9998014522350805,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_lt025": {
+            "TP": 17,
+            "FP": 12,
+            "PPV": 0.5862068965517241,
+            "diploid_genes_total": 8043,
+            "diploid_FP": 12,
+            "false_rate_per_gene_sample": 0.0014919806042521448,
+            "specificity": 0.9985080193957478,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_ge025": {
+            "TP": 141,
+            "FP": 3,
+            "PPV": 0.9791666666666666,
+            "diploid_genes_total": 31292,
+            "diploid_FP": 3,
+            "false_rate_per_gene_sample": 9.587114917550812e-05,
+            "specificity": 0.9999041288508245,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3_purity_ge025": {
+            "TP": 131,
+            "FP": 2,
+            "PPV": 0.9849624060150376,
+            "diploid_genes_total": 28071,
+            "diploid_FP": 2,
+            "false_rate_per_gene_sample": 7.124790709272915e-05,
+            "specificity": 0.9999287520929073,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 43,
+            "FP": 1095,
+            "PPV": 0.037785588752196834,
+            "diploid_genes_total": 39335,
+            "diploid_FP": 1095,
+            "false_rate_per_gene_sample": 0.027837803482903267,
+            "specificity": 0.9721621965170968,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_lt3": {
+            "TP": 0,
+            "FP": 102,
+            "PPV": 0.0,
+            "diploid_genes_total": 4079,
+            "diploid_FP": 102,
+            "false_rate_per_gene_sample": 0.0250061289531748,
+            "specificity": 0.9749938710468252,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3": {
+            "TP": 43,
+            "FP": 993,
+            "PPV": 0.041505791505791506,
+            "diploid_genes_total": 35256,
+            "diploid_FP": 993,
+            "false_rate_per_gene_sample": 0.028165418652144315,
+            "specificity": 0.9718345813478557,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_lt025": {
+            "TP": 1,
+            "FP": 374,
+            "PPV": 0.0026666666666666666,
+            "diploid_genes_total": 8043,
+            "diploid_FP": 374,
+            "false_rate_per_gene_sample": 0.04650006216585851,
+            "specificity": 0.9534999378341414,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "purity_ge025": {
+            "TP": 42,
+            "FP": 721,
+            "PPV": 0.05504587155963303,
+            "diploid_genes_total": 31292,
+            "diploid_FP": 721,
+            "false_rate_per_gene_sample": 0.023041032851847117,
+            "specificity": 0.9769589671481529,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          },
+          "exons_ge3_purity_ge025": {
+            "TP": 42,
+            "FP": 669,
+            "PPV": 0.05907172995780591,
+            "diploid_genes_total": 28071,
+            "diploid_FP": 669,
+            "false_rate_per_gene_sample": 0.0238324249225179,
+            "specificity": 0.9761675750774821,
+            "other_deletion_truth_calls_excluded_from_TP_FP": 0
+          }
+        }
+      },
+      "denominator_reconciliation": {
+        "bed_gene_sample_pairs": 39551,
+        "bed_diploid_pairs": 39335,
+        "checkpoint_diploid_pairs": 39243
+      }
+    }
+  },
+  "P0-2": {
+    "OP_A": {
+      "SNV": {
+        "overall": {
+          "tp": 2735,
+          "n": 3115,
+          "recall": 0.8780096308186196,
+          "ci95": [
+            0.8660487369061095,
+            0.8890393402193241
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 83,
+          "n": 355,
+          "recall": 0.23380281690140844,
+          "ci95": [
+            0.19276816867525873,
+            0.2805368373261813
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 385,
+          "n": 438,
+          "recall": 0.8789954337899544,
+          "ci95": [
+            0.8451128875495152,
+            0.9062878544409069
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 2267,
+          "n": 2322,
+          "recall": 0.9763135228251507,
+          "ci95": [
+            0.9692967478203822,
+            0.981756898424957
+          ]
+        },
+        "repeat_true": {
+          "tp": 227,
+          "n": 264,
+          "recall": 0.8598484848484849,
+          "ci95": [
+            0.8127945720484582,
+            0.8965802978337847
+          ]
+        },
+        "repeat_false": {
+          "tp": 2508,
+          "n": 2851,
+          "recall": 0.8796913363732024,
+          "ci95": [
+            0.8672359153366151,
+            0.8911249363004279
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 5,
+          "n": 30,
+          "recall": 0.16666666666666666,
+          "ci95": [
+            0.0733654237184855,
+            0.3356435050641603
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 78,
+          "n": 325,
+          "recall": 0.24,
+          "ci95": [
+            0.19677729968341146,
+            0.28929723420877074
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 36,
+          "n": 40,
+          "recall": 0.9,
+          "ci95": [
+            0.7694822477247771,
+            0.9604204713173936
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 349,
+          "n": 398,
+          "recall": 0.8768844221105527,
+          "ci95": [
+            0.8409547530405154,
+            0.9056083340048736
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 186,
+          "n": 194,
+          "recall": 0.9587628865979382,
+          "ci95": [
+            0.920751471232418,
+            0.9789588375220447
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 2081,
+          "n": 2128,
+          "recall": 0.9779135338345865,
+          "ci95": [
+            0.9707546478432385,
+            0.9833500730233786
+          ]
+        },
+        "gate": 0.9,
+        "status": "FAIL",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "de_novo_SNV": {
+        "overall": {
+          "tp": 158,
+          "n": 184,
+          "recall": 0.8586956521739131,
+          "ci95": [
+            0.8010091104437027,
+            0.9017111560444417
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 5,
+          "n": 26,
+          "recall": 0.19230769230769232,
+          "ci95": [
+            0.0850706114894241,
+            0.3787625711931699
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 17,
+          "n": 19,
+          "recall": 0.8947368421052632,
+          "ci95": [
+            0.6860591728889099,
+            0.9706414397011299
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 136,
+          "n": 139,
+          "recall": 0.9784172661870504,
+          "ci95": [
+            0.9384690385323257,
+            0.992633185556215
+          ]
+        },
+        "repeat_true": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "repeat_false": {
+          "tp": 158,
+          "n": 184,
+          "recall": 0.8586956521739131,
+          "ci95": [
+            0.8010091104437027,
+            0.9017111560444417
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 5,
+          "n": 26,
+          "recall": 0.19230769230769232,
+          "ci95": [
+            0.0850706114894241,
+            0.3787625711931699
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 17,
+          "n": 19,
+          "recall": 0.8947368421052632,
+          "ci95": [
+            0.6860591728889099,
+            0.9706414397011299
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 136,
+          "n": 139,
+          "recall": 0.9784172661870504,
+          "ci95": [
+            0.9384690385323257,
+            0.992633185556215
+          ]
+        },
+        "gate": 0.9,
+        "status": "FAIL",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "DEL_1_5bp": {
+        "overall": {
+          "tp": 225,
+          "n": 256,
+          "recall": 0.87890625,
+          "ci95": [
+            0.8332442794764335,
+            0.9133648293258357
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 5,
+          "n": 24,
+          "recall": 0.20833333333333334,
+          "ci95": [
+            0.09244825352851857,
+            0.40470453253188665
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 34,
+          "n": 40,
+          "recall": 0.85,
+          "ci95": [
+            0.709276756335103,
+            0.9293881228267964
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 186,
+          "n": 192,
+          "recall": 0.96875,
+          "ci95": [
+            0.9335100828038957,
+            0.9856007177585223
+          ]
+        },
+        "repeat_true": {
+          "tp": 93,
+          "n": 108,
+          "recall": 0.8611111111111112,
+          "ci95": [
+            0.7834258825797703,
+            0.9139899131588275
+          ]
+        },
+        "repeat_false": {
+          "tp": 132,
+          "n": 148,
+          "recall": 0.8918918918918919,
+          "ci95": [
+            0.8316021691644995,
+            0.9323525563823722
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 2,
+          "n": 12,
+          "recall": 0.16666666666666666,
+          "ci95": [
+            0.04696514218385378,
+            0.4480308622529734
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 3,
+          "n": 12,
+          "recall": 0.25,
+          "ci95": [
+            0.08894166839405471,
+            0.5323053349335657
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 10,
+          "n": 12,
+          "recall": 0.8333333333333334,
+          "ci95": [
+            0.5519691377470266,
+            0.9530348578161463
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 24,
+          "n": 28,
+          "recall": 0.8571428571428571,
+          "ci95": [
+            0.685101978364747,
+            0.9430099468025059
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 81,
+          "n": 84,
+          "recall": 0.9642857142857143,
+          "ci95": [
+            0.9001830642748655,
+            0.9877803307686647
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 105,
+          "n": 108,
+          "recall": 0.9722222222222222,
+          "ci95": [
+            0.9214966112497636,
+            0.9905086601007103
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "DEL_gt5bp": {
+        "overall": {
+          "tp": 100,
+          "n": 116,
+          "recall": 0.8620689655172413,
+          "ci95": [
+            0.787644450634584,
+            0.913281596382919
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 5,
+          "n": 9,
+          "recall": 0.5555555555555556,
+          "ci95": [
+            0.26665129349549305,
+            0.8112214789023355
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 10,
+          "n": 15,
+          "recall": 0.6666666666666666,
+          "ci95": [
+            0.41713547738519774,
+            0.8482367556028526
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 85,
+          "n": 92,
+          "recall": 0.9239130434782609,
+          "ci95": [
+            0.8511875992283273,
+            0.9626564402903846
+          ]
+        },
+        "repeat_true": {
+          "tp": 10,
+          "n": 13,
+          "recall": 0.7692307692307693,
+          "ci95": [
+            0.49743624053272495,
+            0.9182047128150143
+          ]
+        },
+        "repeat_false": {
+          "tp": 90,
+          "n": 103,
+          "recall": 0.8737864077669902,
+          "ci95": [
+            0.7959587945728204,
+            0.9247352211203261
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 1,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.7934506856227626
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 5,
+          "n": 8,
+          "recall": 0.625,
+          "ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 1,
+          "n": 2,
+          "recall": 0.5,
+          "ci95": [
+            0.09453120573423074,
+            0.9054687942657693
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 9,
+          "n": 13,
+          "recall": 0.6923076923076923,
+          "ci95": [
+            0.42369343180549035,
+            0.8731929634428948
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 9,
+          "n": 10,
+          "recall": 0.9,
+          "ci95": [
+            0.5958499732047615,
+            0.9821237869049271
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 76,
+          "n": 82,
+          "recall": 0.926829268292683,
+          "ci95": [
+            0.8494215619114518,
+            0.9660352227433409
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "INS_1_5bp": {
+        "overall": {
+          "tp": 96,
+          "n": 115,
+          "recall": 0.8347826086956521,
+          "ci95": [
+            0.7563201697359354,
+            0.8916018665980028
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 2,
+          "n": 12,
+          "recall": 0.16666666666666666,
+          "ci95": [
+            0.04696514218385378,
+            0.4480308622529734
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 10,
+          "n": 15,
+          "recall": 0.6666666666666666,
+          "ci95": [
+            0.41713547738519774,
+            0.8482367556028526
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 84,
+          "n": 88,
+          "recall": 0.9545454545454546,
+          "ci95": [
+            0.8888825522678235,
+            0.9821837507640928
+          ]
+        },
+        "repeat_true": {
+          "tp": 44,
+          "n": 53,
+          "recall": 0.8301886792452831,
+          "ci95": [
+            0.7077471971890396,
+            0.9080005462038102
+          ]
+        },
+        "repeat_false": {
+          "tp": 52,
+          "n": 62,
+          "recall": 0.8387096774193549,
+          "ci95": [
+            0.7279366398602256,
+            0.9099593112969091
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 4,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.4898908364545973
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 2,
+          "n": 8,
+          "recall": 0.25,
+          "ci95": [
+            0.071479212752109,
+            0.5907245696898311
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 5,
+          "n": 7,
+          "recall": 0.7142857142857143,
+          "ci95": [
+            0.35893445183261935,
+            0.9177810759959433
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 5,
+          "n": 8,
+          "recall": 0.625,
+          "ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 39,
+          "n": 42,
+          "recall": 0.9285714285714286,
+          "ci95": [
+            0.8099057319884169,
+            0.9754095901266941
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 45,
+          "n": 46,
+          "recall": 0.9782608695652174,
+          "ci95": [
+            0.8866470547848865,
+            0.9961521457419497
+          ]
+        },
+        "gate": 0.85,
+        "status": "FAIL",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "INS_gt5bp": {
+        "overall": {
+          "tp": 15,
+          "n": 16,
+          "recall": 0.9375,
+          "ci95": [
+            0.7167126242970107,
+            0.9888806552353576
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010": {
+          "tp": 15,
+          "n": 16,
+          "recall": 0.9375,
+          "ci95": [
+            0.7167126242970107,
+            0.9888806552353576
+          ]
+        },
+        "repeat_true": {
+          "tp": 2,
+          "n": 2,
+          "recall": 1.0,
+          "ci95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "repeat_false": {
+          "tp": 13,
+          "n": 14,
+          "recall": 0.9285714285714286,
+          "ci95": [
+            0.6853129557584889,
+            0.9872777847521093
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 2,
+          "n": 2,
+          "recall": 1.0,
+          "ci95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 13,
+          "n": 14,
+          "recall": 0.9285714285714286,
+          "ci95": [
+            0.6853129557584889,
+            0.9872777847521093
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "MNV": {
+        "overall": {
+          "tp": 0,
+          "n": 94,
+          "recall": 0.0,
+          "ci95": [
+            -3.469446951953614e-18,
+            0.03926207629154474
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 0,
+          "n": 11,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 0,
+          "n": 7,
+          "recall": 0.0,
+          "ci95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 0,
+          "n": 76,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.048113585065137326
+          ]
+        },
+        "repeat_true": {
+          "tp": 0,
+          "n": 13,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "repeat_false": {
+          "tp": 0,
+          "n": 81,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.045278085432415204
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 3,
+          "recall": 0.0,
+          "ci95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 0,
+          "n": 8,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.32440756488388023
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 2,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.6576197724933469
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 0,
+          "n": 5,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 0,
+          "n": 8,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.32440756488388023
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 0,
+          "n": 68,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.053471336520070537
+          ]
+        },
+        "gate": null,
+        "status": "NOT_APPLICABLE",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      }
+    },
+    "OP_B": {
+      "SNV": {
+        "overall": {
+          "tp": 2763,
+          "n": 3115,
+          "recall": 0.8869983948635634,
+          "ci95": [
+            0.8754004598628933,
+            0.8976430025360111
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 103,
+          "n": 355,
+          "recall": 0.29014084507042254,
+          "ci95": [
+            0.24537811895159528,
+            0.33939672704954
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 392,
+          "n": 438,
+          "recall": 0.8949771689497716,
+          "ci95": [
+            0.8627510258308053,
+            0.9203352896170438
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 2268,
+          "n": 2322,
+          "recall": 0.9767441860465116,
+          "ci95": [
+            0.9697812551166598,
+            0.9821322949679607
+          ]
+        },
+        "repeat_true": {
+          "tp": 231,
+          "n": 264,
+          "recall": 0.875,
+          "ci95": [
+            0.8296514755458679,
+            0.9095918099103639
+          ]
+        },
+        "repeat_false": {
+          "tp": 2532,
+          "n": 2851,
+          "recall": 0.8881094352858646,
+          "ci95": [
+            0.8760119700607566,
+            0.8991624247072695
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 7,
+          "n": 30,
+          "recall": 0.23333333333333334,
+          "ci95": [
+            0.11792388144489496,
+            0.40928326158122164
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 96,
+          "n": 325,
+          "recall": 0.2953846153846154,
+          "ci95": [
+            0.2484081474111656,
+            0.3471416336992501
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 38,
+          "n": 40,
+          "recall": 0.95,
+          "ci95": [
+            0.8349612263085903,
+            0.9861793326138516
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 354,
+          "n": 398,
+          "recall": 0.8894472361809045,
+          "ci95": [
+            0.854839510428082,
+            0.9166090128521532
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 186,
+          "n": 194,
+          "recall": 0.9587628865979382,
+          "ci95": [
+            0.920751471232418,
+            0.9789588375220447
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 2082,
+          "n": 2128,
+          "recall": 0.9783834586466166,
+          "ci95": [
+            0.9712882312982747,
+            0.983754645636058
+          ]
+        },
+        "gate": 0.9,
+        "status": "FAIL",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "de_novo_SNV": {
+        "overall": {
+          "tp": 159,
+          "n": 184,
+          "recall": 0.8641304347826086,
+          "ci95": [
+            0.8071203727810997,
+            0.9062471704720166
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 6,
+          "n": 26,
+          "recall": 0.23076923076923078,
+          "ci95": [
+            0.11033849405783291,
+            0.42051554078943687
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 17,
+          "n": 19,
+          "recall": 0.8947368421052632,
+          "ci95": [
+            0.6860591728889099,
+            0.9706414397011299
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 136,
+          "n": 139,
+          "recall": 0.9784172661870504,
+          "ci95": [
+            0.9384690385323257,
+            0.992633185556215
+          ]
+        },
+        "repeat_true": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "repeat_false": {
+          "tp": 159,
+          "n": 184,
+          "recall": 0.8641304347826086,
+          "ci95": [
+            0.8071203727810997,
+            0.9062471704720166
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 6,
+          "n": 26,
+          "recall": 0.23076923076923078,
+          "ci95": [
+            0.11033849405783291,
+            0.42051554078943687
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 17,
+          "n": 19,
+          "recall": 0.8947368421052632,
+          "ci95": [
+            0.6860591728889099,
+            0.9706414397011299
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 136,
+          "n": 139,
+          "recall": 0.9784172661870504,
+          "ci95": [
+            0.9384690385323257,
+            0.992633185556215
+          ]
+        },
+        "gate": 0.9,
+        "status": "FAIL",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "DEL_1_5bp": {
+        "overall": {
+          "tp": 238,
+          "n": 256,
+          "recall": 0.9296875,
+          "ci95": [
+            0.8916056708459876,
+            0.9550644525380292
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 12,
+          "n": 24,
+          "recall": 0.5,
+          "ci95": [
+            0.3142742581957335,
+            0.6857257418042665
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 40,
+          "n": 40,
+          "recall": 1.0,
+          "ci95": [
+            0.9123783988027135,
+            1.0000000000000002
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 186,
+          "n": 192,
+          "recall": 0.96875,
+          "ci95": [
+            0.9335100828038957,
+            0.9856007177585223
+          ]
+        },
+        "repeat_true": {
+          "tp": 100,
+          "n": 108,
+          "recall": 0.9259259259259259,
+          "ci95": [
+            0.8606032385435969,
+            0.9619897513019287
+          ]
+        },
+        "repeat_false": {
+          "tp": 138,
+          "n": 148,
+          "recall": 0.9324324324324325,
+          "ci95": [
+            0.8800967458634464,
+            0.9628877788779292
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 7,
+          "n": 12,
+          "recall": 0.5833333333333334,
+          "ci95": [
+            0.31951131254954973,
+            0.8067396863412435
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 5,
+          "n": 12,
+          "recall": 0.4166666666666667,
+          "ci95": [
+            0.19326031365875665,
+            0.6804886874504503
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 12,
+          "n": 12,
+          "recall": 1.0,
+          "ci95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 28,
+          "n": 28,
+          "recall": 1.0,
+          "ci95": [
+            0.8793566952341543,
+            0.9999999999999998
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 81,
+          "n": 84,
+          "recall": 0.9642857142857143,
+          "ci95": [
+            0.9001830642748655,
+            0.9877803307686647
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 105,
+          "n": 108,
+          "recall": 0.9722222222222222,
+          "ci95": [
+            0.9214966112497636,
+            0.9905086601007103
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "DEL_gt5bp": {
+        "overall": {
+          "tp": 105,
+          "n": 116,
+          "recall": 0.9051724137931034,
+          "ci95": [
+            0.8381469876245371,
+            0.9462226364188591
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 6,
+          "n": 9,
+          "recall": 0.6666666666666666,
+          "ci95": [
+            0.3542021355803963,
+            0.879416181613089
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 13,
+          "n": 15,
+          "recall": 0.8666666666666667,
+          "ci95": [
+            0.6211801716767764,
+            0.9626387408969346
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 86,
+          "n": 92,
+          "recall": 0.9347826086956522,
+          "ci95": [
+            0.8649420387269413,
+            0.9697697966768659
+          ]
+        },
+        "repeat_true": {
+          "tp": 11,
+          "n": 13,
+          "recall": 0.8461538461538461,
+          "ci95": [
+            0.5776536898051745,
+            0.9567418216419186
+          ]
+        },
+        "repeat_false": {
+          "tp": 94,
+          "n": 103,
+          "recall": 0.912621359223301,
+          "ci95": [
+            0.8422225372494128,
+            0.9533487787754893
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 1,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.7934506856227626
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 6,
+          "n": 8,
+          "recall": 0.75,
+          "ci95": [
+            0.40927543031016883,
+            0.9285207872478909
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 2,
+          "n": 2,
+          "recall": 1.0,
+          "ci95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 11,
+          "n": 13,
+          "recall": 0.8461538461538461,
+          "ci95": [
+            0.5776536898051745,
+            0.9567418216419186
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 9,
+          "n": 10,
+          "recall": 0.9,
+          "ci95": [
+            0.5958499732047615,
+            0.9821237869049271
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 77,
+          "n": 82,
+          "recall": 0.9390243902439024,
+          "ci95": [
+            0.8650795049984596,
+            0.973676044932184
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "INS_1_5bp": {
+        "overall": {
+          "tp": 103,
+          "n": 115,
+          "recall": 0.8956521739130435,
+          "ci95": [
+            0.8264310773606731,
+            0.9392949655794358
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 6,
+          "n": 12,
+          "recall": 0.5,
+          "ci95": [
+            0.2537815976337061,
+            0.7462184023662939
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 13,
+          "n": 15,
+          "recall": 0.8666666666666667,
+          "ci95": [
+            0.6211801716767764,
+            0.9626387408969346
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 84,
+          "n": 88,
+          "recall": 0.9545454545454546,
+          "ci95": [
+            0.8888825522678235,
+            0.9821837507640928
+          ]
+        },
+        "repeat_true": {
+          "tp": 46,
+          "n": 53,
+          "recall": 0.8679245283018868,
+          "ci95": [
+            0.7515974469109508,
+            0.9345214671553674
+          ]
+        },
+        "repeat_false": {
+          "tp": 57,
+          "n": 62,
+          "recall": 0.9193548387096774,
+          "ci95": [
+            0.8247142865138739,
+            0.9650616530140073
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 1,
+          "n": 4,
+          "recall": 0.25,
+          "ci95": [
+            0.04558726080970055,
+            0.6993581574175981
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 5,
+          "n": 8,
+          "recall": 0.625,
+          "ci95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 6,
+          "n": 7,
+          "recall": 0.8571428571428571,
+          "ci95": [
+            0.4868721707256811,
+            0.9743203756552565
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 7,
+          "n": 8,
+          "recall": 0.875,
+          "ci95": [
+            0.5291118177871464,
+            0.9775825085499433
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 39,
+          "n": 42,
+          "recall": 0.9285714285714286,
+          "ci95": [
+            0.8099057319884169,
+            0.9754095901266941
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 45,
+          "n": 46,
+          "recall": 0.9782608695652174,
+          "ci95": [
+            0.8866470547848865,
+            0.9961521457419497
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "INS_gt5bp": {
+        "overall": {
+          "tp": 16,
+          "n": 16,
+          "recall": 1.0,
+          "ci95": [
+            0.8063923194655637,
+            1.0000000000000002
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010": {
+          "tp": 16,
+          "n": 16,
+          "recall": 1.0,
+          "ci95": [
+            0.8063923194655637,
+            1.0000000000000002
+          ]
+        },
+        "repeat_true": {
+          "tp": 2,
+          "n": 2,
+          "recall": 1.0,
+          "ci95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "repeat_false": {
+          "tp": 14,
+          "n": 14,
+          "recall": 1.0,
+          "ci95": [
+            0.7846891972623643,
+            1.0
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 0,
+          "n": 0,
+          "recall": null,
+          "ci95": null
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 2,
+          "n": 2,
+          "recall": 1.0,
+          "ci95": [
+            0.34238022750665303,
+            1.0
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 14,
+          "n": 14,
+          "recall": 1.0,
+          "ci95": [
+            0.7846891972623643,
+            1.0
+          ]
+        },
+        "gate": 0.85,
+        "status": "PASS",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      },
+      "MNV": {
+        "overall": {
+          "tp": 0,
+          "n": 94,
+          "recall": 0.0,
+          "ci95": [
+            -3.469446951953614e-18,
+            0.03926207629154474
+          ]
+        },
+        "vaf_lt005": {
+          "tp": 0,
+          "n": 11,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.2588329669680317
+          ]
+        },
+        "vaf_005_010": {
+          "tp": 0,
+          "n": 7,
+          "recall": 0.0,
+          "ci95": [
+            5.551115123125783e-17,
+            0.35433043506668743
+          ]
+        },
+        "vaf_ge010": {
+          "tp": 0,
+          "n": 76,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.048113585065137326
+          ]
+        },
+        "repeat_true": {
+          "tp": 0,
+          "n": 13,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.22809537235419838
+          ]
+        },
+        "repeat_false": {
+          "tp": 0,
+          "n": 81,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.045278085432415204
+          ]
+        },
+        "vaf_lt005_repeat_True": {
+          "tp": 0,
+          "n": 3,
+          "recall": 0.0,
+          "ci95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "vaf_lt005_repeat_False": {
+          "tp": 0,
+          "n": 8,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.32440756488388023
+          ]
+        },
+        "vaf_005_010_repeat_True": {
+          "tp": 0,
+          "n": 2,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.6576197724933469
+          ]
+        },
+        "vaf_005_010_repeat_False": {
+          "tp": 0,
+          "n": 5,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.43448246478317476
+          ]
+        },
+        "vaf_ge010_repeat_True": {
+          "tp": 0,
+          "n": 8,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.32440756488388023
+          ]
+        },
+        "vaf_ge010_repeat_False": {
+          "tp": 0,
+          "n": 68,
+          "recall": 0.0,
+          "ci95": [
+            0.0,
+            0.053471336520070537
+          ]
+        },
+        "gate": null,
+        "status": "NOT_APPLICABLE",
+        "gate_scope": "Indel 0.85 gate applies to 1\u201320 bp; gt5 class checkpoint lacks lengths to isolate >20 bp"
+      }
+    }
+  },
+  "P0-4": {
+    "V3_Main_120x": {
+      "OP_A": {
+        "Exact MNV (LoFreq 2.1.5)": {
+          "tp": 0,
+          "n": 94,
+          "recall": 0.0,
+          "ci95": [
+            -3.469446951953614e-18,
+            0.03926207629154474
+          ],
+          "status": "FAIL for exact MNV calling"
+        },
+        "Constituent-inclusive SNV recovery (LoFreq)": {
+          "tp": 82,
+          "n": 94,
+          "recall": 0.8723404255319149,
+          "ci95": [
+            0.790001273429011,
+            0.9254418612474983
+          ]
+        },
+        "Physical BAM read-level cis-phasing verification": {
+          "tp": 89,
+          "n": 94,
+          "recall": 0.9468085106382979,
+          "ci95": [
+            0.8814635102974011,
+            0.97706825131441
+          ]
+        }
+      },
+      "OP_B": {
+        "Exact MNV (LoFreq 2.1.5)": {
+          "tp": 0,
+          "n": 94,
+          "recall": 0.0,
+          "ci95": [
+            -3.469446951953614e-18,
+            0.03926207629154474
+          ],
+          "status": "FAIL for exact MNV calling"
+        },
+        "Constituent-inclusive SNV recovery (LoFreq)": {
+          "tp": 82,
+          "n": 94,
+          "recall": 0.8723404255319149,
+          "ci95": [
+            0.790001273429011,
+            0.9254418612474983
+          ]
+        },
+        "Physical BAM read-level cis-phasing verification": {
+          "tp": 89,
+          "n": 94,
+          "recall": 0.9468085106382979,
+          "ci95": [
+            0.8814635102974011,
+            0.97706825131441
+          ]
+        }
+      }
+    },
+    "RealPaired_Direct": {
+      "OP_A": {
+        "Exact MNV (LoFreq 2.1.5)": {
+          "tp": 1,
+          "n": 18,
+          "recall": 0.05555555555555555,
+          "ci95": [
+            0.009875190978303097,
+            0.25757300781872594
+          ],
+          "status": "FAIL for exact MNV calling"
+        },
+        "Constituent-inclusive SNV recovery (LoFreq)": {
+          "tp": 16,
+          "n": 18,
+          "recall": 0.8888888888888888,
+          "ci95": [
+            0.672002348698212,
+            0.9689804773543876
+          ]
+        },
+        "Physical BAM read-level cis-phasing verification": {
+          "tp": 15,
+          "n": 18,
+          "recall": 0.8333333333333334,
+          "ci95": [
+            0.6077796189608428,
+            0.9416342319413856
+          ]
+        }
+      },
+      "OP_B": {
+        "Exact MNV (LoFreq 2.1.5)": {
+          "tp": 1,
+          "n": 18,
+          "recall": 0.05555555555555555,
+          "ci95": [
+            0.009875190978303097,
+            0.25757300781872594
+          ],
+          "status": "FAIL for exact MNV calling"
+        },
+        "Constituent-inclusive SNV recovery (LoFreq)": {
+          "tp": 16,
+          "n": 18,
+          "recall": 0.8888888888888888,
+          "ci95": [
+            0.672002348698212,
+            0.9689804773543876
+          ]
+        },
+        "Physical BAM read-level cis-phasing verification": {
+          "tp": 15,
+          "n": 18,
+          "recall": 0.8333333333333334,
+          "ci95": [
+            0.6077796189608428,
+            0.9416342319413856
+          ]
+        }
+      }
+    }
+  },
+  "P0-3": {
+    "U1": {
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.717973107041468,
+          "ci95": [
+            0.7060133597931012,
+            0.732503336100834
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.6733428314938046,
+          "ci95": [
+            0.6614212516945379,
+            0.6874573816301643
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.6843933870742658,
+          "ci95": [
+            0.6702306277911566,
+            0.6987563176698735
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.7272417887505036,
+          "ci95": [
+            0.7158661600083871,
+            0.7412708546863277
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.6826737111325153,
+          "ci95": [
+            0.6686481156772534,
+            0.6972549562512466
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.7402985627946064,
+          "ci95": [
+            0.7273327388286933,
+            0.7528273884394087
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.00933087963871071,
+          "ci95": [
+            -0.0038787767845565443,
+            0.022684652183215796
+          ],
+          "one_sided_pvalue": 0.10723192019950124,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": -0.001719675941750487,
+          "ci95": [
+            -0.01494454830476794,
+            0.010783508327919864
+          ],
+          "one_sided_pvalue": 0.6309226932668329,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "V2_Decoupled": {
+          "delta_auroc": -0.0352993959089527,
+          "ci95": [
+            -0.046364042219212406,
+            -0.02437533522336268
+          ],
+          "one_sided_pvalue": 1.0,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        }
+      },
+      "gap_V3_minus_TRTR": -0.05762485166209108,
+      "verdict": "PARTIAL/FAIL: gap exceeds 0.05; W0 comparison non-significant"
+    },
+    "U2": {
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.47518471983057403,
+          "ci95": [
+            0.45744661693941935,
+            0.49193206708169274
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.8328312240976399,
+          "ci95": [
+            0.8184205377221451,
+            0.8491957981294102
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.8478220736836484,
+          "ci95": [
+            0.8339887557747004,
+            0.8627369473830101
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.8695291302562523,
+          "ci95": [
+            0.8580723874028726,
+            0.8831309804060747
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.837246573462658,
+          "ci95": [
+            0.8231353509771036,
+            0.851643194476844
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.8776394752795229,
+          "ci95": [
+            0.8665083295806149,
+            0.8899345045384429
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.004415349365018084,
+          "ci95": [
+            -0.0085388621242675,
+            0.016375994929411948
+          ],
+          "one_sided_pvalue": 0.24438902743142144,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": -0.010575500220990408,
+          "ci95": [
+            -0.024212961969420625,
+            0.0015949845655514798
+          ],
+          "one_sided_pvalue": 0.940149625935162,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "V2_Decoupled": {
+          "delta_auroc": 0.36206185363208393,
+          "ci95": [
+            0.3399877342102351,
+            0.38410132329327973
+          ],
+          "one_sided_pvalue": 0.0024937655860349127,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        }
+      },
+      "gap_V3_minus_TRTR": -0.040392901816864946,
+      "verdict": "PASS vs V2; NOT SIGNIFICANT vs W0"
+    },
+    "U3": {
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.9132764794270916,
+          "ci95": [
+            0.8921102234473964,
+            0.9366701969226923
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.8991402645012095,
+          "ci95": [
+            0.8735235793348476,
+            0.9261810973605995
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.9082438164050427,
+          "ci95": [
+            0.880972610694276,
+            0.9349202141000528
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.9105936357726696,
+          "ci95": [
+            0.8857219030977891,
+            0.9359690872905362
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.9141450067670536,
+          "ci95": [
+            0.8902879724532966,
+            0.93802418541913
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.9192229610921065,
+          "ci95": [
+            0.8965415540574344,
+            0.9428834279391032
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.015004742265844029,
+          "ci95": [
+            0.0020758407442075344,
+            0.027865622833673154
+          ],
+          "one_sided_pvalue": 0.02493765586034913,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": 0.005901190362010866,
+          "ci95": [
+            -0.002236146360057589,
+            0.014465783408241959
+          ],
+          "one_sided_pvalue": 0.09725685785536159,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        },
+        "V2_Decoupled": {
+          "delta_auroc": 0.0008685273399620108,
+          "ci95": [
+            -0.008698974568840133,
+            0.00936077273672815
+          ],
+          "one_sided_pvalue": 0.45885286783042395,
+          "bootstrap_unit": "patient",
+          "n_bootstrap": 400
+        }
+      },
+      "gap_V3_minus_TRTR": -0.00507795432505298,
+      "verdict": "PASS AUROC and vs W0; gap to TRTR is 0.0050779543, outside strict 0.005"
+    }
+  },
+  "P0-6": {
+    "overall": {
+      "n": 129,
+      "core_bp": 148611792,
+      "total_mb": 148.611792,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.020158106118214288,
+        "garwood_two_sided95_upper_per_mb": 0.024822252692531525,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.020158105915039675,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.024822252384459415
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.020158106118214288,
+        "garwood_two_sided95_upper_per_mb": 0.024822252692531525,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.020158105915039675,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.024822252384459415
+      }
+    },
+    "Normal_PoN_IM3": {
+      "n": 4,
+      "core_bp": 4139436,
+      "total_mb": 4.139436,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.7237054211138884,
+        "garwood_two_sided95_upper_per_mb": 0.8911550883052511,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.7237051592391834,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.8911546912266733
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.7237054211138884,
+        "garwood_two_sided95_upper_per_mb": 0.8911550883052511,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.7237051592391834,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.8911546912266733
+      }
+    },
+    "Normal_PoN_IM5": {
+      "n": 4,
+      "core_bp": 4684120,
+      "total_mb": 4.68412,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.6395507103904233,
+        "garwood_two_sided95_upper_per_mb": 0.7875288109856142,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.6395505058779113,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.7875285008848816
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.6395507103904233,
+        "garwood_two_sided95_upper_per_mb": 0.7875288109856142,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.6395505058779113,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.7875285008848816
+      }
+    },
+    "V3_Main_120x": {
+      "n": 62,
+      "core_bp": 70833637,
+      "total_mb": 70.833637,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.04229250961028572,
+        "garwood_two_sided95_upper_per_mb": 0.05207807491395558,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.04229250871595754,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.05207807355789266
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.04229250961028572,
+        "garwood_two_sided95_upper_per_mb": 0.05207807491395558,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.04229250871595754,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.05207807355789266
+      }
+    },
+    "RealPaired_Direct": {
+      "n": 5,
+      "core_bp": 5718979,
+      "total_mb": 5.718979,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.5238229190129898,
+        "garwood_two_sided95_upper_per_mb": 0.6450241300263448,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.5238227818177886,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.6450239219983254
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.5238229190129898,
+        "garwood_two_sided95_upper_per_mb": 0.6450241300263448,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.5238227818177886,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.6450239219983254
+      }
+    },
+    "StressGrid": {
+      "n": 54,
+      "core_bp": 63235620,
+      "total_mb": 63.23562,
+      "OP_A": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.04737412669558691,
+        "garwood_two_sided95_upper_per_mb": 0.05833546748041587,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.047374125573433,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.05833546577890252
+      },
+      "OP_B": {
+        "fp": 0,
+        "poisson_one_sided95_upper_per_mb": 0.04737412669558691,
+        "garwood_two_sided95_upper_per_mb": 0.05833546748041587,
+        "clopper_pearson_one_sided95_upper_per_mb": 0.047374125573433,
+        "clopper_pearson_two_sided95_upper_per_mb": 0.05833546577890252
+      }
+    },
+    "delly_normals": {
+      "n": 8,
+      "recorded_delly_outputs": [
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        },
+        {
+          "n_calls": 0,
+          "n_pass_calls": 0,
+          "events": []
+        }
+      ],
+      "one_sided95_upper": 0.31234397806636793,
+      "two_sided95_CP_upper": 0.36941664755281933
+    }
+  },
+  "P0-7": {
+    "arms": {
+      "V2_Decoupled": {
+        "primary_same_formula_mech_tmb_ks": 0.38317541239014097,
+        "discrete_mutation_count_ks": 0.3808694381173949,
+        "published_4dec_ks": 0.030590285121399996,
+        "published_raw_unrounded_ks": 0.030590285121399996,
+        "wasserstein_w1_mech": 6.90831547144242
+      },
+      "W0_Pure_CondIndep": {
+        "primary_same_formula_mech_tmb_ks": 0.20684838371411898,
+        "discrete_mutation_count_ks": 0.20271202506065295,
+        "published_4dec_ks": 0.20911698625495384,
+        "published_raw_unrounded_ks": 0.2774513364684987,
+        "wasserstein_w1_mech": 3.237207368809945
+      },
+      "Burden_Only_NoPathway": {
+        "primary_same_formula_mech_tmb_ks": 0.03775320040438982,
+        "discrete_mutation_count_ks": 0.03775320040438982,
+        "published_4dec_ks": 0.03775320040438982,
+        "published_raw_unrounded_ks": 0.10339180302273641,
+        "wasserstein_w1_mech": 0.8707804710983225
+      },
+      "Stratified_Bootstrap": {
+        "primary_same_formula_mech_tmb_ks": 0.02248781681539693,
+        "discrete_mutation_count_ks": 0.02248781681539693,
+        "published_4dec_ks": 0.020219214274562088,
+        "published_raw_unrounded_ks": 0.11250109346919296,
+        "wasserstein_w1_mech": 0.4315888318021774
+      },
+      "V3_Full_Latent": {
+        "primary_same_formula_mech_tmb_ks": 0.03271825921919102,
+        "discrete_mutation_count_ks": 0.02725119008204064,
+        "published_4dec_ks": 0.03362570023552496,
+        "published_raw_unrounded_ks": 0.12026389425626932,
+        "wasserstein_w1_mech": 0.7322914646806618
+      }
+    },
+    "blind_real_self_float_artifact": {
+      "raw_ks": 0.0984573502722323,
+      "4dec_ks": 0.004083484573502722
+    },
+    "interpretation": "V2 published TMB was copied/permuted independently of mutations; its 0.0306 published KS does not validate mechanistic TMB (0.3832). Frozen Blind self raw KS is 0.09845735, not 0.0975."
+  },
+  "P0-5": {
+    "n_synthetic": 6556,
+    "n_blind": 2204,
+    "n_matched_synthetic": 2204,
+    "seed_generator": 202603,
+    "seed_subsample": 42,
+    "feature_count": {
+      "full_all_raw_features": 2033,
+      "full_no_purity": 2031,
+      "full_purity_decile_harmonized": 2032
+    },
+    "somatic_feature_count": 1640,
+    "train_vocabulary": {
+      "SEX": [
+        "Female",
+        "Male"
+      ],
+      "PANEL_ID": [
+        "IM3",
+        "IM5"
+      ],
+      "SAMPLE_TYPE_COMBINED": [
+        "Metastasis / Cell Pellet",
+        "Metastasis / DNA",
+        "Metastasis / FFPE",
+        "Metastasis / Other",
+        "Primary / Cell Pellet",
+        "Primary / DNA",
+        "Primary / FFPE"
+      ],
+      "CANCER_TYPE": [
+        "Adrenocortical Carcinoma",
+        "Ampullary Cancer",
+        "Ampullary Carcinoma",
+        "Anal Cancer",
+        "Appendiceal Cancer",
+        "Bladder Cancer",
+        "Bone Cancer",
+        "Breast Cancer",
+        "CNS Cancer",
+        "Cancer of Unknown Primary",
+        "Cervical Cancer",
+        "Colorectal Cancer",
+        "Embryonal Tumor",
+        "Endometrial Cancer",
+        "Esophagogastric Cancer",
+        "Gastrointestinal Neuroendocrine Tumor",
+        "Gastrointestinal Stromal Tumor",
+        "Germ Cell Tumor",
+        "Glioma",
+        "Head and Neck Cancer",
+        "Hepatobiliary Cancer",
+        "Histiocytosis",
+        "Hodgkin Lymphoma",
+        "Leukemia",
+        "Mature B-Cell Neoplasms",
+        "Mature T and NK Neoplasms",
+        "Melanoma",
+        "Mesothelioma",
+        "Miscellaneous Brain Tumor",
+        "Miscellaneous Neuroepithelial Tumor",
+        "Nerve Sheath Tumor",
+        "Non-Hodgkin Lymphoma",
+        "Non-Small Cell Lung Cancer",
+        "Ovarian Cancer",
+        "Pancreatic Cancer",
+        "Penile Cancer",
+        "Peripheral Nervous System",
+        "Pheochromocytoma",
+        "Pineal Tumor",
+        "Prostate Cancer",
+        "Renal Cell Carcinoma",
+        "Retinoblastoma",
+        "Salivary Gland Cancer",
+        "Sellar Tumor",
+        "Sex Cord Stromal Tumor",
+        "Skin Cancer, Non-Melanoma",
+        "Small Bowel Cancer",
+        "Small Cell Lung Cancer",
+        "Soft Tissue Sarcoma",
+        "T-Lymphoblastic Leukemia/Lymphoma",
+        "Thymic Tumor",
+        "Thyroid Cancer",
+        "Uterine Sarcoma",
+        "Vaginal Cancer",
+        "Wilms Tumor"
+      ],
+      "CANCER_TYPE_DETAILED": [
+        "Acinar Cell Carcinoma of the Pancreas",
+        "Acinic Cell Carcinoma",
+        "Acral Melanoma",
+        "Acute Myeloid Leukemia",
+        "Adenocarcinoma of the Gastroesophageal Junction",
+        "Adenocarcinoma, NOS",
+        "Adenoid Cystic Breast Cancer",
+        "Adenoid Cystic Carcinoma",
+        "Adenosquamous Carcinoma of the Pancreas",
+        "Adrenocortical Carcinoma",
+        "Alveolar Rhabdomyosarcoma",
+        "Alveolar Soft Part Sarcoma",
+        "Ampullary Carcinoma",
+        "Anal Squamous Cell Carcinoma",
+        "Anaplastic Astrocytoma",
+        "Anaplastic Ependymoma",
+        "Anaplastic Ganglioglioma",
+        "Anaplastic Large Cell Lymphoma",
+        "Anaplastic Meningioma",
+        "Anaplastic Oligoastrocytoma",
+        "Anaplastic Oligodendroglioma",
+        "Anaplastic Pleomorphic Xanthoastrocytoma",
+        "Anaplastic Thyroid Cancer",
+        "Angioimmunoblastic T-Cell Lymphoma",
+        "Angiosarcoma",
+        "Anorectal Mucosal Melanoma",
+        "Appendiceal Adenocarcinoma",
+        "Astrocytoma",
+        "Atypical Lung Carcinoid",
+        "Atypical Meningioma",
+        "Basal Cell Carcinoma",
+        "Basaloid Penile Squamous Cell Carcinoma",
+        "Bladder Adenocarcinoma",
+        "Bladder Urothelial Carcinoma",
+        "Breast Angiosarcoma",
+        "Breast Ductal Carcinoma In Situ",
+        "Breast Invasive Cancer, NOS",
+        "Breast Invasive Carcinoma, NOS",
+        "Breast Invasive Ductal Carcinoma",
+        "Breast Invasive Lobular Carcinoma",
+        "Breast Invasive Mixed Mucinous Carcinoma",
+        "Breast Mixed Ductal and Lobular Carcinoma",
+        "Cancer of Unknown Primary",
+        "Cellular Schwannoma",
+        "Central Neurocytoma",
+        "Cervical Adenosquamous Carcinoma",
+        "Cervical Clear Cell Carcinoma",
+        "Cervical Endometrioid Carcinoma",
+        "Cervical Squamous Cell Carcinoma",
+        "Cholangiocarcinoma",
+        "Chondroblastic Osteosarcoma",
+        "Chondrosarcoma",
+        "Chordoma",
+        "Choriocarcinoma",
+        "Chromophobe Renal Cell Carcinoma",
+        "Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma",
+        "Classical Hodgkin Lymphoma",
+        "Clear Cell Odontogenic Carcinoma",
+        "Clear Cell Ovarian Cancer",
+        "Clear Cell Papillary Renal Cell Carcinoma",
+        "Clear Cell Sarcoma",
+        "Collecting Duct Renal Cell Carcinoma",
+        "Colon Adenocarcinoma",
+        "Colorectal Adenocarcinoma",
+        "Cutaneous Melanoma",
+        "Cutaneous Squamous Cell Carcinoma",
+        "Dedifferentiated Liposarcoma",
+        "Dermatofibroma",
+        "Dermatofibrosarcoma Protuberans",
+        "Desmoplastic Small-Round-Cell Tumor",
+        "Diffuse Large B-Cell Lymphoma, NOS",
+        "Duodenal Adenocarcinoma",
+        "Embryonal Carcinoma",
+        "Embryonal Rhabdomyosarcoma",
+        "Endocervical Adenocarcinoma",
+        "Endometrial Stromal Sarcoma",
+        "Endometrioid Ovarian Cancer",
+        "Ependymoma",
+        "Ependymomal Tumor",
+        "Epithelial-Myoepithelial Carcinoma",
+        "Epithelioid Hemangioendothelioma",
+        "Epithelioid Sarcoma",
+        "Erdheim-Chester Disease",
+        "Esophageal Adenocarcinoma",
+        "Esophageal Squamous Cell Carcinoma",
+        "Esophagogastric Adenocarcinoma",
+        "Ewing Sarcoma",
+        "Extrahepatic Cholangiocarcinoma",
+        "Extramammary Paget Disease",
+        "Extranodal Marginal Zone Lymphoma of Mucosa-Associated Lymphoid Tissue (MALT lymphoma)",
+        "Extraskeletal Myxoid Chondrosarcoma",
+        "Fibrolamellar Carcinoma",
+        "Fibrosarcoma",
+        "Follicular Dendritic Cell Sarcoma",
+        "Follicular Lymphoma",
+        "Follicular Thyroid Cancer",
+        "Gallbladder Cancer",
+        "Ganglioglioma",
+        "Gastric Type Mucinous Carcinoma",
+        "Gastrointestinal Neuroendocrine Tumors",
+        "Gastrointestinal Stromal Tumor",
+        "Glioblastoma Multiforme",
+        "Gliosarcoma",
+        "Glomangiosarcoma",
+        "Goblet Cell Carcinoid of the Appendix",
+        "Granular Cell Tumor",
+        "Granulosa Cell Tumor",
+        "Head and Neck Carcinoma, Other",
+        "Head and Neck Mucosal Melanoma",
+        "Head and Neck Neuroendocrine Carcinoma",
+        "Head and Neck Squamous Cell Carcinoma",
+        "Head and Neck Squamous Cell Carcinoma of Unknown Primary",
+        "Hemangioblastoma",
+        "Hemangiopericytoma of the Central Nervous System",
+        "Hepatoblastoma",
+        "Hepatocellular Carcinoma",
+        "Hepatocellular Carcinoma plus Intrahepatic Cholangiocarcinoma",
+        "High-Grade Endometrial Stromal Sarcoma",
+        "High-Grade Glioma, NOS",
+        "High-Grade Neuroendocrine Carcinoma of the Colon and Rectum",
+        "High-Grade Neuroendocrine Carcinoma of the Ovary",
+        "High-Grade Serous Ovarian Cancer",
+        "Histiocytic and Dendritic Cell Neoplasms",
+        "Hodgkin Lymphoma",
+        "Hurthle Cell Thyroid Cancer",
+        "Hypopharynx Squamous Cell Carcinoma",
+        "Intestinal Type Mucinous Carcinoma",
+        "Intestinal Type Stomach Adenocarcinoma",
+        "Intimal Sarcoma",
+        "Intraductal Papillary Mucinous Neoplasm",
+        "Intrahepatic Cholangiocarcinoma",
+        "Invasive Breast Carcinoma",
+        "Langerhans Cell Histiocytosis",
+        "Large Cell Neuroendocrine Carcinoma",
+        "Larynx Squamous Cell Carcinoma",
+        "Leiomyosarcoma",
+        "Low-Grade Endometrial Stromal Sarcoma",
+        "Low-Grade Glioma, NOS",
+        "Low-Grade Serous Ovarian Cancer",
+        "Lung Adenocarcinoma",
+        "Lung Adenosquamous Carcinoma",
+        "Lung Carcinoid",
+        "Lung Neuroendocrine Tumor",
+        "Lung Squamous Cell Carcinoma",
+        "Malignant Lymphoma",
+        "Malignant Peripheral Nerve Sheath Tumor",
+        "Malignant Phyllodes Tumor of the Breast",
+        "Mammary Analogue Secretory Carcinoma of Salivary Gland Origin",
+        "Mantle Cell Lymphoma",
+        "Marginal Zone Lymphoma",
+        "Mature B-Cell Neoplasms",
+        "Mature T and NK Neoplasms",
+        "Mature Teratoma",
+        "Medullary Carcinoma of the Colon",
+        "Medullary Thyroid Cancer",
+        "Medulloblastoma",
+        "Melanoma of Unknown Primary",
+        "Meningioma",
+        "Merkel Cell Carcinoma",
+        "Mesenchymal Chondrosarcoma",
+        "Mesonephric Carcinoma",
+        "Metaplastic Breast Cancer",
+        "Mixed Cancer Types",
+        "Mixed Cervical Carcinoma",
+        "Mixed Germ Cell Tumor",
+        "Mixed Ovarian Carcinoma",
+        "Mucinous Adenocarcinoma of the Appendix",
+        "Mucinous Adenocarcinoma of the Colon and Rectum",
+        "Mucinous Cystic Neoplasm",
+        "Mucinous Ovarian Cancer",
+        "Mucinous Stomach Adenocarcinoma",
+        "Mucoepidermoid Carcinoma",
+        "Mucosal Melanoma of the Esophagus",
+        "Mucosal Melanoma of the Urethra",
+        "Mucosal Melanoma of the Vulva/Vagina",
+        "Myoepithelial Carcinoma",
+        "Myofibroma",
+        "Myxofibrosarcoma",
+        "Myxoid Chondrosarcoma",
+        "Myxoid/Round-Cell Liposarcoma",
+        "Nasopharyngeal Carcinoma",
+        "Neuroblastoma",
+        "Neuroendocrine Carcinoma, NOS",
+        "Neuroendocrine Tumor, NOS",
+        "Non-Hodgkin Lymphoma",
+        "Non-Seminomatous Germ Cell Tumor",
+        "Non-Small Cell Lung Cancer",
+        "Odontogenic Carcinoma",
+        "Olfactory Neuroblastoma",
+        "Oligoastrocytoma",
+        "Oligodendroglioma",
+        "Oral Cavity Squamous Cell Carcinoma",
+        "Oropharynx Squamous Cell Carcinoma",
+        "Ossifying Fibromyxoid Tumor",
+        "Osteoblastic Osteosarcoma",
+        "Osteosarcoma",
+        "Ovarian Carcinosarcoma/Malignant Mixed Mesodermal Tumor",
+        "Ovarian Epithelial Tumor",
+        "Pancreatic Adenocarcinoma",
+        "Pancreatic Neuroendocrine Tumor",
+        "Pancreatobiliary Ampullary Carcinoma",
+        "Pancreatoblastoma",
+        "Papillary Renal Cell Carcinoma",
+        "Papillary Thyroid Cancer",
+        "Paraganglioma",
+        "Penile Squamous Cell Carcinoma",
+        "Peripheral T-Cell lymphoma, NOS",
+        "Peritoneal Mesothelioma",
+        "Perivascular Epithelioid Cell Tumor",
+        "Pheochromocytoma",
+        "Pilocytic Astrocytoma",
+        "Pineal Parenchymal Tumor of Intermediate Differentiation",
+        "Pituicytoma",
+        "Pituitary Adenoma",
+        "Plasmacytoid/Signet Ring Cell Bladder Carcinoma",
+        "Pleomorphic Liposarcoma",
+        "Pleomorphic Rhabdomyosarcoma",
+        "Pleural Mesothelioma",
+        "Pleural Mesothelioma, Biphasic Type",
+        "Pleural Mesothelioma, Epithelioid Type",
+        "Pleural Mesothelioma, Sarcomatoid Type",
+        "Poorly Differentiated Carcinoma of the Stomach",
+        "Poorly Differentiated Carcinoma, NOS",
+        "Poorly Differentiated Non-Small Cell Lung Cancer",
+        "Poorly Differentiated Thyroid Cancer",
+        "Primary Mediastinal (Thymic) Large B-Cell Lymphoma",
+        "Primitive Neuroectodermal Tumor",
+        "Prostate Adenocarcinoma",
+        "Prostate Neuroendocrine Carcinoma",
+        "Prostate Small Cell Carcinoma",
+        "Rectal Adenocarcinoma",
+        "Renal Angiomyolipoma",
+        "Renal Cell Carcinoma",
+        "Renal Clear Cell Carcinoma",
+        "Renal Clear Cell Carcinoma with Sarcomatoid Features",
+        "Renal Medullary Carcinoma",
+        "Renal Mucinous Tubular Spindle Cell Carcinoma",
+        "Renal Oncocytoma",
+        "Retinoblastoma",
+        "Rhabdomyosarcoma",
+        "Rosette-forming Glioneuronal Tumor of the Fourth Ventricle",
+        "Salivary Adenocarcinoma",
+        "Salivary Carcinoma",
+        "Salivary Carcinoma, Other",
+        "Salivary Duct Carcinoma",
+        "Sarcoma, NOS",
+        "Sarcomatoid Carcinoma of the Lung",
+        "Sarcomatoid Carcinoma of the Urinary Bladder",
+        "Schwannoma",
+        "Sclerosing Epithelioid Fibrosarcoma",
+        "Sebaceous Carcinoma",
+        "Secondary Osteosarcoma",
+        "Seminoma",
+        "Serous Borderline Ovarian Tumor",
+        "Serous Borderline Ovarian Tumor, Micropapillary",
+        "Serous Ovarian Cancer",
+        "Sertoli-Leydig Cell Tumor",
+        "Sex Cord Stromal Tumor",
+        "Signet Ring Cell Adenocarcinoma of the Colon and Rectum",
+        "Signet Ring Cell Carcinoma of the Stomach",
+        "Signet Ring Cell Type of the Appendix",
+        "Sinonasal Adenocarcinoma",
+        "Sinonasal Squamous Cell Carcinoma",
+        "Sinonasal Undifferentiated Carcinoma",
+        "Skin Adnexal Carcinoma",
+        "Small Bowel Cancer",
+        "Small Bowel Well-Differentiated Neuroendocrine Tumor",
+        "Small Cell Carcinoma of Unknown Primary",
+        "Small Cell Carcinoma of the Ovary",
+        "Small Cell Lung Cancer",
+        "Small Cell Osteosarcoma",
+        "Soft Tissue Myoepithelial Carcinoma",
+        "Solid Pseudopapillary Neoplasm of the Pancreas",
+        "Solitary Fibrous Tumor of the Central Nervous System",
+        "Solitary Fibrous Tumor/Hemangiopericytoma",
+        "Spindle Cell Carcinoma of the Lung",
+        "Spindle Cell Rhabdomyosarcoma",
+        "Squamous Cell Carcinoma of the Vulva/Vagina",
+        "Squamous Cell Carcinoma, NOS",
+        "Steroid Cell Tumor, NOS",
+        "Stomach Adenocarcinoma",
+        "Sweat Gland Adenocarcinoma",
+        "Sweat Gland Carcinoma/Apocrine Eccrine Carcinoma",
+        "Synovial Sarcoma",
+        "T-Lymphoblastic Leukemia/Lymphoma",
+        "Teratoma",
+        "Testicular Mesothelioma",
+        "Thymic Carcinoma",
+        "Thymoma",
+        "Translocation-Associated Renal Cell Carcinoma",
+        "Unclassified Renal Cell Carcinoma",
+        "Undifferentiated Carcinoma of the Pancreas",
+        "Undifferentiated Pleomorphic Sarcoma/Malignant Fibrous Histiocytoma/High-Grade Spindle Cell Sarcoma",
+        "Undifferentiated Uterine Sarcoma",
+        "Upper Tract Urothelial Carcinoma",
+        "Urachal Adenocarcinoma",
+        "Urethral Adenocarcinoma",
+        "Urethral Squamous Cell Carcinoma",
+        "Uterine Adenosarcoma",
+        "Uterine Carcinosarcoma/Uterine Malignant Mixed Mullerian Tumor",
+        "Uterine Clear Cell Carcinoma",
+        "Uterine Dedifferentiated Carcinoma",
+        "Uterine Endometrioid Carcinoma",
+        "Uterine Epithelioid Leiomyosarcoma",
+        "Uterine Leiomyosarcoma",
+        "Uterine Mixed Endometrial Carcinoma",
+        "Uterine Myxoid Leiomyosarcoma",
+        "Uterine Perivascular Epithelioid Cell Tumor",
+        "Uterine Sarcoma, Other",
+        "Uterine Serous Carcinoma/Uterine Papillary Serous Carcinoma",
+        "Uterine Smooth Muscle Tumor of Uncertain Malignant Potential",
+        "Uterine Undifferentiated Carcinoma",
+        "Uveal Melanoma",
+        "Waldenstrom Macroglobulinemia",
+        "Well-Differentiated Liposarcoma",
+        "Well-Differentiated Neuroendocrine Tumor of the Appendix",
+        "Well-Differentiated Neuroendocrine Tumor of the Rectum",
+        "Well-Differentiated Neuroendocrine Tumors of the Stomach",
+        "Wilms' Tumor",
+        "Yolk Sac Tumor"
+      ]
+    },
+    "train_purity_median": 0.4,
+    "cv": "5-fold stratified, shuffled seed 42",
+    "settings": {
+      "HGB": "max_iter=60, max_leaf_nodes=15, random_state=42",
+      "RF": "n_estimators=80, max_depth=12, n_jobs=1, random_state=42",
+      "LR": "standardized within fold, C=1.0, max_iter=300, lbfgs, random_state=42",
+      "max_workers": 8
+    },
+    "purity_handling": "Raw: Train-median imputed plus missing indicator. No purity: both removed. Harmonized: Train-median imputed then nearest 0.1 for real and synthetic, no indicator.",
+    "arms": {
+      "V2_Decoupled": {
+        "earlier_1dec_TMB_HGB_holdout_auroc": 0.8823249128163408,
+        "raw_purity_missingness": {
+          "blind_rate": 0.03720508166969147,
+          "synthetic_rate": 0.042098840756558877
+        },
+        "full_all_raw_features": {
+          "HGB": {
+            "oof_auroc": 0.9083150047265984,
+            "ci95": [
+              0.8993652813524814,
+              0.9161994315123108
+            ],
+            "fold_aurocs": [
+              0.9023760675850081,
+              0.9006972403473862,
+              0.9104745450712409,
+              0.9104566068851784,
+              0.9183312719027004
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.817540023748275,
+            "ci95": [
+              0.8066017058782148,
+              0.8319210223693456
+            ],
+            "fold_aurocs": [
+              0.8225173667350538,
+              0.8212293231729578,
+              0.8085365665540591,
+              0.8103380746237888,
+              0.8276850133992991
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.6975066575867669,
+            "ci95": [
+              0.6823427453016974,
+              0.7121177934600643
+            ],
+            "fold_aurocs": [
+              0.6913605956365918,
+              0.7081720065199172,
+              0.705148574925057,
+              0.6883219954648525,
+              0.694640280354566
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_no_purity": {
+          "HGB": {
+            "oof_auroc": 0.9109229712682105,
+            "ci95": [
+              0.9014913943062662,
+              0.919263406285839
+            ],
+            "fold_aurocs": [
+              0.9136188110920862,
+              0.9071837351720735,
+              0.9094101737444789,
+              0.9124407338693054,
+              0.9127886002886003
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.8173704961446109,
+            "ci95": [
+              0.8063462184822208,
+              0.8301635058560032
+            ],
+            "fold_aurocs": [
+              0.826481764285457,
+              0.8229518564795534,
+              0.8060993104724884,
+              0.8112012987012988,
+              0.8240568954854668
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.6975899288869273,
+            "ci95": [
+              0.6826079012651307,
+              0.7122337688320338
+            ],
+            "fold_aurocs": [
+              0.6911754875797634,
+              0.7088558779520878,
+              0.7040996292696973,
+              0.6881776953205524,
+              0.6951092558235415
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_purity_decile_harmonized": {
+          "HGB": {
+            "oof_auroc": 0.9101094034604629,
+            "ci95": [
+              0.9018279411572835,
+              0.9183112477043178
+            ],
+            "fold_aurocs": [
+              0.9101531769170254,
+              0.9082429646083678,
+              0.9116288994811832,
+              0.906823335394764,
+              0.9154143475572046
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        }
+      },
+      "W0_Pure_CondIndep": {
+        "earlier_1dec_TMB_HGB_holdout_auroc": 0.710465695572487,
+        "raw_purity_missingness": {
+          "blind_rate": 0.03720508166969147,
+          "synthetic_rate": 0.0
+        },
+        "full_all_raw_features": {
+          "HGB": {
+            "oof_auroc": 0.9932676852184282,
+            "ci95": [
+              0.9914001958840027,
+              0.9950880546003332
+            ],
+            "fold_aurocs": [
+              0.9936446233822327,
+              0.9935135051753129,
+              0.9897213609555688,
+              0.9935760667903525,
+              0.9956916099773243
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.7752448937915224,
+            "ci95": [
+              0.7633880470670197,
+              0.7875987663522562
+            ],
+            "fold_aurocs": [
+              0.7947383034846592,
+              0.7685583681696413,
+              0.7580252055470714,
+              0.7849386724386725,
+              0.7750077303648732
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.699632391691727,
+            "ci95": [
+              0.6855509984681076,
+              0.7141443880542042
+            ],
+            "fold_aurocs": [
+              0.6892961266139107,
+              0.6746108874388759,
+              0.7039479435009075,
+              0.7146567717996288,
+              0.7143887858173572
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_no_purity": {
+          "HGB": {
+            "oof_auroc": 0.8451260865412169,
+            "ci95": [
+              0.8354540663865759,
+              0.8550626057199372
+            ],
+            "fold_aurocs": [
+              0.8480622785773417,
+              0.8328062895604198,
+              0.8514944904643641,
+              0.854805710162853,
+              0.8404298082869512
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.7614645743920475,
+            "ci95": [
+              0.7485324867923683,
+              0.7755820945940104
+            ],
+            "fold_aurocs": [
+              0.7802253176402836,
+              0.7563926553236563,
+              0.7479830934641429,
+              0.7747345908060193,
+              0.7539759843331272
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.6893902276342964,
+            "ci95": [
+              0.6754436722307527,
+              0.7038777847881833
+            ],
+            "fold_aurocs": [
+              0.6838740031159856,
+              0.6643888091895866,
+              0.6932733788904829,
+              0.7079365079365079,
+              0.6962894248608534
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_purity_decile_harmonized": {
+          "HGB": {
+            "oof_auroc": 0.8437999216076363,
+            "ci95": [
+              0.8340971197508233,
+              0.8536489409039434
+            ],
+            "fold_aurocs": [
+              0.8414858006694741,
+              0.8279857672471861,
+              0.8562635938729234,
+              0.8567743764172335,
+              0.8384559884559885
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        }
+      },
+      "Burden_Only_NoPathway": {
+        "earlier_1dec_TMB_HGB_holdout_auroc": 0.6245652243465224,
+        "raw_purity_missingness": {
+          "blind_rate": 0.03720508166969147,
+          "synthetic_rate": 0.0
+        },
+        "full_all_raw_features": {
+          "HGB": {
+            "oof_auroc": 0.9863444331540412,
+            "ci95": [
+              0.98240753760276,
+              0.9892560980256786
+            ],
+            "fold_aurocs": [
+              0.9848494197376607,
+              0.9894334150893918,
+              0.9830420452383523,
+              0.9847608740465884,
+              0.9887445887445887
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.665869636463648,
+            "ci95": [
+              0.64989788039794,
+              0.6801736748245598
+            ],
+            "fold_aurocs": [
+              0.6562054905106413,
+              0.6548737408795717,
+              0.6617818707225898,
+              0.7059369202226344,
+              0.6648423005565862
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.5738322049334489,
+            "ci95": [
+              0.5571700657900959,
+              0.5878162596491855
+            ],
+            "fold_aurocs": [
+              0.557792277908896,
+              0.5606460271183303,
+              0.5749816177415789,
+              0.608534322820037,
+              0.569640280354566
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_no_purity": {
+          "HGB": {
+            "oof_auroc": 0.6982729799967722,
+            "ci95": [
+              0.6833952937873112,
+              0.711615554317911
+            ],
+            "fold_aurocs": [
+              0.7003923262426663,
+              0.670865020233339,
+              0.6908129843018085,
+              0.720400432900433,
+              0.7132807668521953
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.6251415303309278,
+            "ci95": [
+              0.6080779579827894,
+              0.6410640431419299
+            ],
+            "fold_aurocs": [
+              0.6276782821972327,
+              0.5946287812177026,
+              0.6189396393478026,
+              0.6510204081632655,
+              0.6394815501958359
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.561625496951591,
+            "ci95": [
+              0.5449393674858259,
+              0.5761961894976722
+            ],
+            "fold_aurocs": [
+              0.5457139772008577,
+              0.547410801055116,
+              0.5681866094888447,
+              0.5960394763966192,
+              0.5538136466707895
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_purity_decile_harmonized": {
+          "HGB": {
+            "oof_auroc": 0.7038952852592711,
+            "ci95": [
+              0.6889145061542702,
+              0.7179668273572463
+            ],
+            "fold_aurocs": [
+              0.7013435759791445,
+              0.6858973370149269,
+              0.6930497066551489,
+              0.7265409193980623,
+              0.7163059163059163
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        }
+      },
+      "Stratified_Bootstrap": {
+        "earlier_1dec_TMB_HGB_holdout_auroc": 0.5215056835061771,
+        "raw_purity_missingness": {
+          "blind_rate": 0.03720508166969147,
+          "synthetic_rate": 0.04164124466137889
+        },
+        "full_all_raw_features": {
+          "HGB": {
+            "oof_auroc": 0.5278072618337883,
+            "ci95": [
+              0.5095223106378155,
+              0.5446804707172337
+            ],
+            "fold_aurocs": [
+              0.5486499966577713,
+              0.5125050776168366,
+              0.5108365341601493,
+              0.5522057307771594,
+              0.5176278086992372
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.5460894809305634,
+            "ci95": [
+              0.530925481566045,
+              0.562699610159099
+            ],
+            "fold_aurocs": [
+              0.5547251402450625,
+              0.5349031524930457,
+              0.5398419382870306,
+              0.5647031539888683,
+              0.5432951968666254
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.5473528578627871,
+            "ci95": [
+              0.5307920642812465,
+              0.5647073887965385
+            ],
+            "fold_aurocs": [
+              0.5532931237498779,
+              0.5148472087247598,
+              0.5462255953023689,
+              0.5723536384250669,
+              0.5515409193980623
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_no_purity": {
+          "HGB": {
+            "oof_auroc": 0.5220496021093475,
+            "ci95": [
+              0.5042426364458988,
+              0.5394863053139968
+            ],
+            "fold_aurocs": [
+              0.5461998858500317,
+              0.49653179487970545,
+              0.4971668183524355,
+              0.5505565862708719,
+              0.5183080808080809
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.5319706209795092,
+            "ci95": [
+              0.5149106502639356,
+              0.5496081785357366
+            ],
+            "fold_aurocs": [
+              0.5353684935803498,
+              0.5010720841624632,
+              0.5226320308924779,
+              0.5610750360750361,
+              0.5420171098742528
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.5475520296375835,
+            "ci95": [
+              0.530632633008442,
+              0.5650219263217596
+            ],
+            "fold_aurocs": [
+              0.5544834713930924,
+              0.5146595297226979,
+              0.5459299366004906,
+              0.5723974438260153,
+              0.551669758812616
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_purity_decile_harmonized": {
+          "HGB": {
+            "oof_auroc": 0.5217386471059055,
+            "ci95": [
+              0.5025846539054886,
+              0.5375558985489509
+            ],
+            "fold_aurocs": [
+              0.5387621412888662,
+              0.506741018402826,
+              0.504463160925746,
+              0.5460910121624407,
+              0.5156385281385281
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        }
+      },
+      "V3_Full_Latent": {
+        "earlier_1dec_TMB_HGB_holdout_auroc": 0.5876681399143475,
+        "raw_purity_missingness": {
+          "blind_rate": 0.03720508166969147,
+          "synthetic_rate": 0.0
+        },
+        "full_all_raw_features": {
+          "HGB": {
+            "oof_auroc": 0.9855532014057925,
+            "ci95": [
+              0.9813918643573939,
+              0.9887153351442796
+            ],
+            "fold_aurocs": [
+              0.9860191998190054,
+              0.9875129189997994,
+              0.9798052251890932,
+              0.9849489795918367,
+              0.9890718408575551
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.6761187998392627,
+            "ci95": [
+              0.6613127389682634,
+              0.6919977776027191
+            ],
+            "fold_aurocs": [
+              0.6847892596191916,
+              0.6771252718774585,
+              0.6580514291884554,
+              0.6736678004535146,
+              0.6860441146155432
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.5899727355970501,
+            "ci95": [
+              0.5729810056621706,
+              0.6055463351334854
+            ],
+            "fold_aurocs": [
+              0.5832703451751071,
+              0.6026038533327164,
+              0.5900884919349448,
+              0.5951839826839826,
+              0.5806947021232736
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_no_purity": {
+          "HGB": {
+            "oof_auroc": 0.6524234315763123,
+            "ci95": [
+              0.6360470160634175,
+              0.6704171199107773
+            ],
+            "fold_aurocs": [
+              0.6671448624801396,
+              0.627889099706398,
+              0.6511175898931001,
+              0.6511698618841475,
+              0.6687538651824366
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "RF": {
+            "oof_auroc": 0.6270486386737857,
+            "ci95": [
+              0.61078554831084,
+              0.6437349520555375
+            ],
+            "fold_aurocs": [
+              0.6438675243339966,
+              0.6286526704408143,
+              0.6195540952586628,
+              0.6086142032570603,
+              0.634263553906411
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          },
+          "LR": {
+            "oof_auroc": 0.5768808197272077,
+            "ci95": [
+              0.5595141315412866,
+              0.592443149583858
+            ],
+            "fold_aurocs": [
+              0.5704413284588212,
+              0.5907672214766482,
+              0.5774677217825906,
+              0.5798830138115851,
+              0.5685734900020614
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        },
+        "full_purity_decile_harmonized": {
+          "HGB": {
+            "oof_auroc": 0.6615246038385908,
+            "ci95": [
+              0.6472324265115789,
+              0.6788112999245772
+            ],
+            "fold_aurocs": [
+              0.6687002843465429,
+              0.6373244687141675,
+              0.662013255793625,
+              0.6574675324675324,
+              0.6819547515976088
+            ],
+            "bootstrap_unit": "OOF sample, conditional on fitted folds",
+            "bootstrap_draws": 200
+          }
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 189.96505456899467
+}

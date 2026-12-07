@@ -1,0 +1,111 @@
+{
+  "stage": "Stage_1a_Liftover_Normalization_Funnel_and_Panel_BED_Pilot",
+  "blind_test_accessed": false,
+  "mutations_funnel_train_val": {
+    "total_input_mutations": 62669,
+    "mapped_and_bidirectional_ref_verified": 62669,
+    "excluded_count": 0,
+    "overall_exclusion_rate_pct": 0.0,
+    "ref_eq_alt_in_lifted_output": 0,
+    "surrogate_fallback_count": 0,
+    "by_variant_subclass": {
+      "DEL_1_5bp": {
+        "total": 4778,
+        "mapped": 4778,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 4778
+        }
+      },
+      "DEL_gt5bp": {
+        "total": 1739,
+        "mapped": 1739,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 1739
+        }
+      },
+      "INS_1_5bp": {
+        "total": 2065,
+        "mapped": 2065,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 2065
+        }
+      },
+      "INS_gt5bp": {
+        "total": 269,
+        "mapped": 269,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 269
+        }
+      },
+      "MNV": {
+        "total": 954,
+        "mapped": 954,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 954
+        }
+      },
+      "SNV": {
+        "total": 52864,
+        "mapped": 52864,
+        "excluded": 0,
+        "exclusion_rate_pct": 0.0,
+        "reasons": {
+          "mapped_and_verified": 52864
+        }
+      }
+    },
+    "exclusion_bias_tests": {
+      "repeat_homopolymer_vs_nonrepeat": {
+        "repeat_mapped": 8396,
+        "repeat_excl": 0,
+        "nonrep_mapped": 54273,
+        "nonrep_excl": 0,
+        "fisher_odds_ratio": null,
+        "fisher_pvalue": 1.0
+      },
+      "indel_vs_snv": {
+        "indel_mapped": 8851,
+        "indel_excl": 0,
+        "snv_mapped": 52864,
+        "snv_excl": 0,
+        "fisher_odds_ratio": null,
+        "fisher_pvalue": 1.0
+      }
+    }
+  },
+  "sv_fusion_funnel_train_val": {
+    "total_input_svs": 1542,
+    "outcomes": {
+      "mapped_and_verified": 1537,
+      "excluded_missing_source_coord_or_orientation": 5
+    },
+    "exclusion_rate_pct": 0.3243
+  },
+  "panel_beds_grch38": {
+    "IM3_341": {
+      "n_genes": 349,
+      "n_merged_intervals": 4795,
+      "total_capture_bp": 1989410,
+      "sha256": "686d3b114a1372965e912acf0debacd000963f94ebaba902a20bfb3be815b5da",
+      "genes_missing_from_refseq_select_fallback_to_train_loci": []
+    },
+    "IM5_410": {
+      "n_genes": 410,
+      "n_merged_intervals": 5237,
+      "total_capture_bp": 2165991,
+      "sha256": "560c3369514b7240fe039c39c4009bebf21c16640ba71a8d06276e32c50993f5",
+      "genes_missing_from_refseq_select_fallback_to_train_loci": []
+    },
+    "unseen_val_mutations_on_target_rate": 0.99875
+  }
+}

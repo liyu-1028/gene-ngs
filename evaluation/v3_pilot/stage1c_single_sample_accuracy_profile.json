@@ -1,0 +1,110 @@
+{
+  "delly_sr": {
+    "exit_code": 0,
+    "timing": "elapsed=1.31 rss_kb=484520",
+    "log_tail": "[2026-Dec-06 09:06:10] delly sr -g /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa -o /tmp/test_v3_01.bcf /home/lyl/research/gene-ngs/data/v3_pilot/pilot_ngs/V3_Pilot_01/V3_Pilot_01.bam \nSample V3_Pilot_01: sex=unknown\n[2026-Dec-06 09:06:10] Paired-end and split-read scanning\n[2026-Dec-06 09:06:10] Split-read clustering\n[2026-Dec-06 09:06:10] Paired-end clustering\n[2026-Dec-06 09:06:10] Split-read assembly\n[2026-Dec-06 09:06:10] Generate REF and ALT probes\n[2026-Dec-06 09:06:10] SV annotation\n[2026-Dec-06 09:06:11] Genotyping\n[2026-Dec-06 09:06:11] Sample statistics\nSample:V3_Pilot_01,ReadSize=150,Median=274,MAD=26,UniqueDiscordantPairs=34\n[2026-Dec-06 09:06:11] Done.\n",
+    "total_svs": 2,
+    "pass_svs": 2,
+    "truth_events": [
+      {
+        "truth": {
+          "source_sample_id": "P-0001128-T01-IM3",
+          "chrom1": "chr21",
+          "pos1": 38465859,
+          "chrom2": "chr21",
+          "pos2": 41498133,
+          "conn_type": "3to5",
+          "gene1": "ERG",
+          "gene2": "TMPRSS2",
+          "sv_class": "DELETION",
+          "junction_af": 0.135
+        },
+        "detected": true,
+        "pass_detected": true,
+        "matches": [
+          {
+            "chrom1": "chr21",
+            "pos1": 38465859,
+            "chrom2": "chr21",
+            "pos2": 41498133,
+            "ct": "3to5",
+            "filters": [
+              "PASS"
+            ]
+          }
+        ]
+      },
+      {
+        "truth": {
+          "source_sample_id": "P-0006535-T01-IM5",
+          "chrom1": "chr13",
+          "pos1": 20983544,
+          "chrom2": "chr13",
+          "pos2": 21029252,
+          "conn_type": "5to3",
+          "gene1": "LATS2",
+          "gene2": "LATS2",
+          "sv_class": "DUPLICATION",
+          "junction_af": 0.135
+        },
+        "detected": true,
+        "pass_detected": true,
+        "matches": [
+          {
+            "chrom1": "chr13",
+            "pos1": 20983544,
+            "chrom2": "chr13",
+            "pos2": 21029252,
+            "ct": "5to3",
+            "filters": [
+              "PASS"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "uniform35": {
+    "exit_code": 0,
+    "timing": "elapsed=7.03 rss_kb=3460",
+    "log_tail": ""
+  },
+  "index": {
+    "exit_code": 0,
+    "timing": "elapsed=0.54 rss_kb=5688",
+    "log_tail": ""
+  },
+  "lofreq_call": {
+    "exit_code": 124,
+    "timing": "Command exited with non-zero status 124\nelapsed=40.72 rss_kb=1341548",
+    "log_tail": ""
+  },
+  "call_parallel_support": {
+    "exit_code": 1,
+    "help_excerpt": "CRITICAL [2026-12-06 09:07:00,379]: Index for reference --help missing. Use samtools or lofreq faidx --help\n",
+    "benchmarked": false
+  },
+  "total_elapsed": 54.511,
+  "parallel_attempt": {
+    "timings": {
+      "uniform35": {
+        "timing": "elapsed=5.42 rss_kb=3648\n",
+        "log": ""
+      },
+      "other": {
+        "timing": "elapsed=0.55 rss_kb=5556\n",
+        "log": ""
+      },
+      "parallel8": {
+        "timing": "",
+        "log": "INFO [2026-12-06 09:07:31,940]: Using 8 threads with following basic args: lofreq call -f /home/lyl/research/gene-ngs/data/v3_pilot/ref/hg38.fa --call-indels /tmp/test_v3_01.indelqual.bam\n\nINFO [2026-12-06 09:07:31,953]: Adding 27 commands to mp-pool\n"
+      }
+    },
+    "result": {
+      "sample_id": "test_v3_01",
+      "group": "V3_Main_120x",
+      "status": "failed",
+      "error": "Execution deadline exceeded"
+    }
+  }
+}

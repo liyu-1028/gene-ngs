@@ -1,0 +1,249 @@
+{
+  "patch": "Patch_3_U1_U2_Honest_Boundary_and_Within_Cancer_Biology",
+  "mean_u1_auroc": {
+    "V2_Decoupled": 0.7261726655167344,
+    "W0_Pure_CondIndep": 0.663229161810579,
+    "Burden_Only_NoPathway": 0.6905120706559169,
+    "Stratified_Bootstrap": 0.7208690666417515,
+    "V3_Full_Latent": 0.6917549374850795,
+    "TRTR_RealTrain": 0.7438450897193564
+  },
+  "u1_gap_v3_minus_trtr": -0.05209015223427682,
+  "per_gene_u1_auroc": {
+    "TP53": {
+      "V2_Decoupled": 0.7394191495989544,
+      "W0_Pure_CondIndep": 0.6890152325959803,
+      "Burden_Only_NoPathway": 0.6742355422598816,
+      "Stratified_Bootstrap": 0.7518690515346584,
+      "V3_Full_Latent": 0.7141321353304689,
+      "TRTR_RealTrain": 0.7661044719755388
+    },
+    "KRAS": {
+      "V2_Decoupled": 0.7770668061353896,
+      "W0_Pure_CondIndep": 0.7155570880658588,
+      "Burden_Only_NoPathway": 0.7244119634542576,
+      "Stratified_Bootstrap": 0.8057774609904131,
+      "V3_Full_Latent": 0.7530956193861524,
+      "TRTR_RealTrain": 0.8136526611681433
+    },
+    "PIK3CA": {
+      "V2_Decoupled": 0.6759382399065219,
+      "W0_Pure_CondIndep": 0.640932974078288,
+      "Burden_Only_NoPathway": 0.6109235186494881,
+      "Stratified_Bootstrap": 0.6548412948556317,
+      "V3_Full_Latent": 0.601386411856954,
+      "TRTR_RealTrain": 0.6739164693582608
+    },
+    "APC": {
+      "V2_Decoupled": 0.7829373603151552,
+      "W0_Pure_CondIndep": 0.7752911097390229,
+      "Burden_Only_NoPathway": 0.7859321599081668,
+      "Stratified_Bootstrap": 0.8003724204502961,
+      "V3_Full_Latent": 0.7637923837517719,
+      "TRTR_RealTrain": 0.8183129549269073
+    },
+    "EGFR": {
+      "V2_Decoupled": 0.7290848329364398,
+      "W0_Pure_CondIndep": 0.6225848820366777,
+      "Burden_Only_NoPathway": 0.6488427687624285,
+      "Stratified_Bootstrap": 0.7187952642820317,
+      "V3_Full_Latent": 0.7006956889990916,
+      "TRTR_RealTrain": 0.7279217710455895
+    },
+    "ARID1A": {
+      "V2_Decoupled": 0.7034094644315085,
+      "W0_Pure_CondIndep": 0.6293062315106404,
+      "Burden_Only_NoPathway": 0.6738967352694807,
+      "Stratified_Bootstrap": 0.6570044851607978,
+      "V3_Full_Latent": 0.6812832013232815,
+      "TRTR_RealTrain": 0.7036705686505286
+    },
+    "PTEN": {
+      "V2_Decoupled": 0.6883387999518537,
+      "W0_Pure_CondIndep": 0.6023160407639223,
+      "Burden_Only_NoPathway": 0.6787308417589473,
+      "Stratified_Bootstrap": 0.670883235034505,
+      "V3_Full_Latent": 0.6472426175573744,
+      "TRTR_RealTrain": 0.6924136876103355
+    },
+    "BRAF": {
+      "V2_Decoupled": 0.6774123083385842,
+      "W0_Pure_CondIndep": 0.5996933417349295,
+      "Burden_Only_NoPathway": 0.6136315900021004,
+      "Stratified_Bootstrap": 0.6501722327242176,
+      "V3_Full_Latent": 0.6294749002310439,
+      "TRTR_RealTrain": 0.713049779458097
+    },
+    "KMT2D": {
+      "V2_Decoupled": 0.7899081792524415,
+      "W0_Pure_CondIndep": 0.7370443763886387,
+      "Burden_Only_NoPathway": 0.8174530387645141,
+      "Stratified_Bootstrap": 0.7695719580965483,
+      "V3_Full_Latent": 0.7494854871904052,
+      "TRTR_RealTrain": 0.7971086290758422
+    },
+    "CDKN2A": {
+      "V2_Decoupled": 0.6982115143004952,
+      "W0_Pure_CondIndep": 0.620550341191831,
+      "Burden_Only_NoPathway": 0.6770625477299042,
+      "Stratified_Bootstrap": 0.729403263288416,
+      "V3_Full_Latent": 0.6769609292242504,
+      "TRTR_RealTrain": 0.7322999039243219
+    }
+  },
+  "within_cancer_canonical_pairs": [
+    {
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "pair": "KRAS vs EGFR",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -1.7086856383418676,
+      "Train_Real": -2.606090925681753,
+      "W0_Pure_CondIndep": 0.0070827613642006505,
+      "Burden_Only_NoPathway": 0.48990654780799314,
+      "V3_Full_Latent": -1.0957298344788862
+    },
+    {
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "pair": "KRAS vs STK11",
+      "expected_biology": "co_mutation",
+      "Val_Real": 1.2911704530866175,
+      "Train_Real": 1.1246088785734973,
+      "W0_Pure_CondIndep": 0.012615508168420164,
+      "Burden_Only_NoPathway": 0.7759270205361138,
+      "V3_Full_Latent": 0.8070972422144672
+    },
+    {
+      "cancer_type": "Non-Small Cell Lung Cancer",
+      "pair": "EGFR vs TP53",
+      "expected_biology": "co_mutation_or_context",
+      "Val_Real": 0.49648197163787433,
+      "Train_Real": 0.610725622007877,
+      "W0_Pure_CondIndep": 0.018689627716367584,
+      "Burden_Only_NoPathway": -0.04695619279731285,
+      "V3_Full_Latent": 0.36165284022782673
+    },
+    {
+      "cancer_type": "Colorectal Cancer",
+      "pair": "BRAF vs KRAS",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -2.2553454502826353,
+      "Train_Real": -1.2962543771290278,
+      "W0_Pure_CondIndep": -0.1344522995549205,
+      "Burden_Only_NoPathway": 0.7929856002430746,
+      "V3_Full_Latent": -0.21707799019830415
+    },
+    {
+      "cancer_type": "Colorectal Cancer",
+      "pair": "APC vs KRAS",
+      "expected_biology": "co_mutation",
+      "Val_Real": 0.2593903148696551,
+      "Train_Real": 0.21132882438839584,
+      "W0_Pure_CondIndep": -0.24480988046063867,
+      "Burden_Only_NoPathway": 0.6087000122351325,
+      "V3_Full_Latent": 0.6079729656481935
+    },
+    {
+      "cancer_type": "Colorectal Cancer",
+      "pair": "APC vs BRAF",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -1.5755634481830838,
+      "Train_Real": -1.1000578978826363,
+      "W0_Pure_CondIndep": -0.20380549426752262,
+      "Burden_Only_NoPathway": 0.8072946655524226,
+      "V3_Full_Latent": -0.39500357757707205
+    },
+    {
+      "cancer_type": "Breast Cancer",
+      "pair": "TP53 vs PIK3CA",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -0.5143960997540582,
+      "Train_Real": -0.2971739788748622,
+      "W0_Pure_CondIndep": -0.06844505936246954,
+      "Burden_Only_NoPathway": -0.056325283893095046,
+      "V3_Full_Latent": -0.3429968629588336
+    },
+    {
+      "cancer_type": "Breast Cancer",
+      "pair": "TP53 vs GATA3",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -1.7124909351628992,
+      "Train_Real": -1.4391167888172611,
+      "W0_Pure_CondIndep": 0.20463974214910208,
+      "Burden_Only_NoPathway": 0.5264691857192867,
+      "V3_Full_Latent": -0.8726163547130561
+    },
+    {
+      "cancer_type": "Breast Cancer",
+      "pair": "PIK3CA vs CDH1",
+      "expected_biology": "co_mutation",
+      "Val_Real": 0.4645892558425444,
+      "Train_Real": 0.7568919483983451,
+      "W0_Pure_CondIndep": 0.4387139615543917,
+      "Burden_Only_NoPathway": 0.7268152174294553,
+      "V3_Full_Latent": 0.5880704333489721
+    },
+    {
+      "cancer_type": "Melanoma",
+      "pair": "BRAF vs NRAS",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -1.1443055163270084,
+      "Train_Real": -1.340006480743517,
+      "W0_Pure_CondIndep": -0.3960285562881692,
+      "Burden_Only_NoPathway": 0.5833049738465266,
+      "V3_Full_Latent": -0.2797968869111948
+    },
+    {
+      "cancer_type": "Glioma",
+      "pair": "IDH1 vs EGFR",
+      "expected_biology": "mutual_exclusivity",
+      "Val_Real": -3.6926601769538423,
+      "Train_Real": -2.6144967480756756,
+      "W0_Pure_CondIndep": -0.6363238873665646,
+      "Burden_Only_NoPathway": -0.5897937929261211,
+      "V3_Full_Latent": -0.7145679584612001
+    },
+    {
+      "cancer_type": "Glioma",
+      "pair": "IDH1 vs ATRX",
+      "expected_biology": "co_mutation",
+      "Val_Real": 1.7290789530023303,
+      "Train_Real": 2.1611388949726162,
+      "W0_Pure_CondIndep": 0.3034360499077222,
+      "Burden_Only_NoPathway": 1.125986074256583,
+      "V3_Full_Latent": 1.0005809936071342
+    }
+  ],
+  "within_cancer_summary": {
+    "W0_Pure_CondIndep": {
+      "n_pairs": 12,
+      "spearman_rho_vs_val": 0.5454545454545455,
+      "mae_log_or_vs_val": 1.257348346102651,
+      "sign_agreement_rate": 0.75
+    },
+    "Burden_Only_NoPathway": {
+      "n_pairs": 12,
+      "spearman_rho_vs_val": 0.35664335664335667,
+      "mae_log_or_vs_val": 1.452549941336609,
+      "sign_agreement_rate": 0.5
+    },
+    "V3_Full_Latent": {
+      "n_pairs": 12,
+      "spearman_rho_vs_val": 0.8181818181818183,
+      "mae_log_or_vs_val": 0.875426827472434,
+      "sign_agreement_rate": 1.0
+    }
+  },
+  "honest_gate_classification": {
+    "G1b_4_overall": "PARTIAL / BOUNDED (NOT PASS)",
+    "what_passes": [
+      "V3 beats V2_Decoupled massively on clinical-genomic coupling U2 (0.8324 vs 0.4875, +0.3449).",
+      "V3 beats strict W0_Pure_CondIndep significantly on U1 (+0.0285, p=0.0025) and U3 (+0.0175, p=0.0025).",
+      "V3 beats Burden_Only_NoPathway on pan-cancer co-mutation rho (0.7368 vs 0.6368), multivariate DiscAUC (0.5892 vs 0.6519), and within-cancer canonical mutual-exclusivity/co-mutation pairs."
+    ],
+    "what_does_not_pass_and_must_be_disclosed": [
+      "U1 (0.6918) sits -0.0520 below TRTR_RealTrain (0.7438) (outside a strict 0.05 gap).",
+      "Incremental classifier gain of pathway factors W[:,2:] over Burden_Only_NoPathway is statistically null on U1 (+0.0012, p=0.441) and U2 (-0.0090, p=0.905); U2 vs W0 (+0.0047, p=0.187) is also non-significant.",
+      "Therefore, V3 must NOT be marketed as a drop-in real-cohort replacement for high-order epistatic ML training."
+    ]
+  }
+}

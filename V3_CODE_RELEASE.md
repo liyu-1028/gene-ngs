@@ -2,7 +2,7 @@
 
 ## Scope & Synchronization
 
-This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of the ScienceDB dataset record [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)) by adding the unified 1,248-sample sequencing manifest, caller- and aligner-independent 5-layer physical truth audit, unique synthetic test-coverage & covariate-standardised comparison audit, and synchronized LaTeX manuscript sources (`tex/`).
+This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of the ScienceDB dataset record [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)) by adding the unified 1,248-sample sequencing manifest, caller- and aligner-independent 5-layer physical truth audit, and unique synthetic test-coverage & covariate-standardised comparison audit.
 
 - **Code Release Tag**: `v3.0.1` (MIT License)
 - **ScienceDB Dataset Record**: <https://doi.org/10.57760/sciencedb.0131a> (Version 3 — submitted for ScienceDB platform review)
@@ -37,7 +37,7 @@ This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of 
 - `scripts/upload_v3_to_scidb_ftp.py`: Generic resumable, zero-copy tar-streaming FTP uploader for ScienceDB (credentials provided via `--user` / interactive hidden password prompt; no hardcoded credentials).
 - `scripts/upload_v3_delta_to_scidb_ftp.py`: Delta-only ScienceDB FTP updater (verifies untouched `.tar` archives and core files first, uploads only changed/new loose files + updated SHA-256 manifest, and performs 50/50 post-upload verification).
 
-## Tracked Manifest, Evaluation Reports & Manuscript (`manifests/`, `evaluation/v3_release/`, `tex/`)
+## Tracked Manifest & Evaluation Reports (`manifests/`, `evaluation/v3_release/`)
 
 - `manifests/v3_sequencing_sample_manifest_1248.tsv` (unified 18-column 1,248-sample linkage manifest)
 - `evaluation/v3_release/V3_FINAL_EXPERIMENT_SUMMARY.md`
@@ -49,7 +49,7 @@ This `v3.0.1` release extends `v3.0.0` (synchronized with **Version 3 (V3)** of 
 - `evaluation/v3_release/p0_02_linkage_verification_report.json`
 - `evaluation/v3_release/p0_03_physical_truth_audit_report.json` & `p0_03_event_level_physical_audit.tsv.gz`
 - `evaluation/v3_release/figures/fig{1..5}_*.{png,pdf}`
-- `tex/{main.tex,numbers.tex,main.pdf,fig1..fig6.png,tables/*.tex}` (synchronized 22-page V3 manuscript sources and compiled PDF)
+- `evaluation/v3_release/p2_statistical_audit_2000boot_groupkfold.json`
 
 ## Release Boundary
 

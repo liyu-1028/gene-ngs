@@ -21,7 +21,7 @@ cache/
 .aws/
 .codex/
 .idea/
-tex/v2_original_backup/
+tex/
 
 # Runtime & OS artifacts
 *.log

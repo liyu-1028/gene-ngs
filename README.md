@@ -9,7 +9,6 @@ This repository provides the end-to-end generation, blind-test evaluation, physi
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
 - **Code Release**: `v3.0.1` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
 - **Unified 1,248-Sample Sequencing Manifest**: [`manifests/v3_sequencing_sample_manifest_1248.tsv`](manifests/v3_sequencing_sample_manifest_1248.tsv) (exact 1:1 / 1:2 / 1:9 linkage across all `1,248` PE150 pairs; `560` synthetic templates linked + `9,440` tabular-only).
-- **Synchronized Manuscript Sources**: [`tex/main.tex`](tex/main.tex), [`tex/numbers.tex`](tex/numbers.tex), [`tex/tables/`](tex/tables/), and compiled [`tex/main.pdf`](tex/main.pdf).
 - **Frozen Generative Model**: `data/v3_release/model/v3_gamma_logistic_configB_frozen.npz` (`SHA-256: c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`).
 
 ## Key Architectural Upgrades in V3 (vs. V1/V2)

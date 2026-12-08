@@ -1,0 +1,328 @@
+{
+  "elapsed_seconds": 118.6,
+  "u1_u3_2000": {
+    "U1": {
+      "n_bootstrap": 2000,
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.71797,
+          "ci95": [
+            0.7042,
+            0.7313
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.67334,
+          "ci95": [
+            0.6585,
+            0.6879
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.68439,
+          "ci95": [
+            0.6693,
+            0.699
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.72724,
+          "ci95": [
+            0.7139,
+            0.7404
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.68267,
+          "ci95": [
+            0.6692,
+            0.6967
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.7403,
+          "ci95": [
+            0.7275,
+            0.7535
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.00933,
+          "ci95": [
+            -0.0047,
+            0.0238
+          ],
+          "one_sided_p": 0.10345,
+          "two_sided_p": 0.2069
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": -0.00172,
+          "ci95": [
+            -0.0154,
+            0.0116
+          ],
+          "one_sided_p": 0.5927,
+          "two_sided_p": 0.81559
+        },
+        "V2_Decoupled": {
+          "delta_auroc": -0.0353,
+          "ci95": [
+            -0.0478,
+            -0.0234
+          ],
+          "one_sided_p": 1.0,
+          "two_sided_p": 0.001
+        }
+      }
+    },
+    "U2": {
+      "n_bootstrap": 2000,
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.47518,
+          "ci95": [
+            0.4585,
+            0.4923
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.83283,
+          "ci95": [
+            0.8168,
+            0.8486
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.84782,
+          "ci95": [
+            0.8333,
+            0.8626
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.86953,
+          "ci95": [
+            0.855,
+            0.8831
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.83725,
+          "ci95": [
+            0.8216,
+            0.8531
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.87764,
+          "ci95": [
+            0.8627,
+            0.8908
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.00442,
+          "ci95": [
+            -0.0087,
+            0.0172
+          ],
+          "one_sided_p": 0.25187,
+          "two_sided_p": 0.50375
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": -0.01057,
+          "ci95": [
+            -0.0227,
+            0.0021
+          ],
+          "one_sided_p": 0.95002,
+          "two_sided_p": 0.10095
+        },
+        "V2_Decoupled": {
+          "delta_auroc": 0.36207,
+          "ci95": [
+            0.3388,
+            0.3843
+          ],
+          "one_sided_p": 0.0005,
+          "two_sided_p": 0.001
+        }
+      }
+    },
+    "U3": {
+      "n_bootstrap": 2000,
+      "arms": {
+        "V2_Decoupled": {
+          "auroc": 0.91328,
+          "ci95": [
+            0.8876,
+            0.937
+          ]
+        },
+        "W0_Pure_CondIndep": {
+          "auroc": 0.89914,
+          "ci95": [
+            0.8723,
+            0.9241
+          ]
+        },
+        "Burden_Only_NoPathway": {
+          "auroc": 0.90824,
+          "ci95": [
+            0.8788,
+            0.9361
+          ]
+        },
+        "Stratified_Bootstrap": {
+          "auroc": 0.91059,
+          "ci95": [
+            0.8837,
+            0.9351
+          ]
+        },
+        "V3_Full_Latent": {
+          "auroc": 0.91415,
+          "ci95": [
+            0.8879,
+            0.9396
+          ]
+        },
+        "TRTR_RealTrain": {
+          "auroc": 0.91922,
+          "ci95": [
+            0.8939,
+            0.9428
+          ]
+        }
+      },
+      "paired": {
+        "W0_Pure_CondIndep": {
+          "delta_auroc": 0.01501,
+          "ci95": [
+            0.0017,
+            0.0294
+          ],
+          "one_sided_p": 0.01049,
+          "two_sided_p": 0.02099
+        },
+        "Burden_Only_NoPathway": {
+          "delta_auroc": 0.00591,
+          "ci95": [
+            -0.0022,
+            0.0143
+          ],
+          "one_sided_p": 0.08546,
+          "two_sided_p": 0.17091
+        },
+        "V2_Decoupled": {
+          "delta_auroc": 0.00087,
+          "ci95": [
+            -0.0086,
+            0.0101
+          ],
+          "one_sided_p": 0.44778,
+          "two_sided_p": 0.89555
+        }
+      }
+    }
+  },
+  "holm_bonferroni": {
+    "W0_Pure_CondIndep": {
+      "one_sided_holm": {
+        "U3": 0.03147,
+        "U1": 0.2069,
+        "U2": 0.25187
+      },
+      "two_sided_holm": {
+        "U3": 0.06297,
+        "U1": 0.4138,
+        "U2": 0.50375
+      }
+    },
+    "Burden_Only_NoPathway": {
+      "one_sided_holm": {
+        "U3": 0.25638,
+        "U1": 1.0,
+        "U2": 1.0
+      },
+      "two_sided_holm": {
+        "U2": 0.30285,
+        "U3": 0.34182,
+        "U1": 0.81559
+      }
+    },
+    "V2_Decoupled": {
+      "one_sided_holm": {
+        "U2": 0.0015,
+        "U3": 0.89556,
+        "U1": 1.0
+      },
+      "two_sided_holm": {
+        "U1": 0.003,
+        "U2": 0.003,
+        "U3": 0.89555
+      }
+    }
+  },
+  "groupkfold_discriminator_v3": {
+    "full_all_raw_features": {
+      "HGB": {
+        "oof_auroc_groupkfold": 0.9888,
+        "ci95_patient_boot1000": [
+          0.9858,
+          0.9916
+        ]
+      },
+      "RF": {
+        "oof_auroc_groupkfold": 0.6641,
+        "ci95_patient_boot1000": [
+          0.6486,
+          0.6798
+        ]
+      },
+      "LR": {
+        "oof_auroc_groupkfold": 0.5867,
+        "ci95_patient_boot1000": [
+          0.569,
+          0.6038
+        ]
+      }
+    },
+    "full_no_purity": {
+      "HGB": {
+        "oof_auroc_groupkfold": 0.6465,
+        "ci95_patient_boot1000": [
+          0.6313,
+          0.6635
+        ]
+      },
+      "RF": {
+        "oof_auroc_groupkfold": 0.6203,
+        "ci95_patient_boot1000": [
+          0.6042,
+          0.6364
+        ]
+      },
+      "LR": {
+        "oof_auroc_groupkfold": 0.5709,
+        "ci95_patient_boot1000": [
+          0.5535,
+          0.5874
+        ]
+      }
+    },
+    "full_purity_decile_harmonized": {
+      "HGB": {
+        "oof_auroc_groupkfold": 0.6589,
+        "ci95_patient_boot1000": [
+          0.6435,
+          0.6755
+        ]
+      }
+    }
+  }
+}

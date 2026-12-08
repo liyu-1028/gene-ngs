@@ -59,18 +59,14 @@ from upload_v3_to_scidb_ftp import (  # noqa: E402
 
 DEFAULT_DELTA_LOG = REPO_ROOT / "data" / "scidb_v3_delta_upload_log.json"
 
-# Exact 8 delta files (6 newly added + 2 updated)
+# Exact 5 delta files for v3.0.2 update (3 newly added audit files + 2 updated metadata/manifest files)
 DELTA_NEW_FILES: List[str] = [
-    "manifests/v3_sequencing_sample_manifest_1248.tsv",
-    "evaluation/p0_01_unique_value_and_fair_comparison.json",
-    "evaluation/p0_01_fig5c_stratified_breakdown.tsv",
-    "evaluation/p0_02_linkage_verification_report.json",
-    "evaluation/p0_03_physical_truth_audit_report.json",
-    "evaluation/p0_03_event_level_physical_audit.tsv.gz",
+    "evaluation/p0_04_tmb_and_vep_audit_report.json",
+    "evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz",
+    "evaluation/p2_statistical_audit_2000boot_groupkfold.json",
 ]
 
 DELTA_OVERWRITE_FILES: List[str] = [
-    "scripts/v3_reproducibility_smoke_test.sh",
     "README_V3.md",
     "MANIFEST_V3_UPLOAD_SHA256.txt",
 ]

@@ -10,8 +10,8 @@ authors:
     given-names: Zhangyi
     email: shenzhangyi@ahnu.edu.cn
     affiliation: Anhui Normal University
-version: v3.0.1
-date-released: "2026-12-07"
+version: v3.0.2
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/liyu-1028/gene-ngs"
 references:

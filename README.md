@@ -5,9 +5,9 @@ This repository provides the end-to-end generation, blind-test evaluation, physi
 ## Release Status
 
 - **ScienceDB Dataset Record**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)
-  - **Version 3 (V3)**: **50/50 files verified on ScienceDB FTP (`24.60 GiB` / `26.41 GB` decimal)**, including `39` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv` and all 5-layer physical & novelty audit artifacts directly inside the package), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`49` hashed objects excluding self). Awaiting ScienceDB platform approval before public download opens.
+  - **Version 3 (V3)**: **53 files (`24.60 GiB` / `26.41 GB` decimal)** prepared for ScienceDB, including `42` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv`, 5-layer physical/novelty audits, `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`, `evaluation/p0_04_tmb_and_vep_audit_report.json`, and `evaluation/p2_statistical_audit_2000boot_groupkfold.json`), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`52` hashed objects excluding self).
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
-- **Code Release**: `v3.0.1` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Code Release**: `v3.0.2` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
 - **Unified 1,248-Sample Sequencing Manifest**: [`manifests/v3_sequencing_sample_manifest_1248.tsv`](manifests/v3_sequencing_sample_manifest_1248.tsv) (exact 1:1 / 1:2 / 1:9 linkage across all `1,248` PE150 pairs; `560` synthetic templates linked + `9,440` tabular-only).
 - **Frozen Generative Model**: `data/v3_release/model/v3_gamma_logistic_configB_frozen.npz` (`SHA-256: c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`).
 
@@ -15,7 +15,7 @@ This repository provides the end-to-end generation, blind-test evaluation, physi
 
 1. **Strict Patient-Level Split Isolation**: Source MSK-IMPACT 2017 (10,336 patients / 10,945 samples) partitioned strictly by patient into **60% Train (6,201 pts / 6,556 samples) / 20% Val (2,067 pts / 2,185 samples) / 20% Locked Blind Test (2,068 pts / 2,204 samples)** with zero patient overlap across 562 multi-sample patients.
 2. **Joint Parametric Generator (No CTGAN, No LLM Screening)**: Clinical covariates and multi-modality somatic alterations (SNV/Indel/MNV, mutually exclusive 3-state CNA, and DNA fusions) are generated jointly from a frozen **Hierarchical Gamma-Logistic Latent-Factor Model** (`K=48`, pure-NumPy `PCG64` bitwise deterministic, zero anatomical sex–cancer conflicts, mechanistic TMB computed strictly from nonsynonymous mutations per panel Mb).
-3. **100% Zero-Surrogate GRCh38 Liftover**: All **78,142 / 78,142 (100.0%)** source mutations (`62,669` Train+Val + `15,473` Blind) lifted `hg19 -> GRCh38` with VCF left-normalization and bidirectional reference verification (`0` excluded, `0 REF=ALT`, `0` surrogates). The 10,000 synthetic records contain **69,958** GRCh38 variants (including 5.1% *de novo* coding SNVs), **26,375** gene-footprint CNAs (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), and **1,690** DNA fusions across all four breakend orientations (`3to5`, `5to3`, `3to3`, `5to5`).
+3. **100% Zero-Surrogate GRCh38 Liftover**: All **78,142 / 78,142 (100.0%)** source mutations (`62,669` Train+Val + `15,473` Blind) lifted `hg19 -> GRCh38` with VCF left-normalization and bidirectional reference verification (`0` excluded, `0 REF=ALT`, `0` surrogates). The 10,000 synthetic records contain **69,958** GRCh38 variants (including 5.1% *de novo* BED-targeted SNVs audited by Ensembl Release 116 VEP: `97.25%` CDS, `76.27%` nonsynonymous), **26,375** gene-footprint CNAs (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), and **1,690** DNA fusions across all four breakend orientations (`3to5`, `5to3`, `3to3`, `5to5`).
 4. **Controllable PE150 Targeted Sequencing Benchmark (`1,248` FASTQ Pairs, `2,496` `.fastq.gz` Files)**:
    - `Normal_PoN` (`8` diploid normals: 4 IM5 + 4 IM3 at `120x`)
    - `V3_Main_120x` (`500` natural-purity synthetic tumors at `120x`, panel-matched IM3/IM5)
@@ -38,7 +38,7 @@ Full consolidated metrics and P0 audit tables are tracked in [`evaluation/v3_rel
 | **CNA (`CNVkit`)** | `AMP_CN6` recall `93.42%` / PPV `92.60%` (BAM depth `100.0%`); `HOMDEL_CN0` recall `82.04%` (`90.59%` on `>=3` exons; BAM depth `97.47%`), pooled PPV `7.19%` / **autosomal PPV `54.05%`**; `HEMDEL_CN1_LOH` `7/9` | **`93.59%` (`4,964/5,304`)** of diploid HOMDEL FPs arise on `chrX` (unsexed ploidy normalisation; only `340` autosomal FPs); `HEMDEL_CN1_LOH` (`n=9`) is depth-only `CN=1` (no germline BAF-LOH), exploratory only. |
 | **DNA Fusions (`Delly 2.8.2 sr`)** | `V3_Main` PASS `97.71% (171/175)` (raw FASTQ `≥2` junction reads `99.43%`, `≥1` `100.0%`); `RealPaired` `100% (19/19)`; `PoN` `0/8` | All 4 orientations validated; 4 misses = 1 single-read low-AF (`CDKN2A`) + 3 Delly misses despite `20–63` FASTQ & `5–39` BAM reads. |
 | **Zero-Mutation `FPR/Mb`** | `0` FPs across `129` unique negative controls (`148.612 Mb`): **`0.000 / Mb`**; PoN raw BAM base error **`0.120%`** | Exact 95% upper bound: `0.0202/Mb` (1-sided) / `0.0248/Mb` (2-sided); cleanly separates background read noise from caller specificity. |
-| **Unique Novelty & Fair Comparison** | **`3,445`** full-source-unseen unique GRCh38 coding SNV alleles (`3,213` loci); **`94.5%`** (`7,521/7,958`) unseen sample gene-set profiles; Fig. 5c standardised `V3->Real` `87.63% -> 96.22%` (vs. `95.15%`) | Complements—does not replace—direct real-variant simulation; raw Fig. 5c gap reflects `11.07%` `<5%` VAF in `V3_Main` vs. `0.0%` in `RealPaired`. |
+| **Unique Novelty & Fair Comparison** | **`3,445`** full-source-unseen unique GRCh38 BED-targeted SNV alleles (`3,349` CDS; `2,604` VEP nonsyn.; `3,213` loci); **`94.5%`** (`7,521/7,958`) unseen sample gene-set profiles; Fig. 4c standardised `V3->Real` `87.63% -> 96.22%` (vs. `95.15%`) | Complements—does not replace—direct real-variant simulation; raw Fig. 4c gap reflects `11.07%` `<5%` VAF in `V3_Main` vs. `0.0%` in `RealPaired`. |
 | **5-Layer Physical Truth Audit** | Layer 1->2 injection **`100.0%` (`16,389/16,389`)** across all `1,248` samples; Layer 3a raw-FASTQ `≥2`-read support `94.8–100.0%` (`6,719` events) | Caller- & aligner-independent audit archived in [`evaluation/v3_release/p0_03_physical_truth_audit_report.json`](evaluation/v3_release/p0_03_physical_truth_audit_report.json) & `p0_03_event_level_physical_audit.tsv.gz`. |
 
 ## Repository Structure (`src/v3/`, `scripts/`, `evaluation/v3_release/`)
@@ -53,14 +53,15 @@ Full consolidated metrics and P0 audit tables are tracked in [`evaluation/v3_rel
 - `src/v3/p0_01_unique_value_and_fair_comparison.py`: Unique allele/locus & combination novelty vs. Train & full `10,945` public source, equal-budget multi-modality coverage, and Fig. 5c covariate standardisation.
 - `src/v3/p0_02_unified_manifest_and_verify.py`: Unified 18-column `manifests/v3_sequencing_sample_manifest_1248.tsv` generator and exhaustive disk/SHA-256/TAR/truth-key verifier.
 - `src/v3/p0_03_physical_truth_audit.py`: Caller- and aligner-independent 5-layer physical truth audit (`Intended -> Injected -> Raw FASTQ -> Independent BAM -> Called`) and CNVkit `chrX` diploid FP audit.
-- `src/v3/full_04_figures_and_release_bundle.py`: Publication figures (`fig1–fig5`, 300-DPI PNG + vector PDF) and release manifest generation.
+- `src/v3/p0_04_tmb_and_vep_audit.py`: Unified coding-Mb TMB definition/denominator audit and Ensembl Release 116 VEP (`GRCh38.p14`) consequence annotation of all `3,569` *de novo* SNVs (`evaluation/v3_release/p0_04_*`).
+- `src/v3/full_04_figures_and_release_bundle.py` & `redraw_v3_publication_figures.py`: Publication figures (300-DPI PNG + vector PDF) and release manifest generation.
 - `scripts/v3_reproducibility_smoke_test.sh`: `<2 min` bitwise reproducibility verification script.
-- `scripts/build_v3_upload_bundle.py`, `scripts/upload_v3_to_scidb_ftp.py` & `scripts/upload_v3_delta_to_scidb_ftp.py`: ScienceDB 50-file packaging, zero-copy tar-streaming FTP uploader, and delta-only FTP updater.
+- `scripts/build_v3_upload_bundle.py`, `scripts/upload_v3_to_scidb_ftp.py` & `scripts/upload_v3_delta_to_scidb_ftp.py`: ScienceDB 53-file packaging, zero-copy tar-streaming FTP uploader, and delta-only FTP updater.
 
 ## Quick Verification After Downloading V3 from ScienceDB
 
 ```bash
-# 1. Verify all 49 hashed objects (50 uploaded files incl. manifest and 10 .tar FASTQ archives)
+# 1. Verify all 52 hashed objects (53 uploaded files incl. manifest and 10 .tar FASTQ archives)
 sha256sum -c MANIFEST_V3_UPLOAD_SHA256.txt
 
 # 2. Extract the 10 FASTQ .tar bundles back into fastq/<group>/

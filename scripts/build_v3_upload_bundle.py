@@ -253,7 +253,7 @@ def write_readme(out_dir: Path, tar_rows: List[Tuple[str, int, int]]) -> None:
     readme = f"""# MSK-IMPACT 2017 Synthetic Cancer Genomic Cohort & Controllable GRCh38 Targeted NGS Benchmark (Version 3)
 
 - **Repository DOI**: `10.57760/sciencedb.0131a` (Version 3)
-- **Code Repository**: https://github.com/liyu-1028/gene-ngs (`v3.0.1`)
+- **Code Repository**: https://github.com/liyu-1028/gene-ngs (`v3.0.2`)
 - **Data License**: Open Database License (ODbL v1.0)
 - **Code License**: MIT License
 - **Reference Genome**: GRCh38 / hg38 (`IM3`: 341 genes / 1.035 Mb; `IM5`: 410 genes / 1.171 Mb)
@@ -264,8 +264,8 @@ def write_readme(out_dir: Path, tar_rows: List[Tuple[str, int, int]]) -> None:
 
 Version 3 is a complete architectural redesign of the synthetic cancer genomics benchmark derived from the public MSK-IMPACT 2017 clinical sequencing cohort (10,336 patients / 10,945 samples), strictly partitioned at the patient level into 60% Train / 20% Validation / 20% Locked Blind Test (zero patient overlap across 562 multi-sample patients):
 
-1. **10,000 Joint Clinical-Genomic Synthetic Records** (`tabular/`): generated deterministically (`PCG64`) from a frozen Hierarchical Gamma-Logistic Latent-Factor Model (`model/v3_gamma_logistic_configB_frozen.npz`, SHA-256 `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`), containing 69,958 GRCh38 somatic variants (32,164 unique alleles across 30,786 loci; 3,569 [5.1%] *de novo* coding SNVs introducing **3,445 unique coding SNV alleles and 3,213 loci absent from the entire 10,945-sample lifted public source**; 0 `REF=ALT`, 0 surrogates), 26,375 mutually exclusive CNA events (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), 1,690 DNA fusions across all four breakend orientations, and 0 anatomical conflicts. Exactly **560** synthetic records serve as sequencing templates (`500` `V3_Main_120x` linked 1:1 + `60` disjoint `StressGrid` templates expanded 1:9), while `9,440` remain tabular-only.
-2. **1,248 Controllable PE150 Targeted FASTQ Pairs (`2,496` `.fastq.gz` files; 50 total package files, 24.60 GiB / 26.41 GB decimal)** (`fastq_archives/`), unified in `manifests/v3_sequencing_sample_manifest_1248.tsv`:
+1. **10,000 Joint Clinical-Genomic Synthetic Records** (`tabular/`): generated deterministically (`PCG64`) from a frozen Hierarchical Gamma-Logistic Latent-Factor Model (`model/v3_gamma_logistic_configB_frozen.npz`, SHA-256 `c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`), containing 69,958 GRCh38 somatic variants (32,164 unique alleles across 30,786 loci; 3,569 [5.1%] *de novo* BED-targeted SNVs introducing **3,445 unique BED-targeted SNV alleles [3,349 in CDS; 2,604 VEP nonsynonymous] and 3,213 loci absent from the entire 10,945-sample lifted public source**; 0 `REF=ALT`, 0 surrogates), 26,375 mutually exclusive CNA events (`AMP_CN6`, `HOMDEL_CN0`, `HEMDEL_CN1_LOH`), 1,690 DNA fusions across all four breakend orientations, and 0 anatomical conflicts. Exactly **560** synthetic records serve as sequencing templates (`500` `V3_Main_120x` linked 1:1 + `60` disjoint `StressGrid` templates expanded 1:9), while `9,440` remain tabular-only.
+2. **1,248 Controllable PE150 Targeted FASTQ Pairs (`2,496` `.fastq.gz` files; 53 total package files, 24.60 GiB / 26.41 GB decimal)** (`fastq_archives/`), unified in `manifests/v3_sequencing_sample_manifest_1248.tsv`:
    - **8 Panel-of-Normals (`pon`, 1:1)**: 4 IM5 + 4 IM3 diploid wild-type controls (`120x`, zero-mutation truth).
    - **500 Main Synthetic Cohort (`main_v3`, 1:1)**: natural tumor purity (`0.10–0.90`), `120x`, spanning all 5 variant modalities and 62 zero-mutation negative controls.
    - **200 Blind Real-Paired Controls (`real_paired`, 100 blind templates 1:2)**: 100 blind real MSK-IMPACT somatic profiles simulated under both Direct and V3-Schema paths with matched seeds (`100/100` identical calls, `TOST p = 0.0`).
@@ -273,12 +273,12 @@ Version 3 is a complete architectural redesign of the synthetic cancer genomics 
 
 ---
 
-## 2. Directory Layout (50 Files Total)
+## 2. Directory Layout (53 Files Total)
 
 ```text
 .
 ├── README_V3.md                                  # This file
-├── MANIFEST_V3_UPLOAD_SHA256.txt                 # SHA-256 of all 49 uploaded objects (excludes self -> 50 files total)
+├── MANIFEST_V3_UPLOAD_SHA256.txt                 # SHA-256 of all 52 uploaded objects (excludes self -> 53 files total)
 ├── MANIFEST_V3_ORIGINAL_2508_SHA256.txt          # SHA-256 of all 2,508 unpacked V3 core + FASTQ files (excludes self)
 ├── tabular/
 │   ├── v3_synthetic_cohort.csv                   # 10,000 synthetic clinical-genomic records
@@ -312,6 +312,9 @@ Version 3 is a complete architectural redesign of the synthetic cancer genomics 
 │   ├── p0_02_linkage_verification_report.json    # Automated 1,248-sample linkage & TAR/SHA-256 verification
 │   ├── p0_03_physical_truth_audit_report.json    # Caller- & aligner-independent 5-layer physical truth audit
 │   ├── p0_03_event_level_physical_audit.tsv.gz   # Event-level physical truth audit table (6,719 events)
+│   ├── p0_04_tmb_and_vep_audit_report.json       # Unified coding-Mb TMB audit & Ensembl Release 116 VEP impact report
+│   ├── p0_04_denovo_vep_annotations_3569.tsv.gz  # Per-variant Ensembl Release 116 VEP annotations for all 3,569 de novo SNVs
+│   ├── p2_statistical_audit_2000boot_groupkfold.json # 2,000-draw patient-clustered bootstrap & StratifiedGroupKFold audit
 │   └── figures/                                  # Publication figures (fig1–fig5, PNG + PDF)
 ├── scripts/
 │   └── v3_reproducibility_smoke_test.sh          # Bitwise reproducibility verification script
@@ -346,12 +349,12 @@ sha256sum -c MANIFEST_V3_ORIGINAL_2508_SHA256.txt
 Users benchmarking bioinformatics pipelines or ML models should note the following explicitly documented boundaries (detailed in `evaluation/p0_audit_report.json` and `evaluation/V3_FINAL_EXPERIMENT_SUMMARY.md`):
 
 - **Intended Use**: Synthetic benchmarking of somatic calling pipelines (SNV, Indel, CNA, DNA fusion), LoD stress testing, and methodological evaluation—**not** a clinical substitute for real patient cohorts.
-- **TMB Metric Consistency**: Primary TMB fidelity uses the identical mechanistic formula (`KS = 0.0327`, discrete count `KS = 0.0273`, `W1 = 0.732 mut/Mb`); 4-decimal and raw unrounded metrics are also disclosed because raw published floats exhibit a real-vs-real tie artifact (`KS = 0.0985`).
-- **Indel & SNV Operating Points**: Under natural tumor purity (`0.10–0.90`) at `120x`, LoFreq `OP_A` achieves `87.63%` overall constituent recall (`97.31%` at `VAF >= 10%`, `99.88%` precision), with `INS 1–5bp` at `83.48%` (`95.45%` at `VAF >= 10%`; `89.57%` under sensitive `OP_B`). Direct standardisation to `RealPaired_Direct`'s `(fine_class × VAF_bin × repeat_ctx)` mix reconciles the raw recall gap (`87.63% -> 96.22%` vs `95.15%`).
-- **5-Layer Physical Truth Audit**: Layer 1→2 injection is `100.0%` (`16,389/16,389` events across all `1,248` samples); Layer 3a raw-FASTQ `≥2`-read support is `96.44%` SNV (`100.0%` at `VAF≥20%`), `95.74%` (`90/94`) cis-phased MNVs, and `99.43%` (`174/175`; `100.0%` `≥1` read) DNA fusions.
+- **TMB Metric Consistency & VEP Consequence Audit**: All TMB calculations use panel coding megabase denominators (`0.901587 Mb` IM3; `1.021743 Mb` IM5; never capture BED spans). Same-formula mechanistic TMB KS is `0.0327` (`W1 = 0.732 mut/Mb`; discrete-count `KS = 0.0273`) on the `N=6,556` train-matched benchmark draw and `0.0273` (`W1 = 0.545 mut/Mb`) on the `N=10,000` release cohort. In `tabular/v3_truth_variants_grch38.tsv`, `is_de_novo=True` rows (`3,569` BED-targeted SNVs; `3,552` unique alleles) carry an operational placeholder `Missense_Mutation` tag; Ensembl Release 116 VEP (`GRCh38.p14`, provided in `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`) confirms `97.25%` (`3,471`) lie inside target-gene CDS and `76.27%` (`2,722`) qualify under `NONSYNONYMOUS_VC` (filtering shifts TMB by MAE `0.0849 mut/Mb`, flipping `TMB >= 10` in `0.26%` of samples).
+- **Indel & SNV Operating Points**: Under natural tumor purity (`0.05–0.95`) at `120x`, LoFreq `OP_A` achieves `87.63%` overall constituent recall (`97.31%` at `VAF >= 10%`, `99.88%` precision), with `INS 1–5bp` at `83.48%` (`95.45%` at `VAF >= 10%`; `89.57%` under sensitive `OP_B`). Direct standardisation to `RealPaired_Direct`'s `(fine_class × VAF_bin × repeat_ctx)` mix reconciles the raw recall gap (`87.63% -> 96.22%` vs `95.15%`).
+- **5-Layer Physical Truth Audit**: Layer 1→2 injection is `100.0%` (`16,389/16,389` events across all `1,248` samples); Layer 3a raw-FASTQ `≥2`-read sequence-probe support in `V3_Main_120x` spans `94.78%–100.0%` across all evaluated short-variant subclasses and DNA fusion junctions (`96.44%` SNV, `94.78%–100.0%` indels, `95.74%` cis-phased MNVs, `99.43%` DNA fusions; CNA depth audited separately).
 - **MNV Boundary**: LoFreq splits MNVs into adjacent SNVs (`0/94` exact MNV), while `87.23% (82/94)` are recovered at constituent level and `94.68% (89/94)` are physically cis-phased in aligned BAM reads; dedicated haplotype callers are required for exact MNV calling.
 - **CNA Boundary & `chrX` Root Cause**: CNVkit achieves `93.42%` recall / `92.60%` PPV on `AMP_CN6` (independent BAM depth `100.0%`), and `82.04%` overall recall on `HOMDEL_CN0` (`90.59%` for `>=3`-exon genes; `99.35%` at `p>=0.25`; independent BAM depth `97.47%`). Crucially, `93.59%` (`4,964/5,304`) of CNVkit diploid HOMDEL FPs occur on `chrX` genes due to unsexed ploidy normalisation (autosomal uncalibrated PPV is `54.05%` vs `7.19%` pooled). `HEMDEL_CN1_LOH` (`n = 9`, `7/9 = 77.78%`) is an exploratory depth-only `CN=1` benchmark without germline BAF-LOH.
-- **Zero-Mutation Negative Controls**: `0` false positives across `129` unique zero-mutation samples (`148.612 Mb`, `0.000 FP/Mb`; 95% upper bounds `0.0202/Mb` 1-sided / `0.0248/Mb` 2-sided), contrasting cleanly with the `0.120%` raw PoN BAM base-error rate.
+- **Zero-Mutation Negative Controls (LoFreq Short Variants Only)**: `0` LoFreq short-variant false positives (`OP_A` and `OP_B`) across `129` unique seeded zero-mutation runs (`148.612 Mb`, 95% upper `0.0202/0.0248 / Mb`), `81` unique underlying templates (`92.402 Mb`, `0.0324/0.0399 / Mb`), and `75` independent 120× non-StressGrid templates (`85.376 Mb`, `0.0351/0.0432 / Mb`), under simulated conditions without heterozygous germline SNPs or PCR duplicates (Delly PoN `0/8`; CNVkit `HOMDEL_CN0` pooled PPV `7.19%`).
 - **Utility & Discriminability**: Non-circular TSTR `U1` (`0.6827` vs TRTR `0.7403`, gap `-0.0576`) and `U2` (`0.8372` vs cancer-marginal baseline `W0 0.8328`, `p = 0.2444` NS) show partial recovery; 5-fold CV 2,031-feature real-vs-synthetic discrimination is `0.6524` (`0.6615` with decile-harmonised purity).
 - **Historical V1/V2 Provenance**: Legacy V1/V2 releases on ScienceDB are static, non-regenerable snapshots (the original 10,328-row V1/V2 CSV and 608-row external LLM rejection log were not preserved locally); V3 permanently retires LLM screening and is bitwise reproducible end-to-end.
 - **Memorization Audit (Not Formal Privacy)**: Train-vs-Blind 3-space DCR MIA (`0.491–0.522`) confirms non-memorization relative to a bootstrap positive control (`0.721–0.815`), but does **not** constitute differential privacy (DP).
@@ -419,6 +422,9 @@ def main() -> None:
         (SRC_EVAL / "p0_02_linkage_verification_report.json", OUT_DIR / "evaluation" / "p0_02_linkage_verification_report.json"),
         (SRC_EVAL / "p0_03_physical_truth_audit_report.json", OUT_DIR / "evaluation" / "p0_03_physical_truth_audit_report.json"),
         (SRC_EVAL / "p0_03_event_level_physical_audit.tsv.gz", OUT_DIR / "evaluation" / "p0_03_event_level_physical_audit.tsv.gz"),
+        (SRC_EVAL / "p0_04_tmb_and_vep_audit_report.json", OUT_DIR / "evaluation" / "p0_04_tmb_and_vep_audit_report.json"),
+        (SRC_EVAL / "p0_04_denovo_vep_annotations_3569.tsv.gz", OUT_DIR / "evaluation" / "p0_04_denovo_vep_annotations_3569.tsv.gz"),
+        (SRC_EVAL / "p2_statistical_audit_2000boot_groupkfold.json", OUT_DIR / "evaluation" / "p2_statistical_audit_2000boot_groupkfold.json"),
         (SRC_SCRIPTS / "v3_reproducibility_smoke_test.sh", OUT_DIR / "scripts" / "v3_reproducibility_smoke_test.sh"),
     ]
     for fig in sorted((SRC_EVAL / "figures").glob("fig*.*")):

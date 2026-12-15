@@ -15,12 +15,14 @@
       "broken_braces": 0
     },
     "citations": {
-      "total_bibitems": 42,
-      "total_cited": 42,
+      "total_bibitems": 44,
+      "total_cited": 44,
       "uncited": [],
       "undefined": []
     },
-    "abstract_word_count": 178,
+    "first_citation_order": true,
+    "legacy_markers": [],
+    "abstract_word_count": 195,
     "de_ai_banned_hits": {},
     "engineering_bleed_hits": {},
     "prose_precision_and_slashes": {

@@ -8,12 +8,12 @@ This repository provides the end-to-end generation, five-layer physical truth au
 
 ## Release Status & Persistent Identifiers
 
-- **Zenodo Code & Structured Evaluation Archive (`v3.2.4-nargab`)**: [10.5281/zenodo.25233324](https://doi.org/10.5281/zenodo.25233324) (MIT License for software; CC-BY 4.0 for original structured evaluation outputs; tarball `gene-ngs-v3.2.4-nargab-zenodo.tar.gz`, SHA-256 `ca98b627b18ee2e6f4c297470b080e485ca68dab9d0a52b63dcfcc0e5c72371e`; bit-identical immutable snapshot of GitHub release tag `v3.2.4-nargab` / commit `2b8c4c3` including root `Dockerfile`, `CITATION.cff`, `LICENSE`, `environment_nargab.yml`, `requirements_nargab.txt`, full 10-arm 54-event end-to-end simulated-read opaque artifacts, paired VarDictJava status audit, and all publication figures/manifests; historical tags `v3.2-nargab` through `v3.2.4-nargab` remain immutable).
+- [Zenodo software and evaluation archive, v3.3.0-nargab](https://doi.org/10.5281/zenodo.25239225) and [corresponding GitHub release](https://github.com/liyu-1028/gene-ngs/releases/tag/v3.3.0-nargab). Software is licensed under MIT and original evaluation outputs under CC BY 4.0. The companion dataset retains its own licence.
 - **ScienceDB Dataset Record (`V3`, 24.60 GiB, 1,248 PE150 FASTQ pairs)**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a) (ODbL 1.0)
   - **Version 3 (V3)**: **53 files (`24.60 GiB` / `26.41 GB` decimal)** prepared for ScienceDB, including `42` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv`, 5-layer physical/novelty audits, `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`, `evaluation/p0_04_tmb_and_vep_audit_report.json`, and `evaluation/p2_statistical_audit_2000boot_groupkfold.json`), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`52` hashed objects excluding self).
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
-- **Code Release**: `v3.2.4-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt), reproducible container in [`Dockerfile`](Dockerfile), and citation metadata in [`CITATION.cff`](CITATION.cff). All NARGAB auditing and benchmarking scripts (`src/nargab/`, `src/nargab_rev2/`) resolve repository and executable paths portably via `Path(__file__)`, `$GENE_NGS_ROOT` and `$PATH` with zero hardcoded local directories (verified in a fresh directory outside the author workspace). Legacy frozen V3 generation/smoke scripts (`src/v3/`, `scripts/v3_reproducibility_smoke_test.sh`) remain unaltered for ScienceDB V3 provenance and require local staging of `data/v3_release`, GRCh38 FASTA and bioconda binaries. See also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
-- **Standalone Short-Variant Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (scoped explicitly to SNVs, indels and *cis*-MNVs with configurable caller operating-point profiles `freebayes_qual_a`, `freebayes_ao5_af4`, `lofreq_op_a`, `vardict_op_b`, `custom`; exact local-allele CIGAR/homopolymer BAM verification; variant-supporting-read MAPQ statistics; and FASTQ-vs-BAM conflict detection; full multi-modality CNA/SV/FP/RTG analyses reside in dedicated scripts below). Verified by [`src/nargab_rev2/test_physical_truth_audit_cli.py`](src/nargab_rev2/test_physical_truth_audit_cli.py).
+- **Code Release**: `v3.3.0-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt), reproducible container in [`Dockerfile`](Dockerfile), and citation metadata in [`CITATION.cff`](CITATION.cff). All NARGAB auditing and benchmarking scripts (`src/nargab/`, `src/nargab_rev2/`) resolve repository and executable paths portably via `Path(__file__)`, `$GENE_NGS_ROOT` and `$PATH` with zero hardcoded local directories (verified in a fresh directory outside the author workspace). Legacy frozen V3 generation/smoke scripts (`src/v3/`, `scripts/v3_reproducibility_smoke_test.sh`) remain unaltered for ScienceDB V3 provenance and require local staging of `data/v3_release`, GRCh38 FASTA and bioconda binaries. See also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- [Results and reproduction guide](results/README.md) covers the 54- and 126-event comparisons, four complete control libraries, 952 SEQC2 observations and updated figures. The extension compares scripted review (93/126), either flat multi-label rule (108/126) and the full hierarchy (123/126). The difference depends strongly on the inclusion of injection failures.
 
 ### Quickstart Navigation: Standalone Short-Variant CLI vs. Full Multi-Modality Study Suite
 
@@ -22,13 +22,15 @@ This repository provides the end-to-end generation, five-layer physical truth au
 
 ```bash
 # 1. Zero-data unit test suite (smoke + BAM indel/homopolymer + profiles + conflict matrix; works in any fresh clone)
-python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
+python benchmark.py unit
 
 # 2. Reproduce the 200-event feature-level controlled diagnostic benchmark in any fresh clone
-python src/nargab_rev2/run_mc1_fault_benchmark.py
+python benchmark.py features
+python benchmark.py attribution
+python benchmark.py figures
 
 # 3. Partial Real-Data Mode on any real BAM + VCF + GRCh38 short-variant truth TSV
-python src/nargab_rev2/physical_truth_audit_cli.py \
+python audit_cli.py \
   --fasta GRCh38.primary.fa \
   --truth truth_variants.tsv \
   --bam sample.bam \
@@ -37,8 +39,8 @@ python src/nargab_rev2/physical_truth_audit_cli.py \
   --out audit_results.json
 
 # 4. Containerized reproduction (optional Docker build)
-docker build -t gene-ngs:v3.2.4-nargab .
-docker run --rm gene-ngs:v3.2.4-nargab python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
+docker build -t gene-ngs:v3.3.0-nargab .
+docker run --rm gene-ngs:v3.3.0-nargab python benchmark.py unit
 ```
 
 ### NARGAB Benchmarking & Auditing Modules (`src/nargab/`, `src/nargab_rev2/`, `evaluation/nargab_rev2/`)

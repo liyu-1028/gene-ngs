@@ -62,6 +62,14 @@ def main() -> None:
     uncited = sorted(bibs - cites)
     undef_cites = sorted(cites - bibs)
     checks["citations"] = {"total_bibitems": len(bibs), "total_cited": len(cites), "uncited": uncited, "undefined": undef_cites}
+    ordered = list(dict.fromkeys(key.strip() for group in re.findall(r"\\cite\{([^}]+)\}",main_tex) for key in group.split(",")))
+    checks["first_citation_order"] = ordered == re.findall(r"\\bibitem\{([^}]+)\}",main_tex)
+    if not checks["first_citation_order"]:
+        issues.append("Bibliography differs from first citation order")
+    marks = re.findall(r"\b(?:rev[2-6]|mc[1-9]|gate\s*0|patch\s*[23])\b|nargab_rev\d|zenodo\.25233324", main_pdf_txt+" "+supp_pdf_txt, re.I)
+    checks["legacy_markers"] = marks
+    if marks:
+        issues.append("Legacy manuscript labels or DOI found")
     if uncited:
         issues.append(f"Uncited bibitems: {uncited}")
     if undef_cites:
@@ -122,7 +130,7 @@ def main() -> None:
 
     # 5. Required strings, SEQC2 accessions, NARGAB citations & zero orphaned Supplementary items
     required_in_pdf = [
-        "10.5281/zenodo.25233324",
+        "10.5281/zenodo.25239225",
         "10.57760/sciencedb.0131a",
         "https://github.com/liyu-1028/gene-ngs",
         "PRJNA489865",
@@ -138,7 +146,7 @@ def main() -> None:
         "0.2500",
         "72.0%",
         "GC_MAX_FRACTION",
-        "physical_truth_audit_cli",
+        "audit_cli.py", "0.00055", "v3.3.0-nargab",
         "DeepSomatic",
         "Synth4bench",
         "CDKN2B",

@@ -1086,7 +1086,7 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
                                          facecolor=P["vardict_b"], edgecolor="none"))
     ax.text(6.0, 6.32, "Five-Layer Physical Truth Auditing for Targeted Somatic Cancer Sequencing",
             ha="center", va="center", color="white", fontsize=11.0, fontweight="bold")
-    ax.text(6.0, 5.99, "Separating physical dropout, reference mappability, statistical-prior mismatch and panel-geometry artifacts",
+    ax.text(6.0, 5.99, "Examining raw-read support, reference mappability, statistical-prior mismatch and panel-geometry artifacts",
             ha="center", va="center", color="#CBD5E1", fontsize=7.6)
 
     # Col 1: Five-Layer Engine
@@ -1096,7 +1096,7 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
     layers = [
         ("L1  GRCh38 Ground Truth", "SNV, Indel, cis-MNV, CNA, SV", P["l1_navy"]),
         ("L2  Template Injection", "100% verified (16,389 events)", P["l2_blue"]),
-        ("L3a Raw FASTQ Probing", "Exact + fuzzy (≤2 mm); 0 WT FP", P["l3a_teal"]),
+        ("L3a Raw FASTQ Probing", "Exact + fuzzy probes (2/100 flagged)", P["l3a_teal"]),
         ("L3b Caller-Free BAM", "600/600 tumours: MAPQ & phase", P["l3b_amber"]),
         ("L4  Multi-Caller Eval", "3-tier matching & NegCtrl PoN", P["l4_red"]),
     ]
@@ -1108,7 +1108,14 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
         ax.text(0.55, y0 + 0.39, title, ha="left", va="center", fontsize=6.7, fontweight="bold", color=col)
         ax.text(0.55, y0 + 0.17, sub, ha="left", va="center", fontsize=6.0, color=P["ink"])
         y0 -= 0.76
-    ax.text(1.775, 0.54, "Attribution accuracy vs VCF-only:\nFeature-level: 45% → 100% (n = 200)\nEnd-to-end sim: 42.6% → 96.3% (n = 54)",
+    import csv
+    with (ROOT / "results/attribution.tsv").open() as fh:
+        counts = {(int(r["n"]),r["method"]):int(r["correct"]) for r in csv.DictReader(fh,delimiter="\t")}
+    labels = ["Exact sets: scripted / flat / five-layer"]
+    for n in (54,126):
+        values = " / ".join(str(counts[n,k]) for k in ("Scripted review","Flat union","Five-layer"))
+        labels.append(f"{n} events:   {values}")
+    ax.text(1.775, 0.54, "\n".join(labels),
             ha="center", va="center", fontsize=6.2, fontweight="bold", color=P["l1_navy"], linespacing=1.3)
 
     ax.annotate("", xy=(3.68, 2.95), xytext=(3.44, 2.95), arrowprops=dict(arrowstyle="-|>", color=P["vardict_b"], lw=1.8, mutation_scale=13))
@@ -1146,7 +1153,7 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
     # Col 3: Independent Proof & Guidelines
     ax.add_patch(mpatches.FancyBboxPatch((8.94, 0.20), 2.91, 5.42, boxstyle="round,pad=0.05,rounding_size=0.10",
                                          facecolor=P["tost_bg"], edgecolor="#8AC9C0", lw=1.0))
-    ax.text(10.395, 5.42, "3. Independent Proof\n& Open Guidelines", ha="center", va="top", fontsize=7.8, fontweight="bold", color=P["ok_fg"], linespacing=1.2)
+    ax.text(10.395, 5.42, "3. External Checks\n& Open Guidelines", ha="center", va="top", fontsize=7.8, fontweight="bold", color=P["ok_fg"], linespacing=1.2)
 
     bullets = [
         ("Isolated 200-Sample\nConfirmatory Cohort", "Zero retuning; replicates\ncaller, MNV & CNV fixes;\n40 NegCtrl Poisson CIs"),

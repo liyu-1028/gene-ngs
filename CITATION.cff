@@ -27,8 +27,8 @@ authors:
   - family-names: Chen
     given-names: Fulong
     affiliation: "School of Intelligent Information and Advanced Manufacturing, Anhui Normal University, Wuhu, 241002, China"
-version: "3.2.4-nargab"
-doi: 10.5281/zenodo.25233324
+version: "3.3.0-nargab"
+doi: 10.5281/zenodo.25239225
 date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/liyu-1028/gene-ngs"

@@ -1,0 +1,299 @@
+{
+  "experiment": "MC1_FeatureLevel_Controlled_5Layer_Diagnostic_Validation",
+  "benchmark_scope": "feature_level_controlled_synthetic_L1_L4_evidence",
+  "anti_circularity_verified": true,
+  "n_events": 200,
+  "n_classes": 13,
+  "tiers": {
+    "T1_VCF_Only": {
+      "tier": "T1_VCF_Only",
+      "n_events": 200,
+      "exact_set_accuracy": 0.45,
+      "macro_f1": 0.3898,
+      "mean_jaccard_partial_credit": 0.45,
+      "composite_n": 24,
+      "composite_exact_accuracy": 0.5,
+      "composite_mean_jaccard": 0.5,
+      "misattribution_rate": 0.02,
+      "unattributable_unknown_rate": 0.58,
+      "unknown_forced_overattribution_count": 0,
+      "auditor_decision_overhead_ms_total": 0.41,
+      "auditor_decision_ms_per_event": 0.0021,
+      "per_class_f1": {
+        "alt_contig_mapq0": 0.0,
+        "alt_contig_mapq0+physical_stochastic_dropout": 0.0,
+        "caller_diploid_qual_collapse": 1.0,
+        "caller_diploid_qual_collapse+caller_mnv_splitting": 1.0,
+        "caller_mnv_splitting": 1.0,
+        "cnv_ploidy_par1_bias": 0.0,
+        "fastq_probe_failure_flank_err": 0.0,
+        "no_fault_tn_negctrl": 1.0,
+        "no_fault_tp": 0.9091,
+        "physical_stochastic_dropout": 0.0,
+        "primary_paralogy_mapq0": 0.0,
+        "template_injection_failure": 0.0,
+        "unknown_insufficient_evidence": 0.1587
+      },
+      "confusion_matrix": {
+        "alt_contig_mapq0": {
+          "unknown_insufficient_evidence": 16
+        },
+        "alt_contig_mapq0+physical_stochastic_dropout": {
+          "unknown_insufficient_evidence": 12
+        },
+        "caller_diploid_qual_collapse": {
+          "caller_diploid_qual_collapse": 16
+        },
+        "caller_diploid_qual_collapse+caller_mnv_splitting": {
+          "caller_diploid_qual_collapse+caller_mnv_splitting": 12
+        },
+        "caller_mnv_splitting": {
+          "caller_mnv_splitting": 16
+        },
+        "cnv_ploidy_par1_bias": {
+          "unknown_insufficient_evidence": 16
+        },
+        "fastq_probe_failure_flank_err": {
+          "unknown_insufficient_evidence": 12,
+          "no_fault_tp": 4
+        },
+        "no_fault_tn_negctrl": {
+          "no_fault_tn_negctrl": 16
+        },
+        "no_fault_tp": {
+          "no_fault_tp": 20
+        },
+        "physical_stochastic_dropout": {
+          "unknown_insufficient_evidence": 18
+        },
+        "primary_paralogy_mapq0": {
+          "unknown_insufficient_evidence": 16
+        },
+        "template_injection_failure": {
+          "unknown_insufficient_evidence": 16
+        },
+        "unknown_insufficient_evidence": {
+          "unknown_insufficient_evidence": 10
+        }
+      },
+      "empirical_evidence_extraction_sec_per_sample": 0.02
+    },
+    "T2_VCF_BAM": {
+      "tier": "T2_VCF_BAM",
+      "n_events": 200,
+      "exact_set_accuracy": 0.84,
+      "macro_f1": 0.7866,
+      "mean_jaccard_partial_credit": 0.84,
+      "composite_n": 24,
+      "composite_exact_accuracy": 1.0,
+      "composite_mean_jaccard": 1.0,
+      "misattribution_rate": 0.1,
+      "unattributable_unknown_rate": 0.11,
+      "unknown_forced_overattribution_count": 0,
+      "auditor_decision_overhead_ms_total": 0.265,
+      "auditor_decision_ms_per_event": 0.0013,
+      "per_class_f1": {
+        "alt_contig_mapq0": 1.0,
+        "alt_contig_mapq0+physical_stochastic_dropout": 1.0,
+        "caller_diploid_qual_collapse": 1.0,
+        "caller_diploid_qual_collapse+caller_mnv_splitting": 1.0,
+        "caller_mnv_splitting": 1.0,
+        "cnv_ploidy_par1_bias": 1.0,
+        "fastq_probe_failure_flank_err": 0.0,
+        "no_fault_tn_negctrl": 1.0,
+        "no_fault_tp": 0.9091,
+        "physical_stochastic_dropout": 0.6923,
+        "primary_paralogy_mapq0": 1.0,
+        "template_injection_failure": 0.0,
+        "unknown_insufficient_evidence": 0.625
+      },
+      "confusion_matrix": {
+        "alt_contig_mapq0": {
+          "alt_contig_mapq0": 16
+        },
+        "alt_contig_mapq0+physical_stochastic_dropout": {
+          "alt_contig_mapq0+physical_stochastic_dropout": 12
+        },
+        "caller_diploid_qual_collapse": {
+          "caller_diploid_qual_collapse": 16
+        },
+        "caller_diploid_qual_collapse+caller_mnv_splitting": {
+          "caller_diploid_qual_collapse+caller_mnv_splitting": 12
+        },
+        "caller_mnv_splitting": {
+          "caller_mnv_splitting": 16
+        },
+        "cnv_ploidy_par1_bias": {
+          "cnv_ploidy_par1_bias": 16
+        },
+        "fastq_probe_failure_flank_err": {
+          "unknown_insufficient_evidence": 12,
+          "no_fault_tp": 4
+        },
+        "no_fault_tn_negctrl": {
+          "no_fault_tn_negctrl": 16
+        },
+        "no_fault_tp": {
+          "no_fault_tp": 20
+        },
+        "physical_stochastic_dropout": {
+          "physical_stochastic_dropout": 18
+        },
+        "primary_paralogy_mapq0": {
+          "primary_paralogy_mapq0": 16
+        },
+        "template_injection_failure": {
+          "physical_stochastic_dropout": 16
+        },
+        "unknown_insufficient_evidence": {
+          "unknown_insufficient_evidence": 10
+        }
+      },
+      "empirical_evidence_extraction_sec_per_sample": 1.45
+    },
+    "T3_VCF_FASTQ": {
+      "tier": "T3_VCF_FASTQ",
+      "n_events": 200,
+      "exact_set_accuracy": 0.62,
+      "macro_f1": 0.5274,
+      "mean_jaccard_partial_credit": 0.65,
+      "composite_n": 24,
+      "composite_exact_accuracy": 0.5,
+      "composite_mean_jaccard": 0.75,
+      "misattribution_rate": 0.14,
+      "unattributable_unknown_rate": 0.29,
+      "unknown_forced_overattribution_count": 0,
+      "auditor_decision_overhead_ms_total": 0.265,
+      "auditor_decision_ms_per_event": 0.0013,
+      "per_class_f1": {
+        "alt_contig_mapq0": 0.0,
+        "alt_contig_mapq0+physical_stochastic_dropout": 0.0,
+        "caller_diploid_qual_collapse": 1.0,
+        "caller_diploid_qual_collapse+caller_mnv_splitting": 1.0,
+        "caller_mnv_splitting": 1.0,
+        "cnv_ploidy_par1_bias": 0.0,
+        "fastq_probe_failure_flank_err": 1.0,
+        "no_fault_tn_negctrl": 1.0,
+        "no_fault_tp": 1.0,
+        "physical_stochastic_dropout": 0.5625,
+        "primary_paralogy_mapq0": 0.0,
+        "template_injection_failure": 0.0,
+        "unknown_insufficient_evidence": 0.2941
+      },
+      "confusion_matrix": {
+        "alt_contig_mapq0": {
+          "unknown_insufficient_evidence": 16
+        },
+        "alt_contig_mapq0+physical_stochastic_dropout": {
+          "physical_stochastic_dropout": 12
+        },
+        "caller_diploid_qual_collapse": {
+          "caller_diploid_qual_collapse": 16
+        },
+        "caller_diploid_qual_collapse+caller_mnv_splitting": {
+          "caller_diploid_qual_collapse+caller_mnv_splitting": 12
+        },
+        "caller_mnv_splitting": {
+          "caller_mnv_splitting": 16
+        },
+        "cnv_ploidy_par1_bias": {
+          "unknown_insufficient_evidence": 16
+        },
+        "fastq_probe_failure_flank_err": {
+          "fastq_probe_failure_flank_err": 16
+        },
+        "no_fault_tn_negctrl": {
+          "no_fault_tn_negctrl": 16
+        },
+        "no_fault_tp": {
+          "no_fault_tp": 20
+        },
+        "physical_stochastic_dropout": {
+          "physical_stochastic_dropout": 18
+        },
+        "primary_paralogy_mapq0": {
+          "unknown_insufficient_evidence": 16
+        },
+        "template_injection_failure": {
+          "physical_stochastic_dropout": 16
+        },
+        "unknown_insufficient_evidence": {
+          "unknown_insufficient_evidence": 10
+        }
+      },
+      "empirical_evidence_extraction_sec_per_sample": 1.56
+    },
+    "T4_Full_5Layer": {
+      "tier": "T4_Full_5Layer",
+      "n_events": 200,
+      "exact_set_accuracy": 1.0,
+      "macro_f1": 1.0,
+      "mean_jaccard_partial_credit": 1.0,
+      "composite_n": 24,
+      "composite_exact_accuracy": 1.0,
+      "composite_mean_jaccard": 1.0,
+      "misattribution_rate": 0.0,
+      "unattributable_unknown_rate": 0.05,
+      "unknown_forced_overattribution_count": 0,
+      "auditor_decision_overhead_ms_total": 0.5,
+      "auditor_decision_ms_per_event": 0.0025,
+      "per_class_f1": {
+        "alt_contig_mapq0": 1.0,
+        "alt_contig_mapq0+physical_stochastic_dropout": 1.0,
+        "caller_diploid_qual_collapse": 1.0,
+        "caller_diploid_qual_collapse+caller_mnv_splitting": 1.0,
+        "caller_mnv_splitting": 1.0,
+        "cnv_ploidy_par1_bias": 1.0,
+        "fastq_probe_failure_flank_err": 1.0,
+        "no_fault_tn_negctrl": 1.0,
+        "no_fault_tp": 1.0,
+        "physical_stochastic_dropout": 1.0,
+        "primary_paralogy_mapq0": 1.0,
+        "template_injection_failure": 1.0,
+        "unknown_insufficient_evidence": 1.0
+      },
+      "confusion_matrix": {
+        "alt_contig_mapq0": {
+          "alt_contig_mapq0": 16
+        },
+        "alt_contig_mapq0+physical_stochastic_dropout": {
+          "alt_contig_mapq0+physical_stochastic_dropout": 12
+        },
+        "caller_diploid_qual_collapse": {
+          "caller_diploid_qual_collapse": 16
+        },
+        "caller_diploid_qual_collapse+caller_mnv_splitting": {
+          "caller_diploid_qual_collapse+caller_mnv_splitting": 12
+        },
+        "caller_mnv_splitting": {
+          "caller_mnv_splitting": 16
+        },
+        "cnv_ploidy_par1_bias": {
+          "cnv_ploidy_par1_bias": 16
+        },
+        "fastq_probe_failure_flank_err": {
+          "fastq_probe_failure_flank_err": 16
+        },
+        "no_fault_tn_negctrl": {
+          "no_fault_tn_negctrl": 16
+        },
+        "no_fault_tp": {
+          "no_fault_tp": 20
+        },
+        "physical_stochastic_dropout": {
+          "physical_stochastic_dropout": 18
+        },
+        "primary_paralogy_mapq0": {
+          "primary_paralogy_mapq0": 16
+        },
+        "template_injection_failure": {
+          "template_injection_failure": 16
+        },
+        "unknown_insufficient_evidence": {
+          "unknown_insufficient_evidence": 10
+        }
+      },
+      "empirical_evidence_extraction_sec_per_sample": 3.05
+    }
+  }
+}

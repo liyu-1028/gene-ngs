@@ -1,0 +1,23 @@
+n	method	correct	accuracy_pct	set_f1	misattributed_pct	unknown_pct
+54	VCF	23	42.6	0.4258	1.9	55.6
+54	VCF + BAM	41	75.9	0.7221	13.0	11.1
+54	VCF + FASTQ	35	64.8	0.5949	22.2	13.0
+54	Scripted review	41	75.9	0.7306	11.1	13.0
+54	Flat single	30	55.6	0.4588	33.3	11.1
+54	Flat union	47	87.0	0.8702	13.0	0.0
+54	Flat clean	47	87.0	0.8702	13.0	0.0
+54	Without L2	46	85.2	0.8146	14.8	0.0
+54	Without L3a	47	87.0	0.8702	1.9	11.1
+54	Without L3b	41	75.9	0.7265	11.1	13.0
+54	Five-layer	52	96.3	0.9627	3.7	0.0
+126	VCF	55	43.7	0.4403	0.0	56.3
+126	VCF + BAM	93	73.8	0.7133	12.7	13.5
+126	VCF + FASTQ	82	65.1	0.6049	21.4	13.5
+126	Scripted review	93	73.8	0.7133	12.7	13.5
+126	Flat single	65	51.6	0.4424	34.9	13.5
+126	Flat union	108	85.7	0.8647	12.7	1.6
+126	Flat clean	108	85.7	0.8647	12.7	1.6
+126	Without L2	109	86.5	0.8362	11.9	1.6
+126	Without L3a	107	84.9	0.8603	1.6	13.5
+126	Without L3b	96	76.2	0.7348	10.3	13.5
+126	Five-layer	123	97.6	0.9838	0.8	1.6

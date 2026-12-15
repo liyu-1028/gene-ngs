@@ -271,8 +271,8 @@ def render_sig_fig1() -> None:
         if miss_x is not None:
             ax_a.scatter([miss_x], [ry], s=9, color=P["amber"], zorder=5)
     ax_a.text(5.94, 1.84, "Exact variant core + ≤2 flank mm", ha="center", va="center", fontsize=4.8, color=P["muted"])
-    draw_pill(ax_a, 8.54, 1.73, 2.15, 0.21, "Rescues 13/136 RS<2", P["l3a_teal"], fs=5.0)
-    draw_pill(ax_a, 8.54, 1.46, 2.15, 0.21, "0 WT FPs (200k reads)", P["ok_fg"], fs=5.0)
+    draw_pill(ax_a, 8.54, 1.73, 2.15, 0.21, "Fuzzy support in 13/136", P["l3a_teal"], fs=5.0)
+    draw_pill(ax_a, 8.54, 1.46, 2.15, 0.21, "2/100 control loci flagged", P["amber"], fs=5.0)
 
     # Downward arrows Stage 2 -> Stage 3
     for ax_x in (3.98, 7.8):
@@ -295,7 +295,7 @@ def render_sig_fig1() -> None:
 
     ax_a.add_patch(mpatches.FancyBboxPatch((4.88, 0.15), 4.92, 0.84, boxstyle="round,pad=0.02,rounding_size=0.07",
                                            facecolor="white", edgecolor=P["l4_red"], lw=0.85, zorder=2))
-    ax_a.text(7.34, 0.87, "Layer 4: Specificity-Matched Multi-Caller & 3-Tier Scoring", ha="center", va="center",
+    ax_a.text(7.34, 0.87, "Layer 4: Multi-caller evaluation and three-tier scoring", ha="center", va="center",
               fontsize=5.8, fontweight="bold", color=P["l4_red"], zorder=3)
     draw_file_icon(ax_a, 5.00, 0.24, 0.40, 0.48, ".vcf", P["l4_red"])
     draw_pill(ax_a, 6.24, 0.62, 1.32, 0.20, "LoFreq 2.1.5", P["lofreq"], fs=4.95)
@@ -314,23 +314,23 @@ def render_sig_fig1() -> None:
     ax_b = fig.add_subplot(gs_bot[0])
     add_panel_label(ax_b, "B", x=-0.05, y=1.20)
     ax_b.set_xlim(-0.42, 3.36)
-    ax_b.set_ylim(-50, 625)
+    ax_b.set_ylim(-95, 665)
     ax_b.axis("off")
-    ax_b.set_title("Five-layer Sankey (541 LoFreq OP_A FNs)", pad=10, fontsize=8.0)
+    ax_b.set_title("Evidence for 541 LoFreq OP_A misses", pad=10, fontsize=8.0)
 
     # Exact bit-verified counts (sum = 541):
     # Stage 0 (L1 Class): SNV=380, MNV=94, Indel=67
     # Stage 1 (L3a FASTQ): >=2 reads=407 (269 SNV + 90 MNV + 48 Indel), <2 reads=134 (111 SNV + 4 MNV + 19 Indel)
-    # Stage 2 (L3b/L4 Root Cause):
+    # Stage 2 (follow-up evidence):
     #   AF<4% boundary = 225 (175+26=201 SNV, 5 MNV, 19 Indel)
-    #   Stochastic <2 reads = 134 (from <2 reads)
+    #   Low exact support = 134 (13 fuzzy, 30 BAM only, 91 low in both)
     #   Split cis-MNV = 82 (from >=2 reads MNV)
     #   MAPQ=0 / homology = 61 (from >=2 reads SNV)
     #   Other caller / Indel = 33 (29 Indel + 3 MNV + 1 strand SNV)
-    #   Unknown (honest) = 6 (from >=2 reads SNV)
+    #   Unresolved SNV = 6 (from >=2 reads SNV)
     col_x = [0.0, 0.90, 1.80]
     bar_w = 0.095
-    gap0, gap1, gap2 = 22, 34, 18
+    gap0, gap1, gap2 = 22, 34, 27
 
     def layout_nodes(items: list[tuple[str, int, str]], gap: float) -> dict[str, tuple[float, float, str]]:
         tot = sum(v for _, v, _ in items) + gap * (len(items) - 1)
@@ -344,14 +344,16 @@ def render_sig_fig1() -> None:
         return {k: (a + shift, b + shift, c) for k, (a, b, c) in out.items()}
 
     n0 = layout_nodes([("SNV", 380, P["lofreq"]), ("MNV", 94, P["amber"]), ("Indel", 67, P["plum"])], gap0)
-    n1 = layout_nodes([("FASTQ ≥2", 407, P["fb_ao"]), ("FASTQ <2", 134, P["neutral"])], gap1)
+    n1 = layout_nodes([("Exact ≥2", 407, P["fb_ao"]), ("Exact <2", 134, P["neutral"])], gap1)
     n2 = layout_nodes([
         ("AF < 4% boundary", 225, P["amber"]),
         ("Split cis-MNV", 82, P["fb_ao"]),
         ("MAPQ=0 / homology", 61, P["fb_qual"]),
         ("Indel / other caller", 33, P["plum"]),
-        ("Unknown (honest)", 6, P["neutral"]),
-        ("Low probe <2 (113 BAM<2)", 134, P["steel_deep"]),
+        ("Unresolved SNV", 6, P["neutral"]),
+        ("Fuzzy support ≥2", 13, P["fb_ao"]),
+        ("BAM only ≥2", 30, P["lofreq"]),
+        ("Both <2, unresolved", 91, P["steel_deep"]),
     ], gap2)
 
     # Track top-down offsets for clean non-crossing ribbons
@@ -361,12 +363,12 @@ def render_sig_fig1() -> None:
     cur2 = {k: b for k, (_, b, _) in n2.items()}
 
     flows_01 = [
-        ("SNV", "FASTQ ≥2", 269, P["lofreq"]),
-        ("MNV", "FASTQ ≥2", 90,  P["amber"]),
-        ("Indel", "FASTQ ≥2", 48, P["plum"]),
-        ("SNV", "FASTQ <2", 111, P["lofreq"]),
-        ("MNV", "FASTQ <2", 4,   P["amber"]),
-        ("Indel", "FASTQ <2", 19, P["plum"]),
+        ("SNV", "Exact ≥2", 269, P["lofreq"]),
+        ("MNV", "Exact ≥2", 90,  P["amber"]),
+        ("Indel", "Exact ≥2", 48, P["plum"]),
+        ("SNV", "Exact <2", 111, P["lofreq"]),
+        ("MNV", "Exact <2", 4,   P["amber"]),
+        ("Indel", "Exact <2", 19, P["plum"]),
     ]
     for s, t, v, col in flows_01:
         draw_sankey_ribbon(ax_b, col_x[0] + bar_w, cur0[s] - v, cur0[s],
@@ -375,12 +377,14 @@ def render_sig_fig1() -> None:
         cur1_in[t] -= v
 
     flows_12 = [
-        ("FASTQ ≥2", "AF < 4% boundary",    225, P["amber"]),
-        ("FASTQ ≥2", "Split cis-MNV",        82, P["fb_ao"]),
-        ("FASTQ ≥2", "MAPQ=0 / homology",    61, P["fb_qual"]),
-        ("FASTQ ≥2", "Indel / other caller", 33, P["plum"]),
-        ("FASTQ ≥2", "Unknown (honest)",      6, P["neutral"]),
-        ("FASTQ <2", "Low probe <2 (113 BAM<2)", 134, P["steel_deep"]),
+        ("Exact ≥2", "AF < 4% boundary",    225, P["amber"]),
+        ("Exact ≥2", "Split cis-MNV",        82, P["fb_ao"]),
+        ("Exact ≥2", "MAPQ=0 / homology",    61, P["fb_qual"]),
+        ("Exact ≥2", "Indel / other caller", 33, P["plum"]),
+        ("Exact ≥2", "Unresolved SNV",      6, P["neutral"]),
+        ("Exact <2", "Fuzzy support ≥2", 13, P["fb_ao"]),
+        ("Exact <2", "BAM only ≥2", 30, P["lofreq"]),
+        ("Exact <2", "Both <2, unresolved", 91, P["steel_deep"]),
     ]
     for s, t, v, col in flows_12:
         draw_sankey_ribbon(ax_b, col_x[1] + bar_w, cur1_out[s] - v, cur1_out[s],
@@ -388,6 +392,9 @@ def render_sig_fig1() -> None:
         cur1_out[s] -= v
         cur2[t] -= v
 
+    for nodes, cursor in ((n0, cur0), (n1, cur1_in), (n1, cur1_out), (n2, cur2)):
+        assert sum(hi-lo for lo,hi,_ in nodes.values()) == 541
+        assert all(cursor[k] == lo for k,(lo,_,_) in nodes.items())
     # Draw node bars and crisp labels
     for x_pos, nd, align in [(col_x[0], n0, "left"), (col_x[1], n1, "center"), (col_x[2], n2, "right")]:
         for name, (yb, yt, col) in nd.items():
@@ -401,64 +408,37 @@ def render_sig_fig1() -> None:
                           fontweight="bold", color="white",
                           bbox=dict(boxstyle="round,pad=0.18", facecolor=col, edgecolor="white", lw=0.5), zorder=6)
             else:
-                y_nudge = 5.0 if name == "Indel / other caller" else (-6.0 if name == "Unknown (honest)" else 0.0)
+                y_nudge = 0.0
                 ax_b.text(x_pos + bar_w + 0.05, ym + y_nudge, f"{name} ({val})", ha="left", va="center", fontsize=5.35, fontweight="bold", color=P["ink"])
 
     # Stage headers at bottom of Sankey
-    for xp, hdr in [(col_x[0] + bar_w / 2, "Layer 1\nClass"), (col_x[1] + bar_w / 2, "Layer 3a\nRaw FASTQ"), (col_x[2] + bar_w / 2, "Layers 3b & 4\nRoot Cause")]:
-        ax_b.text(xp, -42, hdr, ha="center", va="top", fontsize=5.8, fontweight="bold", color=P["muted"])
+    for xp, hdr in [(col_x[0] + bar_w / 2, "Layer 1\nClass"), (col_x[1] + bar_w / 2, "Layer 3a\nRaw FASTQ"), (col_x[2] + bar_w / 2, "Follow-up\nevidence")]:
+        ax_b.text(xp, -92, hdr, ha="center", va="top", fontsize=5.8, fontweight="bold", color=P["muted"])
 
-    # --- Panel C: Blinded 4-Tier Diagnostic Benchmark (Controlled + Real Pipeline) ---
+    # Paired series use the scheduled target and the same denominator per column.
     ax_c = fig.add_subplot(gs_bot[1])
-    add_panel_label(ax_c, "C", x=-0.22, y=1.20)
-    tiers = ["T1_VCF_Only", "T2_VCF_BAM", "T3_VCF_FASTQ", "T4_Full_5Layer"]
-    tlabels = ["T1\nVCF", "T2\n+BAM", "T3\n+FASTQ", "T4\n5-Layer"]
-    xc = np.arange(4)
-    wc = 0.36
-    c200 = mc8p["MC1_Confidence_Intervals"]["controlled_200"]
-    r54 = mc8p["MC1_Confidence_Intervals"]["real_pipeline_54"]
-
-    a200 = [c200[t]["exact_acc"] * 100 for t in tiers]
-    lo200 = [a200[i] - c200[t]["exact_acc_wilson_ci95"][0] * 100 for i, t in enumerate(tiers)]
-    hi200 = [c200[t]["exact_acc_wilson_ci95"][1] * 100 - a200[i] for i, t in enumerate(tiers)]
-
-    a54 = [r54[t]["exact_acc"] * 100 for t in tiers]
-    lo54 = [a54[i] - r54[t]["exact_acc_wilson_ci95"][0] * 100 for i, t in enumerate(tiers)]
-    hi54 = [r54[t]["exact_acc_wilson_ci95"][1] * 100 - a54[i] for i, t in enumerate(tiers)]
-    mis54 = [r54[t]["misattribution_rate"] * 100 for t in tiers]
-
-    bc1 = ax_c.bar(xc - wc / 2, a200, wc, color=P["steel_deep"], label="Feature-level (n=200)",
-                   yerr=[lo200, hi200], capsize=2.0, error_kw=dict(lw=0.7, color=P["ink"]), zorder=3)
-    bc2 = ax_c.bar(xc + wc / 2, a54, wc, color=P["fb_ao"], label="End-to-end sim (n=54)",
-                   yerr=[lo54, hi54], capsize=2.0, error_kw=dict(lw=0.7, color=P["ink"]), zorder=3)
-    ax_c.plot(xc, mis54, linestyle="--", marker="D", color=P["fb_qual"], ms=3.8, lw=1.25, label="Misattribution (n=54)", zorder=4)
-
-    for i in range(4):
-        lbl1 = "100%" if a200[i] >= 99.95 else f"{a200[i]:.0f}%"
-        if i == 3:
-            ax_c.text(xc[i] - wc * 0.45, a200[i] + hi200[i] + 2.5, lbl1, ha="right", va="bottom",
-                      fontsize=5.2, color=P["steel_deep"], fontweight="bold")
-            ax_c.text(xc[i] + wc * 0.35, a54[i] + hi54[i] + 2.5, f"{a54[i]:.1f}%", ha="left", va="bottom",
-                      fontsize=5.2, color=P["fb_ao"], fontweight="bold")
-        else:
-            ax_c.text(xc[i] - wc * 0.66, a200[i] + hi200[i] + 2.0, lbl1, ha="center", va="bottom",
-                      fontsize=5.2, color=P["steel_deep"], fontweight="bold")
-            ax_c.text(xc[i] + wc * 0.66, a54[i] + hi54[i] + 2.0, f"{a54[i]:.1f}%", ha="center", va="bottom",
-                      fontsize=5.2, color=P["fb_ao"], fontweight="bold")
-
-    ax_c.set_xticks(xc); ax_c.set_xticklabels(tlabels)
-    ax_c.set_xlim(-0.55, 3.65)
-    ax_c.set_ylim(0, 118)
-    ax_c.set_yticks([0, 20, 40, 60, 80, 100])
-    ax_c.set_ylabel("Attribution rate (%)")
-    ax_c.set_title("Blinded 4-tier fault validation", pad=26)
-    style_grid(ax_c, "y")
-    ax_c.legend(loc="lower center", bbox_to_anchor=(0.48, 1.01), ncol=2, frameon=False, fontsize=5.2, columnspacing=0.6)
-    ax_c.text(
-        0.50, -0.22,
-        "Same-evidence baselines & ablations in Table 1\n(Flat Single 72%, Flat Multi-Label 90%, −L2 92%)",
-        transform=ax_c.transAxes, ha="center", va="top", fontsize=5.0, color=P["muted"], linespacing=1.20,
-    )
+    add_panel_label(ax_c, "C", x=-0.16, y=1.20)
+    ax_c.set_title("Exact fault-set recovery", pad=10, fontsize=8)
+    ax_c.set_xlim(0, 100)
+    ax_c.set_ylim(-0.7, 6.55)
+    ax_c.axis("off")
+    with (ROOT / "results/attribution.tsv").open() as fh:
+        counts = {(int(r["n"]),r["method"]):int(r["correct"]) for r in csv.DictReader(fh,delimiter="\t")}
+    for y0,n,heading in [(5.9,54,"Original"),(2.37,126,"Extension")]:
+        ax_c.text(0,y0,f"{heading}   ·   {n} events",fontsize=6.8,fontweight="bold",color=P["ink"])
+        for j,(name,label,col) in enumerate([
+            ("Scripted review","Scripted",P["steel_deep"]),("Flat union","Flat",P["amber"]),("Five-layer","Five-layer",P["fb_ao"])
+        ]):
+            y=y0-.62-j*.78
+            count=counts[n,name]
+            assert counts[n,"Flat union"]==counts[n,"Flat clean"]
+            ax_c.text(0,y,label,va="center",fontsize=5.8,color=P["ink"])
+            ax_c.barh(y,46,left=30,height=.43,color="#EDF1F5")
+            ax_c.barh(y,46*count/n,left=30,height=.43,color=col)
+            ax_c.text(100,y,f"{count}/{n}",ha="right",va="center",fontsize=5.9,fontweight="bold",color=P["ink"])
+    ax_c.axhline(2.99,color="#CAD5E0",lw=.65)
+    ax_c.text(.5,-.105,"Five-layer vs flat, extension\nHolm-adjusted P = 0.00055",transform=ax_c.transAxes,
+              ha="center",va="top",fontsize=5.6,color=P["muted"],linespacing=1.3)
 
     save_fig(fig, "fig1")
 

@@ -1,0 +1,626 @@
+{
+  "MC1_EV_001": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_002": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_003": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_004": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_005": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_006": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_007": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_008": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_009": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_010": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_011": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_012": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_013": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_014": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_015": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_016": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_017": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_018": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_019": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_020": [
+    "no_fault_tp"
+  ],
+  "MC1_EV_021": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_022": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_023": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_024": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_025": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_026": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_027": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_028": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_029": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_030": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_031": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_032": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_033": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_034": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_035": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_036": [
+    "no_fault_tn_negctrl"
+  ],
+  "MC1_EV_037": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_038": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_039": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_040": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_041": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_042": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_043": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_044": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_045": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_046": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_047": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_048": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_049": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_050": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_051": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_052": [
+    "template_injection_failure"
+  ],
+  "MC1_EV_053": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_054": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_055": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_056": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_057": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_058": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_059": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_060": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_061": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_062": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_063": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_064": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_065": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_066": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_067": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_068": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "MC1_EV_069": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_070": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_071": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_072": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_073": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_074": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_075": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_076": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_077": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_078": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_079": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_080": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_081": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_082": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_083": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_084": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_085": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_086": [
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_087": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_088": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_089": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_090": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_091": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_092": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_093": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_094": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_095": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_096": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_097": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_098": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_099": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_100": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_101": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_102": [
+    "alt_contig_mapq0"
+  ],
+  "MC1_EV_103": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_104": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_105": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_106": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_107": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_108": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_109": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_110": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_111": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_112": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_113": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_114": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_115": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_116": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_117": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_118": [
+    "primary_paralogy_mapq0"
+  ],
+  "MC1_EV_119": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_120": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_121": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_122": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_123": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_124": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_125": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_126": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_127": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_128": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_129": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_130": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_131": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_132": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_133": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_134": [
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_135": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_136": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_137": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_138": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_139": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_140": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_141": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_142": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_143": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_144": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_145": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_146": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_147": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_148": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_149": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_150": [
+    "caller_diploid_qual_collapse"
+  ],
+  "MC1_EV_151": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_152": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_153": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_154": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_155": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_156": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_157": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_158": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_159": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_160": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_161": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_162": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_163": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_164": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_165": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_166": [
+    "cnv_ploidy_par1_bias"
+  ],
+  "MC1_EV_167": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_168": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_169": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_170": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_171": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_172": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_173": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_174": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_175": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_176": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_177": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_178": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "MC1_EV_179": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_180": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_181": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_182": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_183": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_184": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_185": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_186": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_187": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_188": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_189": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_190": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "MC1_EV_191": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_192": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_193": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_194": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_195": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_196": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_197": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_198": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_199": [
+    "unknown_insufficient_evidence"
+  ],
+  "MC1_EV_200": [
+    "unknown_insufficient_evidence"
+  ]
+}

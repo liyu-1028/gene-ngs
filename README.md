@@ -15,7 +15,11 @@ This repository provides the end-to-end generation, five-layer physical truth au
 - **Code Release**: `v3.2.3-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt). All NARGAB auditing and benchmarking scripts (`src/nargab/`, `src/nargab_rev2/`) resolve repository and executable paths portably via `Path(__file__)`, `$GENE_NGS_ROOT` and `$PATH` with zero hardcoded local directories (verified in a fresh directory outside the author workspace). Legacy frozen V3 generation/smoke scripts (`src/v3/`, `scripts/v3_reproducibility_smoke_test.sh`) remain unaltered for ScienceDB V3 provenance and require local staging of `data/v3_release`, GRCh38 FASTA and bioconda binaries. See also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
 - **Standalone Short-Variant Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (scoped explicitly to SNVs, indels and *cis*-MNVs with configurable caller operating-point profiles `freebayes_qual_a`, `freebayes_ao5_af4`, `lofreq_op_a`, `vardict_op_b`, `custom`; exact local-allele CIGAR/homopolymer BAM verification; variant-supporting-read MAPQ statistics; and FASTQ-vs-BAM conflict detection; full multi-modality CNA/SV/FP/RTG analyses reside in dedicated scripts below). Verified by [`src/nargab_rev2/test_physical_truth_audit_cli.py`](src/nargab_rev2/test_physical_truth_audit_cli.py).
 
-### Quickstart: Standalone Short-Variant Physical Truth Auditor & Portable Verification
+### Quickstart Navigation: Standalone Short-Variant CLI vs. Full Multi-Modality Study Suite
+
+- **Standalone Short-Variant Auditor CLI (Third-Party Users, Pure Python 3.10):** `src/nargab_rev2/physical_truth_audit_cli.py` (SNVs, indels, *cis*-MNVs; zero binary compilation required; EDAM I/O schema in Supplementary Note 6).
+- **Full Multi-Modality CNA / SV / Multi-Caller Study Scripts:** `src/nargab/` & `src/nargab_rev2/run_mc*.py` (reproducible via `Dockerfile` + `environment_nargab.yml` with pinned bioconda/BioContainers tools).
+
 ```bash
 # 1. Zero-data unit test suite (smoke + BAM indel/homopolymer + profiles + conflict matrix; works in any fresh clone)
 python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
@@ -31,6 +35,10 @@ python src/nargab_rev2/physical_truth_audit_cli.py \
   --vcf caller.vcf.gz \
   --profile freebayes_qual_a \
   --out audit_results.json
+
+# 4. Containerized reproduction (optional Docker build)
+docker build -t gene-ngs:v3.2.3-nargab .
+docker run --rm gene-ngs:v3.2.3-nargab python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
 ```
 
 ### NARGAB Benchmarking & Auditing Modules (`src/nargab/`, `src/nargab_rev2/`, `evaluation/nargab_rev2/`)

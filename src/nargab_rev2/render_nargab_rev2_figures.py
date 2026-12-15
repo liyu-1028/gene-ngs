@@ -577,7 +577,7 @@ def render_fig3(D: dict[str, Any]) -> None:
     ax_d.plot(xd, rq, **CALLER_STYLE["fb_qual"], lw=1.55, ms=4.8, label="FreeBayes QUAL_A")
     ax_d.plot(xd, ra, **CALLER_STYLE["fb_ao"], lw=1.55, ms=4.8, label="FreeBayes AO5/AF4")
     ax_d.plot(xd, rv, **CALLER_STYLE["vardict_b"], lw=1.4, ms=4.5, label="VarDict OP_B")
-    ax_d.annotate(f"{rq[1]:.1f}% vs {ra[1]:.1f}%\nat 5–10% VAF", xy=(1, rq[1]), xytext=(1.32, 34),
+    ax_d.annotate(f"{rq[1]:.1f}% vs {ra[1]:.1f}%\nat 5–10% VAF", xy=(1, rq[1]), xytext=(0.68, 48),
                   fontsize=6.1, color=P["fb_qual"], fontweight="bold",
                   arrowprops=dict(arrowstyle="-|>", color=P["fb_qual"], lw=0.85),
                   bbox=dict(boxstyle="round,pad=0.22", facecolor=P["fail_bg"], edgecolor="none"))
@@ -596,8 +596,8 @@ def render_fig3(D: dict[str, Any]) -> None:
 # FIGURE 4: 178 x 138 mm | Real SEQC2 (A) + Spike-in (B) + wgsim (C) + Specificity (D)
 # =============================================================================
 def render_fig4(D: dict[str, Any]) -> None:
-    fig = plt.figure(figsize=(DOUBLE_COL_IN, 138.0 * MM_TO_IN))
-    gs = gridspec.GridSpec(2, 2, hspace=0.52, wspace=0.32)
+    fig = plt.figure(figsize=(DOUBLE_COL_IN, 144.0 * MM_TO_IN))
+    gs = gridspec.GridSpec(2, 2, hspace=0.58, wspace=0.32)
 
     # --- Panel A: 2D encoding (color=rule, solid+filled=Primary, dashed+hollow=Extended) ---
     ax_a = fig.add_subplot(gs[0, 0])
@@ -668,8 +668,8 @@ def render_fig4(D: dict[str, Any]) -> None:
         ax_b.annotate(f"{b1_q[i]:.1f}%", (i, b1_q[i]), xytext=(0, -10), textcoords="offset points",
                       ha="center", va="top", fontsize=6.0, color=P["fb_qual"], fontweight="bold")
         if i == 1:
-            ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(-5, 6), textcoords="offset points",
-                          ha="right", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
+            ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(12, -2), textcoords="offset points",
+                          ha="left", va="top", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
         else:
             ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(0, 6), textcoords="offset points",
                           ha="center", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
@@ -687,7 +687,7 @@ def render_fig4(D: dict[str, Any]) -> None:
 
     # --- Panel C: Independent wgsim replication (shares B's legend for uncluttered space!) ---
     ax_c = fig.add_subplot(gs[1, 0])
-    add_panel_label(ax_c, "C", x=-0.19, y=1.09)
+    add_panel_label(ax_c, "C", x=-0.19, y=1.15)
     b2_map = {x["lib_id"]: x for x in D["mc7"]["mc7_b2_independent_wgsim_12"]["libraries"]}
     d_b2 = ["030", "080", "180"]
     xc = np.arange(3)
@@ -715,7 +715,7 @@ def render_fig4(D: dict[str, Any]) -> None:
 
     # --- Panel D: Strictly equal bar_width = 0.18 + hatched native paired bars ---
     ax_d = fig.add_subplot(gs[1, 1])
-    add_panel_label(ax_d, "D", x=-0.19, y=1.09)
+    add_panel_label(ax_d, "D", x=-0.19, y=1.15)
     q3_ind = D["mc7a"]["Question3_RealData_Specificity_Strictly_Separated"]["independent_0pct_normal_negctrl_disjoint_rep3"]
     d_lbls = ["30×\n0% Norm", "80×\n0% Norm", "200×\n0% Norm", "200×\nPaired Tum*"]
     xd = np.arange(4)
@@ -747,10 +747,10 @@ def render_fig4(D: dict[str, Any]) -> None:
     ax_d.set_yscale("log"); ax_d.set_ylim(0.3, 4200)
     ax_d.set_xticks(xd); ax_d.set_xticklabels(d_lbls, fontsize=6.1)
     ax_d.set_ylabel("False positives per Mb (log)")
-    ax_d.set_title("Real-data specificity: 0% normal vs paired*")
+    ax_d.set_title("Real-data specificity: 0% normal vs paired*", pad=24)
     style_grid(ax_d, "y")
-    ax_d.legend(loc="lower left", bbox_to_anchor=(0.0, 0.01), ncol=2, frameon=True,
-                facecolor="white", edgecolor="none", framealpha=0.88, fontsize=5.2, columnspacing=0.6)
+    ax_d.legend(loc="lower center", bbox_to_anchor=(0.50, 1.005), ncol=3, frameon=False,
+                fontsize=5.0, columnspacing=0.6, handletextpad=0.35)
 
     save_fig(fig, "fig4")
 

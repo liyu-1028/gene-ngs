@@ -68,8 +68,9 @@ def main() -> None:
         issues.append(f"Undefined citations: {undef_cites}")
 
     # 3. Abstract word count (strict NARGAB <= 200 words cap!)
-    abs_m = re.search(r"Abstract\s+(.*?)\s+1\s+Introduction", main_pdf_txt, flags=re.S)
-    abs_words = len(abs_m.group(1).split()) if abs_m else -1
+    abs_m = re.search(r"Abstract\s+(.*?)\s+(?:Keywords|1\s+Introduction)", main_pdf_txt, flags=re.S)
+    abs_txt_clean = re.sub(r"-\n\s*", "", abs_m.group(1).strip()) if abs_m else ""
+    abs_words = len(abs_txt_clean.split()) if abs_m else -1
     checks["abstract_word_count"] = abs_words
     if not (150 <= abs_words <= 200):
         issues.append(f"Abstract word count out of NARGAB <=200 cap: {abs_words}")
@@ -149,7 +150,12 @@ def main() -> None:
         "TERT--ZNF595",
         "B2M--TRIM69",
     ]
-    missing_req = [s for s in required_in_pdf if s not in main_pdf_txt]
+    main_pdf_flat = re.sub(r"\s+", " ", main_pdf_txt)
+    main_pdf_nobreak = re.sub(r"\s+", "", main_pdf_txt)
+    missing_req = [
+        s for s in required_in_pdf
+        if s not in main_pdf_txt and s not in main_pdf_flat and s.replace(" ", "") not in main_pdf_nobreak
+    ]
     checks["required_verified_strings_missing"] = missing_req
     if missing_req:
         issues.append(f"Missing verified strings in main.pdf: {missing_req}")

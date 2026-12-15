@@ -435,22 +435,29 @@ def render_sig_fig1() -> None:
 
     for i in range(4):
         lbl1 = "100%" if a200[i] >= 99.95 else f"{a200[i]:.0f}%"
-        ax_c.text(xc[i] - wc * 0.66, a200[i] + hi200[i] + 2.0, lbl1, ha="center", va="bottom",
-                  fontsize=5.0, color=P["steel_deep"], fontweight="bold")
-        ax_c.text(xc[i] + wc * 0.66, a54[i] + hi54[i] + 2.0, f"{a54[i]:.1f}%", ha="center", va="bottom",
-                  fontsize=4.9, color=P["fb_ao"], fontweight="bold")
+        if i == 3:
+            ax_c.text(xc[i] - wc * 0.45, a200[i] + hi200[i] + 2.5, lbl1, ha="right", va="bottom",
+                      fontsize=5.2, color=P["steel_deep"], fontweight="bold")
+            ax_c.text(xc[i] + wc * 0.35, a54[i] + hi54[i] + 2.5, f"{a54[i]:.1f}%", ha="left", va="bottom",
+                      fontsize=5.2, color=P["fb_ao"], fontweight="bold")
+        else:
+            ax_c.text(xc[i] - wc * 0.66, a200[i] + hi200[i] + 2.0, lbl1, ha="center", va="bottom",
+                      fontsize=5.2, color=P["steel_deep"], fontweight="bold")
+            ax_c.text(xc[i] + wc * 0.66, a54[i] + hi54[i] + 2.0, f"{a54[i]:.1f}%", ha="center", va="bottom",
+                      fontsize=5.2, color=P["fb_ao"], fontweight="bold")
 
     ax_c.set_xticks(xc); ax_c.set_xticklabels(tlabels)
+    ax_c.set_xlim(-0.55, 3.65)
     ax_c.set_ylim(0, 118)
     ax_c.set_yticks([0, 20, 40, 60, 80, 100])
     ax_c.set_ylabel("Attribution rate (%)")
     ax_c.set_title("Blinded 4-tier fault validation", pad=26)
     style_grid(ax_c, "y")
-    ax_c.legend(loc="lower center", bbox_to_anchor=(0.48, 1.01), ncol=2, frameon=False, fontsize=5.15, columnspacing=0.6)
+    ax_c.legend(loc="lower center", bbox_to_anchor=(0.48, 1.01), ncol=2, frameon=False, fontsize=5.2, columnspacing=0.6)
     ax_c.text(
         0.50, -0.22,
         "Same-evidence baselines & ablations in Table 1\n(Flat Single 72%, Flat Multi-Label 90%, −L2 92%)",
-        transform=ax_c.transAxes, ha="center", va="top", fontsize=4.65, color=P["muted"], linespacing=1.20,
+        transform=ax_c.transAxes, ha="center", va="top", fontsize=5.0, color=P["muted"], linespacing=1.20,
     )
 
     save_fig(fig, "fig1")
@@ -676,7 +683,7 @@ def render_sig_fig5() -> None:
     ax_d.set_xticks(xd); ax_d.set_xticklabels(cats_d, fontsize=6.0)
     ax_d.set_ylim(-1.42, 1.46)
     ax_d.set_ylabel("Median gene log2 copy ratio")
-    ax_d.set_title("Simulated XY male vs XX female control")
+    ax_d.set_title("Simulated XY male vs XX female control", fontsize=7.6)
     style_grid(ax_d, "y")
     ax_d.legend(loc="upper left", frameon=False, fontsize=5.5)
 
@@ -954,7 +961,7 @@ def render_sig_fig6() -> None:
         0.50, -0.02,
         "Tracks (out→in): Chr ideogram  •  410-gene GC%  •  B0 vs B1b FP\n"
         "Chords: 175 V3_Main SVs (red: persistent MAPQ=0; teal: -q 0 rescued)",
-        transform=ax_b.transAxes, ha="center", va="top", fontsize=4.8, color=P["muted"], linespacing=1.22,
+        transform=ax_b.transAxes, ha="center", va="top", fontsize=5.1, color=P["muted"], linespacing=1.22,
     )
 
     # -------------------------------------------------------------------------

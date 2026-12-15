@@ -677,6 +677,7 @@ def render_fig4(D: dict[str, Any]) -> None:
               transform=ax_b.transAxes, ha="left", va="bottom", fontsize=5.4, color=P["l1_navy"],
               bbox=dict(boxstyle="round,pad=0.20", facecolor=P["phys_bg"], edgecolor="none"))
     ax_b.set_xticks(xb); ax_b.set_xticklabels(["50×", "80×", "120×"])
+    ax_b.set_xlim(-0.34, 2.24)
     ax_b.set_ylim(-14, 108)
     ax_b.set_yticks([0, 20, 40, 60, 80, 100])
     ax_b.set_ylabel("Exact-record recall (%)")

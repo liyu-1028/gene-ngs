@@ -1,0 +1,114 @@
+{
+  "V3_Main_120x__LoFreq_OP_A": {
+    "op_name": "LoFreq_OP_A",
+    "caller": "lofreq",
+    "records_emitted_unphased_0_1": 3340,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__LoFreq_OP_B": {
+    "op_name": "LoFreq_OP_B",
+    "caller": "lofreq",
+    "records_emitted_unphased_0_1": 3398,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__FreeBayes_QUAL_A": {
+    "op_name": "FreeBayes_QUAL_A",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 2086,
+    "freebayes_0_0_adapted_to_unphased_0_1": 78,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__FreeBayes_AO5_AF4": {
+    "op_name": "FreeBayes_AO5_AF4",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 3258,
+    "freebayes_0_0_adapted_to_unphased_0_1": 1250,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__FreeBayes_AO6_AF2": {
+    "op_name": "FreeBayes_AO6_AF2",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 3198,
+    "freebayes_0_0_adapted_to_unphased_0_1": 1190,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__FreeBayes_AO5_AF2": {
+    "op_name": "FreeBayes_AO5_AF2",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 3291,
+    "freebayes_0_0_adapted_to_unphased_0_1": 1283,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__VarDict_ZeroFP_A": {
+    "op_name": "VarDict_ZeroFP_A",
+    "caller": "vardict",
+    "records_emitted_unphased_0_1": 3279,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "V3_Main_120x__VarDict_ZeroFP_B": {
+    "op_name": "VarDict_ZeroFP_B",
+    "caller": "vardict",
+    "records_emitted_unphased_0_1": 3472,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__LoFreq_OP_A": {
+    "op_name": "LoFreq_OP_A",
+    "caller": "lofreq",
+    "records_emitted_unphased_0_1": 923,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__LoFreq_OP_B": {
+    "op_name": "LoFreq_OP_B",
+    "caller": "lofreq",
+    "records_emitted_unphased_0_1": 928,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__FreeBayes_QUAL_A": {
+    "op_name": "FreeBayes_QUAL_A",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 679,
+    "freebayes_0_0_adapted_to_unphased_0_1": 13,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__FreeBayes_AO5_AF4": {
+    "op_name": "FreeBayes_AO5_AF4",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 906,
+    "freebayes_0_0_adapted_to_unphased_0_1": 241,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__FreeBayes_AO6_AF2": {
+    "op_name": "FreeBayes_AO6_AF2",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 896,
+    "freebayes_0_0_adapted_to_unphased_0_1": 231,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__FreeBayes_AO5_AF2": {
+    "op_name": "FreeBayes_AO5_AF2",
+    "caller": "freebayes",
+    "records_emitted_unphased_0_1": 908,
+    "freebayes_0_0_adapted_to_unphased_0_1": 243,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__VarDict_ZeroFP_A": {
+    "op_name": "VarDict_ZeroFP_A",
+    "caller": "vardict",
+    "records_emitted_unphased_0_1": 912,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  },
+  "RealPaired_Direct__VarDict_ZeroFP_B": {
+    "op_name": "VarDict_ZeroFP_B",
+    "caller": "vardict",
+    "records_emitted_unphased_0_1": 920,
+    "freebayes_0_0_adapted_to_unphased_0_1": 0,
+    "forged_phasing_count": 0
+  }
+}

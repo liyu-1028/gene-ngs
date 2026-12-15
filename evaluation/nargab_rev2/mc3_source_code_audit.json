@@ -1,0 +1,19 @@
+{
+  "software": "FreeBayes v1.3.10",
+  "source_tag_url": "https://github.com/freebayes/freebayes/tree/v1.3.10/src",
+  "verified_files": ["Parameters.cpp", "freebayes.cpp", "DataLikelihood.cpp", "Genotype.cpp"],
+  "key_source_findings": {
+    "pooled_continuous_scope": {
+      "file_lines": "Parameters.cpp:L1029-1031; freebayes.cpp:L574-582",
+      "finding": "Flag --pooled-continuous (-K) sets parameters.pooledContinuous=true ONLY. It does NOT modify parameters.ploidy (remains 2), parameters.pooledDiscrete (remains false), DataLikelihood.cpp, or convergentGenotypeComboSearch (freebayes.cpp:L488-509). Its sole functional effect in freebayes.cpp:L576 is to bypass bestCombo allele pruning and emit all candidate non-reference alleles from genotypeAlleles into the VCF ALT list."
+    },
+    "data_likelihood_and_depth_inversion": {
+      "file_lines": "DataLikelihood.cpp:L101-164; freebayes.cpp:L527-546, L656-659",
+      "finding": "For each candidate genotype G of ploidy p, DataLikelihood.cpp:L101 computes allele sampling probability asampl = k/p (for diploid het 0/1 at default p=2, asampl = 0.5 for every REF and ALT read, yielding prodSample = -D * ln(2)). Under hom-ref 0/0, all RO reference reads incur 0 sampling penalty while AO alternate reads incur only the Read-Dependence-Factor-discounted error penalty prodQout = [(1 + (AO-1)*RDF)/AO] * sum(ln(1-qual)) (DataLikelihood.cpp:L159-161). Consequently, whenever true somatic VAF f = AO/D falls below the critical crossover f_crit = ln(2) / (RDF * ln(1/eps)) (~11.1% at Q30, RDF=0.9), the log-likelihood ratio ln[P(data|0/1)/P(data|0/0)] is strictly negative and scales linearly with total depth D, driving pHom -> 1 and QUAL = -10*log10(pHom) -> 0 monotonically as depth increases (depth inversion)."
+    },
+    "orthogonal_mode_vs_ploidy_refinement": {
+      "empirical_result": "In MC3 orthogonal 2x2 grid at 10% VAF: pc_p2 == pd_p2 == default_p2 identically (11.1% at 30x -> 0.0% at 80x-500x, median QUAL=0.0), whereas pc_p10 == pd_p10 identically (77.8% at 30x -> 100.0% at 80x-500x, median QUAL rising 5.0 -> 73.3 -> 67.9 -> 181.0 -> 612.8). Disabling priors alone (pc_p2_ab_off, pc_p2_hwe_bin_off) left median QUAL=0.0 at 120x-500x (22-33% pass).",
+      "hypothesis_refinement": "Our initial prose attributing the collapse solely to 'diploid genotype priors' was refined: the dominant driver is the discrete-ploidy data likelihood (asampl=1/p in DataLikelihood.cpp:L101-164), not the calling mode flag or allele-balance/HWE genotype priors alone."
+    }
+  }
+}

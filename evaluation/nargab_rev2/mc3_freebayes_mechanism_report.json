@@ -1,0 +1,4148 @@
+{
+  "experiment": "MC3_FreeBayes_v1.3.10_Mechanism_Study",
+  "elapsed_seconds": 28.15,
+  "total_bams": 123,
+  "total_calls": 792,
+  "total_locus_evaluations": 2376,
+  "results_tsv": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/mc3_freebayes_grid_results.tsv",
+  "orthogonal_mode_x_ploidy_x_priors": {
+    "vaf_5pct": {
+      "default_p2": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pc_p2": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pc_p10": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 1.2588,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.5556,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.1671,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.8889,
+          "qual_gt_20_rate": 0.3333,
+          "med_qual": 17.7234,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.3333,
+          "med_qual": 12.9443,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.8889,
+          "qual_gt_20_rate": 0.8889,
+          "med_qual": 90.2034,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pc_p20": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 1.2652,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 1.873,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.5556,
+          "med_qual": 28.5254,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.5556,
+          "med_qual": 38.6094,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 169.014,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pd_p2": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pd_p10": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 1.2588,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.5556,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.1671,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.8889,
+          "qual_gt_20_rate": 0.3333,
+          "med_qual": 17.7234,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.3333,
+          "med_qual": 12.9443,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.8889,
+          "qual_gt_20_rate": 0.8889,
+          "med_qual": 90.2034,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pc_p2_ab_off": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0001,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        }
+      },
+      "pc_p2_hwe_bin_off": {
+        "30x": {
+          "emit_rate": 0.2222,
+          "qual_gt_0p0101_rate": 0.1111,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0051,
+          "ao5_af4_rate": 0.0
+        },
+        "80x": {
+          "emit_rate": 0.8889,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.1111
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.6667
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        }
+      }
+    },
+    "vaf_10pct": {
+      "default_p2": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.1111,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.1111,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p10": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 4.9709,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 73.3454,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 67.8956,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 180.951,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 612.755,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p20": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 4.7705,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 71.5556,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 65.933,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 178.006,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 609.745,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pd_p2": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.1111,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.0,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pd_p10": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 4.9709,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 73.3454,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 67.8956,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 180.951,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 612.755,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2_ab_off": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.3333,
+          "qual_gt_20_rate": 0.0,
+          "med_qual": 0.0005,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.3333,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 0.0009,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.1111,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.3333,
+          "qual_gt_20_rate": 0.1111,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.1111,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2_hwe_bin_off": {
+        "30x": {
+          "emit_rate": 0.7778,
+          "qual_gt_0p0101_rate": 0.5556,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 0.0101,
+          "ao5_af4_rate": 0.2222
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.6667,
+          "qual_gt_20_rate": 0.3333,
+          "med_qual": 0.1396,
+          "ao5_af4_rate": 0.8889
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.3333,
+          "qual_gt_20_rate": 0.2222,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.2222,
+          "qual_gt_20_rate": 0.1111,
+          "med_qual": 0.0,
+          "ao5_af4_rate": 1.0
+        }
+      }
+    },
+    "vaf_20pct": {
+      "default_p2": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.6667,
+          "qual_gt_20_rate": 0.4444,
+          "med_qual": 6.7276,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.6667,
+          "med_qual": 67.0031,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 99.0425,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 277.152,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 709.163,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.6667,
+          "qual_gt_20_rate": 0.4444,
+          "med_qual": 6.7276,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.6667,
+          "med_qual": 67.0031,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 99.0425,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 277.152,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 709.163,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p10": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 54.9776,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 198.954,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 309.945,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 552.38,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 1544.2,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p20": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 55.0264,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 197.893,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 308.324,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 550.264,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 1541.2,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pd_p2": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.6667,
+          "qual_gt_20_rate": 0.4444,
+          "med_qual": 6.7276,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.6667,
+          "med_qual": 67.0031,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 0.7778,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 99.0425,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 277.152,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 709.163,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pd_p10": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 54.9776,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 198.954,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 309.945,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 552.38,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 1544.2,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2_ab_off": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.6667,
+          "med_qual": 38.2639,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.8889,
+          "med_qual": 143.52,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 215.981,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 427.468,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 1141.21,
+          "ao5_af4_rate": 1.0
+        }
+      },
+      "pc_p2_hwe_bin_off": {
+        "30x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 0.7778,
+          "med_qual": 54.6672,
+          "ao5_af4_rate": 0.7778
+        },
+        "80x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 174.113,
+          "ao5_af4_rate": 1.0
+        },
+        "120x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 242.674,
+          "ao5_af4_rate": 1.0
+        },
+        "180x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 466.997,
+          "ao5_af4_rate": 1.0
+        },
+        "500x": {
+          "emit_rate": 1.0,
+          "qual_gt_0p0101_rate": 1.0,
+          "qual_gt_20_rate": 1.0,
+          "med_qual": 1177.46,
+          "ao5_af4_rate": 1.0
+        }
+      }
+    }
+  },
+  "bq_mq_sensitivity": [
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 0.7778,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.1111,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.2222,
+      "med_qual": 0.0007
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 17.7094
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.1111,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 0.9825
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 1.6645
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 8.9611
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.7778,
+      "med_qual": 5.9421
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 196.798
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 13.2338
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 63.6527
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 91.7004
+    },
+    {
+      "config_id": "pc_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 409.695
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 0.7778,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.5556,
+      "med_qual": 28.0344
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pc_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.4444,
+      "med_qual": 0.0022
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 0.7778,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.1111,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.2222,
+      "med_qual": 0.0007
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 17.7094
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.1111,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 0.9825
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.6667,
+      "med_qual": 1.6645
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 8.9611
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.7778,
+      "med_qual": 5.9421
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 196.798
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 13.2338
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 63.6527
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 91.7004
+    },
+    {
+      "config_id": "pd_p10",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 1.0,
+      "med_qual": 409.695
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 0.7778,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 0.8889,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.05,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 80,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.5556,
+      "med_qual": 28.0344
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 20,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 20,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.0,
+      "med_qual": 0.0
+    },
+    {
+      "config_id": "pd_p2",
+      "vaf": 0.15,
+      "depth": 180,
+      "bq": 35,
+      "mq": 60,
+      "emit_rate": 1.0,
+      "qual_gt_0p0101_rate": 0.4444,
+      "med_qual": 0.0022
+    }
+  ],
+  "summary_by_cell": [
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 97.7933
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 143.117
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 227.267
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 602.6715
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 26.1778
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 79.9236
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 106.349
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 169.23
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 461.655
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.1111,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 21.4886
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 37.7208
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 81.5961
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 90.943
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 218.289
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.6667,
+      "pass_qual_20_rate": 0.4444,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 6.72765,
+      "median_odds_when_emitted": 15.1548
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.6667,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 67.0031,
+      "median_odds_when_emitted": 21.9577
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 99.0425,
+      "median_odds_when_emitted": 22.8054
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 277.152,
+      "median_odds_when_emitted": 63.8166
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 709.163,
+      "median_odds_when_emitted": 163.291
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 284.183,
+      "median_odds_when_emitted": 48.3418
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 810.203,
+      "median_odds_when_emitted": 167.09
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1302.34,
+      "median_odds_when_emitted": 242.001
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1770.05,
+      "median_odds_when_emitted": 406.306
+    },
+    {
+      "config_id": "default_p2",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5115.27,
+      "median_odds_when_emitted": 1133.44
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 2.2e-05,
+      "median_odds_when_emitted": 12.4309
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 1e-06,
+      "median_odds_when_emitted": 15.1263
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 28.742
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 54.3293
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 1.258818,
+      "median_odds_when_emitted": 1.7913
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.5556,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.167106,
+      "median_odds_when_emitted": 3.3502
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.8889,
+      "pass_qual_20_rate": 0.3333,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 17.7234,
+      "median_odds_when_emitted": 4.5748
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.3333,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 12.9443,
+      "median_odds_when_emitted": 5.6809
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.8889,
+      "pass_qual_20_rate": 0.8889,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 90.2034,
+      "median_odds_when_emitted": 20.7701
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 4.97087,
+      "median_odds_when_emitted": 0.7006
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 73.3454,
+      "median_odds_when_emitted": 2.0488
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 67.8956,
+      "median_odds_when_emitted": 7.6818
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 180.951,
+      "median_odds_when_emitted": 13.7838
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 612.755,
+      "median_odds_when_emitted": 34.0217
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 54.9776,
+      "median_odds_when_emitted": 0.7379
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 198.954,
+      "median_odds_when_emitted": 1.5802
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 309.945,
+      "median_odds_when_emitted": 6.4476
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 552.38,
+      "median_odds_when_emitted": 7.3795
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1544.2,
+      "median_odds_when_emitted": 25.9872
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 281.541,
+      "median_odds_when_emitted": 0.3377
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 804.056,
+      "median_odds_when_emitted": 1.7209
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1296.8,
+      "median_odds_when_emitted": 1.7319
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1763.09,
+      "median_odds_when_emitted": 4.9921
+    },
+    {
+      "config_id": "pc_p10",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5108.28,
+      "median_odds_when_emitted": 12.3787
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 97.7933
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 143.117
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 227.267
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 602.6715
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 26.1778
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 79.9236
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 106.349
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 169.23
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 461.655
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.1111,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 21.4886
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 37.7208
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 81.5961
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 90.943
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 218.289
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.6667,
+      "pass_qual_20_rate": 0.4444,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 6.72765,
+      "median_odds_when_emitted": 15.1548
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.6667,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 67.0031,
+      "median_odds_when_emitted": 21.9577
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 99.0425,
+      "median_odds_when_emitted": 22.8054
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 277.152,
+      "median_odds_when_emitted": 63.8166
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 709.163,
+      "median_odds_when_emitted": 163.291
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 284.183,
+      "median_odds_when_emitted": 48.3418
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 810.203,
+      "median_odds_when_emitted": 167.09
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1302.34,
+      "median_odds_when_emitted": 242.001
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1770.05,
+      "median_odds_when_emitted": 406.306
+    },
+    {
+      "config_id": "pc_p2",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5115.27,
+      "median_odds_when_emitted": 1133.44
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.005913,
+      "median_odds_when_emitted": 6.8232
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.00541,
+      "median_odds_when_emitted": 6.6875
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 4e-06,
+      "median_odds_when_emitted": 13.8151
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.1111,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 5e-06,
+      "median_odds_when_emitted": 13.766
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 1.265232,
+      "median_odds_when_emitted": 2.0374
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 1.872985,
+      "median_odds_when_emitted": 1.5196
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.5556,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 28.5254,
+      "median_odds_when_emitted": 2.6968
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.5556,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 38.6094,
+      "median_odds_when_emitted": 3.6646
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 169.014,
+      "median_odds_when_emitted": 18.84
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 4.77051,
+      "median_odds_when_emitted": 0.3815
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 71.5556,
+      "median_odds_when_emitted": 1.1664
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 65.933,
+      "median_odds_when_emitted": 1.6598
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 178.006,
+      "median_odds_when_emitted": 2.3131
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 609.745,
+      "median_odds_when_emitted": 8.4686
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 55.0264,
+      "median_odds_when_emitted": 0.1574
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 197.893,
+      "median_odds_when_emitted": 0.7036
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 308.324,
+      "median_odds_when_emitted": 1.2451
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 550.264,
+      "median_odds_when_emitted": 0.9533
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1541.2,
+      "median_odds_when_emitted": 4.63
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 282.274,
+      "median_odds_when_emitted": 0.2697
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 805.219,
+      "median_odds_when_emitted": 0.3813
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1298.9,
+      "median_odds_when_emitted": 0.7947
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1762.83,
+      "median_odds_when_emitted": 0.7045
+    },
+    {
+      "config_id": "pc_p20",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5105.43,
+      "median_odds_when_emitted": 2.5008
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 50.3999
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 72.485
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 116.271
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 299.1545
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 9e-05,
+      "median_odds_when_emitted": 12.5755
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 38.7458
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 47.9805
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 78.1951
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 208.887
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.000534,
+      "median_odds_when_emitted": 9.0031
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.00094,
+      "median_odds_when_emitted": 9.5112
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.1111,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 30.8037
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.1111,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 22.3753
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.1111,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 35.7658
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.6667,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 38.2639,
+      "median_odds_when_emitted": 8.8104
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.8889,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 143.52,
+      "median_odds_when_emitted": 33.0467
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 215.981,
+      "median_odds_when_emitted": 49.7314
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 427.468,
+      "median_odds_when_emitted": 98.4281
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1141.21,
+      "median_odds_when_emitted": 262.774
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 292.865,
+      "median_odds_when_emitted": 50.5352
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 820.82,
+      "median_odds_when_emitted": 169.608
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1314.87,
+      "median_odds_when_emitted": 245.036
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1782.51,
+      "median_odds_when_emitted": 409.174
+    },
+    {
+      "config_id": "pc_p2_ab_off",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5129.82,
+      "median_odds_when_emitted": 1137.1
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 46.9341
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 68.4439
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 110.033
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 294.543
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.1111,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.00507,
+      "median_odds_when_emitted": 9.1687
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 34.5019
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 43.5796
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 72.7363
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 201.302
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.5556,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.01012,
+      "median_odds_when_emitted": 6.3715
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.6667,
+      "pass_qual_20_rate": 0.3333,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.139583,
+      "median_odds_when_emitted": 15.2267
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 24.9313
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.3333,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 20.505
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.1111,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 34.909
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 54.6672,
+      "median_odds_when_emitted": 12.5876
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 174.113,
+      "median_odds_when_emitted": 40.091
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 242.674,
+      "median_odds_when_emitted": 55.8777
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 466.997,
+      "median_odds_when_emitted": 107.53
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1177.46,
+      "median_odds_when_emitted": 271.12
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 324.628,
+      "median_odds_when_emitted": 56.1001
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 849.016,
+      "median_odds_when_emitted": 176.845
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1349.51,
+      "median_odds_when_emitted": 254.792
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1816.8,
+      "median_odds_when_emitted": 418.334
+    },
+    {
+      "config_id": "pc_p2_hwe_bin_off",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5172.88,
+      "median_odds_when_emitted": 1147.59
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 2.2e-05,
+      "median_odds_when_emitted": 12.4309
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 1e-06,
+      "median_odds_when_emitted": 15.1263
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 28.742
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 54.3293
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.2222,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 1.258818,
+      "median_odds_when_emitted": 1.7913
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.5556,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.167106,
+      "median_odds_when_emitted": 3.3502
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.8889,
+      "pass_qual_20_rate": 0.3333,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 17.7234,
+      "median_odds_when_emitted": 4.5748
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.3333,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 12.9443,
+      "median_odds_when_emitted": 5.6809
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.8889,
+      "pass_qual_20_rate": 0.8889,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 90.2034,
+      "median_odds_when_emitted": 20.7701
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.2222,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 4.97087,
+      "median_odds_when_emitted": 0.7006
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 73.3454,
+      "median_odds_when_emitted": 2.0488
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 67.8956,
+      "median_odds_when_emitted": 7.6818
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 180.951,
+      "median_odds_when_emitted": 13.7838
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 612.755,
+      "median_odds_when_emitted": 34.0217
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 54.9776,
+      "median_odds_when_emitted": 0.7379
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 198.954,
+      "median_odds_when_emitted": 1.5802
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 309.945,
+      "median_odds_when_emitted": 6.4476
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 552.38,
+      "median_odds_when_emitted": 7.3795
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1544.2,
+      "median_odds_when_emitted": 25.9872
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 281.541,
+      "median_odds_when_emitted": 0.3377
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 804.056,
+      "median_odds_when_emitted": 1.7209
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1296.8,
+      "median_odds_when_emitted": 1.7319
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1763.09,
+      "median_odds_when_emitted": 4.9921
+    },
+    {
+      "config_id": "pd_p10",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5108.28,
+      "median_odds_when_emitted": 12.3787
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.02,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 0,
+      "cand_emit_rate_given_floor": null,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": null,
+      "median_odds_when_emitted": null
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.02,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 97.7933
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.02,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 6,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 143.117
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.02,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 227.267
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.02,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 0.8889,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 602.6715
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.05,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 2,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 26.1778
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.05,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 8,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.1111,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 79.9236
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.05,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 106.349
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.05,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.6667,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 169.23
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.05,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 461.655
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.1,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 7,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.1111,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.2222,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 21.4886
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.1,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 0.8889,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 37.7208
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.1,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 81.5961
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.1,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 90.943
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.1,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.0,
+      "pass_qual_20_rate": 0.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 0.0,
+      "median_odds_when_emitted": 218.289
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.2,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.6667,
+      "pass_qual_20_rate": 0.4444,
+      "pass_ao5_af4_rate": 0.7778,
+      "median_qual_when_emitted": 6.72765,
+      "median_odds_when_emitted": 15.1548
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.2,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.6667,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 67.0031,
+      "median_odds_when_emitted": 21.9577
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.2,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 0.7778,
+      "pass_qual_20_rate": 0.7778,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 99.0425,
+      "median_odds_when_emitted": 22.8054
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.2,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 277.152,
+      "median_odds_when_emitted": 63.8166
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.2,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 709.163,
+      "median_odds_when_emitted": 163.291
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.5,
+      "target_depth": 30,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 284.183,
+      "median_odds_when_emitted": 48.3418
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.5,
+      "target_depth": 80,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 810.203,
+      "median_odds_when_emitted": 167.09
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.5,
+      "target_depth": 120,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1302.34,
+      "median_odds_when_emitted": 242.001
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.5,
+      "target_depth": 180,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 1770.05,
+      "median_odds_when_emitted": 406.306
+    },
+    {
+      "config_id": "pd_p2",
+      "target_vaf": 0.5,
+      "target_depth": 500,
+      "n_instances": 9,
+      "n_meets_cand_floor": 9,
+      "cand_emit_rate_given_floor": 1.0,
+      "pass_qual_0p0101_rate": 1.0,
+      "pass_qual_20_rate": 1.0,
+      "pass_ao5_af4_rate": 1.0,
+      "median_qual_when_emitted": 5115.27,
+      "median_odds_when_emitted": 1133.44
+    }
+  ]
+}

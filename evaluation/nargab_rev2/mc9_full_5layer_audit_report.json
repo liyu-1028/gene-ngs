@@ -1,0 +1,314 @@
+{
+  "elapsed_seconds": 1389.11,
+  "layer3b_coverage": "100% of all 600 core 120x tumours (explicitly caller-free, aligner-dependent BAM)",
+  "layer3b_bam_summary_by_cohort": {
+    "V3_Main_120x": {
+      "SNV": {
+        "n": 3115,
+        "bam_ge1": 3079,
+        "bam_ge2": 3026,
+        "mq0_gt50pct": 67,
+        "cis_ge2": 0
+      },
+      "INS_1_5bp": {
+        "n": 115,
+        "bam_ge1": 114,
+        "bam_ge2": 109,
+        "mq0_gt50pct": 5,
+        "cis_ge2": 0
+      },
+      "DEL_gt5bp": {
+        "n": 116,
+        "bam_ge1": 109,
+        "bam_ge2": 109,
+        "mq0_gt50pct": 2,
+        "cis_ge2": 0
+      },
+      "MNV": {
+        "n": 94,
+        "bam_ge1": 94,
+        "bam_ge2": 90,
+        "mq0_gt50pct": 1,
+        "cis_ge2": 90
+      },
+      "SV_5to5": {
+        "n": 22,
+        "bam_ge1": 22,
+        "bam_ge2": 22,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "DEL_1_5bp": {
+        "n": 256,
+        "bam_ge1": 255,
+        "bam_ge2": 249,
+        "mq0_gt50pct": 8,
+        "cis_ge2": 0
+      },
+      "INS_gt5bp": {
+        "n": 16,
+        "bam_ge1": 16,
+        "bam_ge2": 16,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "SV_3to5": {
+        "n": 84,
+        "bam_ge1": 84,
+        "bam_ge2": 84,
+        "mq0_gt50pct": 2,
+        "cis_ge2": 0
+      },
+      "SV_5to3": {
+        "n": 38,
+        "bam_ge1": 38,
+        "bam_ge2": 38,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "SV_3to3": {
+        "n": 31,
+        "bam_ge1": 31,
+        "bam_ge2": 31,
+        "mq0_gt50pct": 1,
+        "cis_ge2": 0
+      }
+    },
+    "RealPaired_Direct": {
+      "SNV": {
+        "n": 811,
+        "bam_ge1": 811,
+        "bam_ge2": 809,
+        "mq0_gt50pct": 21,
+        "cis_ge2": 0
+      },
+      "DEL_1_5bp": {
+        "n": 62,
+        "bam_ge1": 61,
+        "bam_ge2": 61,
+        "mq0_gt50pct": 3,
+        "cis_ge2": 0
+      },
+      "INS_1_5bp": {
+        "n": 28,
+        "bam_ge1": 28,
+        "bam_ge2": 28,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "MNV": {
+        "n": 18,
+        "bam_ge1": 17,
+        "bam_ge2": 17,
+        "mq0_gt50pct": 1,
+        "cis_ge2": 16
+      },
+      "SV_3to5": {
+        "n": 8,
+        "bam_ge1": 8,
+        "bam_ge2": 8,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "DEL_gt5bp": {
+        "n": 28,
+        "bam_ge1": 28,
+        "bam_ge2": 28,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "SV_3to3": {
+        "n": 6,
+        "bam_ge1": 6,
+        "bam_ge2": 6,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "SV_5to3": {
+        "n": 2,
+        "bam_ge1": 2,
+        "bam_ge2": 2,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "INS_gt5bp": {
+        "n": 1,
+        "bam_ge1": 1,
+        "bam_ge2": 1,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      },
+      "SV_5to5": {
+        "n": 3,
+        "bam_ge1": 3,
+        "bam_ge2": 3,
+        "mq0_gt50pct": 0,
+        "cis_ge2": 0
+      }
+    }
+  },
+  "layer3a_fuzzy_probe_validation": {
+    "n_exact_lt2_events_audited": 136,
+    "n_rescued_by_fuzzy2_to_ge2": 13,
+    "exact_probe_fn_rate_among_lt2": 0.0956,
+    "negctrl_200k_wt_reads_x_100_loci_exact_alt_hits": 0,
+    "negctrl_200k_wt_reads_x_100_loci_fuzzy2_alt_hits": 0,
+    "negctrl_ambiguous_hits": 0,
+    "rescued_examples": [
+      {
+        "sample_id": "V3_SYN_00543",
+        "chrom": "chr19",
+        "pos": 3118944,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_00543",
+        "chrom": "chr6",
+        "pos": 26197030,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_00543",
+        "chrom": "chr6",
+        "pos": 117394250,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_00543",
+        "chrom": "chr9",
+        "pos": 99137980,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_02371",
+        "chrom": "chr11",
+        "pos": 108325335,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 3,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_02679",
+        "chrom": "chr17",
+        "pos": 7674149,
+        "modality": "DEL_gt5bp",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr2",
+        "pos": 25799438,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr4",
+        "pos": 65414383,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr4",
+        "pos": 1806859,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 122,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr11",
+        "pos": 118503720,
+        "modality": "DEL_1_5bp",
+        "p03_exact": 1,
+        "recheck_exact": 1,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr7",
+        "pos": 152179921,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_04515",
+        "chrom": "chr19",
+        "pos": 18166178,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      },
+      {
+        "sample_id": "V3_SYN_05959",
+        "chrom": "chr19",
+        "pos": 42289934,
+        "modality": "SNV",
+        "p03_exact": 1,
+        "recheck_exact": 2,
+        "fuzzy2_alt": 2,
+        "fuzzy2_ambig": 0,
+        "rescued_to_ge2": true
+      }
+    ]
+  },
+  "mc9_94_lofreq_snv_fn_dissection": {
+    "total_events": 94,
+    "cause_counts": {
+      "alt_contig_or_paralogy_mapq0": 61,
+      "boundary_bam_af_dipped_below_4pct_threshold": 26,
+      "unknown_insufficient_evidence": 6,
+      "strand_bias_or_single_strand_support_in_bam": 1
+    },
+    "rescued_at_OP_B_count": 4,
+    "tsv_path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/mc9_94_lofreq_snv_fn_dissection.tsv"
+  }
+}

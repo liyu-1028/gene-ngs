@@ -1,0 +1,1650 @@
+{
+  "experiment": "MC2_Confirmatory_200_SingleShot_Frozen",
+  "elapsed_seconds": 12423.93,
+  "strata_strictly_separated": true,
+  "zero_retuning_verified": true,
+  "results_by_stratum": {
+    "MC2_V3_Unbiased_80": {
+      "n_samples": 80,
+      "evaluable_mb": 91.0952,
+      "short_variants": {
+        "LoFreq_OP_A": {
+          "exact_tp": 498,
+          "exact_fp": 15,
+          "exact_fn": 84,
+          "exact_recall": 0.85567,
+          "exact_precision": 0.97076,
+          "atom_recall": 0.86802,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.16466,
+          "vaf_pearson_r": 0.92183,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 34,
+              "n": 43,
+              "recall": 0.7907
+            },
+            "DEL_gt5bp": {
+              "tp": 13,
+              "n": 18,
+              "recall": 0.72222
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 8,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 434,
+              "n": 495,
+              "recall": 0.87677
+            }
+          }
+        },
+        "LoFreq_OP_B": {
+          "exact_tp": 511,
+          "exact_fp": 15,
+          "exact_fn": 71,
+          "exact_recall": 0.87801,
+          "exact_precision": 0.97148,
+          "atom_recall": 0.89002,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.16466,
+          "vaf_pearson_r": 0.9251,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 40,
+              "n": 43,
+              "recall": 0.93023
+            },
+            "DEL_gt5bp": {
+              "tp": 15,
+              "n": 18,
+              "recall": 0.83333
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 8,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 439,
+              "n": 495,
+              "recall": 0.88687
+            }
+          }
+        },
+        "FreeBayes_QUAL_A": {
+          "exact_tp": 338,
+          "exact_fp": 0,
+          "exact_fn": 244,
+          "exact_recall": 0.58076,
+          "exact_precision": 1.0,
+          "atom_recall": 0.58037,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.90284,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 27,
+              "n": 43,
+              "recall": 0.62791
+            },
+            "DEL_gt5bp": {
+              "tp": 10,
+              "n": 18,
+              "recall": 0.55556
+            },
+            "INS_1_5bp": {
+              "tp": 9,
+              "n": 16,
+              "recall": 0.5625
+            },
+            "INS_gt5bp": {
+              "tp": 0,
+              "n": 2,
+              "recall": 0.0
+            },
+            "MNV": {
+              "tp": 5,
+              "n": 8,
+              "recall": 0.625
+            },
+            "SNV": {
+              "tp": 287,
+              "n": 495,
+              "recall": 0.5798
+            }
+          }
+        },
+        "FreeBayes_AO5_AF4": {
+          "exact_tp": 506,
+          "exact_fp": 1,
+          "exact_fn": 76,
+          "exact_recall": 0.86942,
+          "exact_precision": 0.99803,
+          "atom_recall": 0.86971,
+          "atom_precision": 0.99806,
+          "fp_per_mb": 0.01098,
+          "vaf_pearson_r": 0.92525,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 35,
+              "n": 43,
+              "recall": 0.81395
+            },
+            "DEL_gt5bp": {
+              "tp": 13,
+              "n": 18,
+              "recall": 0.72222
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 8,
+              "recall": 0.875
+            },
+            "SNV": {
+              "tp": 434,
+              "n": 495,
+              "recall": 0.87677
+            }
+          }
+        },
+        "FreeBayes_AO6_AF2": {
+          "exact_tp": 494,
+          "exact_fp": 0,
+          "exact_fn": 88,
+          "exact_recall": 0.8488,
+          "exact_precision": 1.0,
+          "atom_recall": 0.84941,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.9228,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 34,
+              "n": 43,
+              "recall": 0.7907
+            },
+            "DEL_gt5bp": {
+              "tp": 12,
+              "n": 18,
+              "recall": 0.66667
+            },
+            "INS_1_5bp": {
+              "tp": 14,
+              "n": 16,
+              "recall": 0.875
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 8,
+              "recall": 0.875
+            },
+            "SNV": {
+              "tp": 425,
+              "n": 495,
+              "recall": 0.85859
+            }
+          }
+        },
+        "FreeBayes_AO5_AF2": {
+          "exact_tp": 512,
+          "exact_fp": 1,
+          "exact_fn": 70,
+          "exact_recall": 0.87973,
+          "exact_precision": 0.99805,
+          "atom_recall": 0.87986,
+          "atom_precision": 0.99808,
+          "fp_per_mb": 0.01098,
+          "vaf_pearson_r": 0.92721,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 36,
+              "n": 43,
+              "recall": 0.83721
+            },
+            "DEL_gt5bp": {
+              "tp": 13,
+              "n": 18,
+              "recall": 0.72222
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 8,
+              "recall": 0.875
+            },
+            "SNV": {
+              "tp": 439,
+              "n": 495,
+              "recall": 0.88687
+            }
+          }
+        },
+        "VarDict_ZeroFP_A": {
+          "exact_tp": 512,
+          "exact_fp": 0,
+          "exact_fn": 70,
+          "exact_recall": 0.87973,
+          "exact_precision": 1.0,
+          "atom_recall": 0.87986,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.93623,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 36,
+              "n": 43,
+              "recall": 0.83721
+            },
+            "DEL_gt5bp": {
+              "tp": 16,
+              "n": 18,
+              "recall": 0.88889
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 8,
+              "recall": 0.875
+            },
+            "SNV": {
+              "tp": 436,
+              "n": 495,
+              "recall": 0.88081
+            }
+          }
+        },
+        "VarDict_ZeroFP_B": {
+          "exact_tp": 551,
+          "exact_fp": 0,
+          "exact_fn": 31,
+          "exact_recall": 0.94674,
+          "exact_precision": 1.0,
+          "atom_recall": 0.94585,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.94487,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 40,
+              "n": 43,
+              "recall": 0.93023
+            },
+            "DEL_gt5bp": {
+              "tp": 17,
+              "n": 18,
+              "recall": 0.94444
+            },
+            "INS_1_5bp": {
+              "tp": 15,
+              "n": 16,
+              "recall": 0.9375
+            },
+            "INS_gt5bp": {
+              "tp": 2,
+              "n": 2,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 8,
+              "recall": 0.875
+            },
+            "SNV": {
+              "tp": 470,
+              "n": 495,
+              "recall": 0.94949
+            }
+          }
+        }
+      },
+      "delly_sv": {
+        "tp": 12,
+        "n": 12,
+        "fp": 0,
+        "recall": 1.0
+      },
+      "cnvkit": {
+        "b0": {
+          "homdel_tp": 48,
+          "homdel_n": 49,
+          "homdel_recall": 0.97959,
+          "homdel_chrX_fp": 828,
+          "homdel_auto_fp": 53,
+          "homdel_ppv": 0.05167,
+          "amp_tp": 131,
+          "amp_n": 141,
+          "amp_recall": 0.92908,
+          "amp_fp": 15
+        },
+        "b1b": {
+          "homdel_tp": 48,
+          "homdel_n": 49,
+          "homdel_recall": 0.97959,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 56,
+          "homdel_ppv": 0.46154,
+          "amp_tp": 136,
+          "amp_n": 141,
+          "amp_recall": 0.96454,
+          "amp_fp": 8
+        },
+        "b2a": {
+          "homdel_tp": 31,
+          "homdel_n": 49,
+          "homdel_recall": 0.63265,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 0,
+          "homdel_ppv": 1.0,
+          "amp_tp": 121,
+          "amp_n": 141,
+          "amp_recall": 0.85816,
+          "amp_fp": 1
+        }
+      }
+    },
+    "MC2_V3_RareStratum_40": {
+      "n_samples": 40,
+      "evaluable_mb": 46.1603,
+      "short_variants": {
+        "LoFreq_OP_A": {
+          "exact_tp": 501,
+          "exact_fp": 41,
+          "exact_fn": 139,
+          "exact_recall": 0.78281,
+          "exact_precision": 0.92435,
+          "atom_recall": 0.81873,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.88821,
+          "vaf_pearson_r": 0.92939,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 25,
+              "n": 29,
+              "recall": 0.86207
+            },
+            "DEL_gt5bp": {
+              "tp": 14,
+              "n": 18,
+              "recall": 0.77778
+            },
+            "INS_1_5bp": {
+              "tp": 17,
+              "n": 19,
+              "recall": 0.89474
+            },
+            "INS_gt5bp": {
+              "tp": 10,
+              "n": 14,
+              "recall": 0.71429
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 22,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 435,
+              "n": 538,
+              "recall": 0.80855
+            }
+          }
+        },
+        "LoFreq_OP_B": {
+          "exact_tp": 511,
+          "exact_fp": 41,
+          "exact_fn": 129,
+          "exact_recall": 0.79844,
+          "exact_precision": 0.92572,
+          "atom_recall": 0.83384,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.88821,
+          "vaf_pearson_r": 0.93289,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 28,
+              "n": 29,
+              "recall": 0.96552
+            },
+            "DEL_gt5bp": {
+              "tp": 14,
+              "n": 18,
+              "recall": 0.77778
+            },
+            "INS_1_5bp": {
+              "tp": 18,
+              "n": 19,
+              "recall": 0.94737
+            },
+            "INS_gt5bp": {
+              "tp": 10,
+              "n": 14,
+              "recall": 0.71429
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 22,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 441,
+              "n": 538,
+              "recall": 0.8197
+            }
+          }
+        },
+        "FreeBayes_QUAL_A": {
+          "exact_tp": 365,
+          "exact_fp": 0,
+          "exact_fn": 275,
+          "exact_recall": 0.57031,
+          "exact_precision": 1.0,
+          "atom_recall": 0.571,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.87101,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 18,
+              "n": 29,
+              "recall": 0.62069
+            },
+            "DEL_gt5bp": {
+              "tp": 7,
+              "n": 18,
+              "recall": 0.38889
+            },
+            "INS_1_5bp": {
+              "tp": 13,
+              "n": 19,
+              "recall": 0.68421
+            },
+            "INS_gt5bp": {
+              "tp": 3,
+              "n": 14,
+              "recall": 0.21429
+            },
+            "MNV": {
+              "tp": 13,
+              "n": 22,
+              "recall": 0.59091
+            },
+            "SNV": {
+              "tp": 311,
+              "n": 538,
+              "recall": 0.57807
+            }
+          }
+        },
+        "FreeBayes_AO5_AF4": {
+          "exact_tp": 521,
+          "exact_fp": 0,
+          "exact_fn": 119,
+          "exact_recall": 0.81406,
+          "exact_precision": 1.0,
+          "atom_recall": 0.81722,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.93304,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 26,
+              "n": 29,
+              "recall": 0.89655
+            },
+            "DEL_gt5bp": {
+              "tp": 14,
+              "n": 18,
+              "recall": 0.77778
+            },
+            "INS_1_5bp": {
+              "tp": 16,
+              "n": 19,
+              "recall": 0.84211
+            },
+            "INS_gt5bp": {
+              "tp": 10,
+              "n": 14,
+              "recall": 0.71429
+            },
+            "MNV": {
+              "tp": 20,
+              "n": 22,
+              "recall": 0.90909
+            },
+            "SNV": {
+              "tp": 435,
+              "n": 538,
+              "recall": 0.80855
+            }
+          }
+        },
+        "FreeBayes_AO6_AF2": {
+          "exact_tp": 503,
+          "exact_fp": 0,
+          "exact_fn": 137,
+          "exact_recall": 0.78594,
+          "exact_precision": 1.0,
+          "atom_recall": 0.78852,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.92726,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 24,
+              "n": 29,
+              "recall": 0.82759
+            },
+            "DEL_gt5bp": {
+              "tp": 13,
+              "n": 18,
+              "recall": 0.72222
+            },
+            "INS_1_5bp": {
+              "tp": 16,
+              "n": 19,
+              "recall": 0.84211
+            },
+            "INS_gt5bp": {
+              "tp": 10,
+              "n": 14,
+              "recall": 0.71429
+            },
+            "MNV": {
+              "tp": 19,
+              "n": 22,
+              "recall": 0.86364
+            },
+            "SNV": {
+              "tp": 421,
+              "n": 538,
+              "recall": 0.78253
+            }
+          }
+        },
+        "FreeBayes_AO5_AF2": {
+          "exact_tp": 527,
+          "exact_fp": 0,
+          "exact_fn": 113,
+          "exact_recall": 0.82344,
+          "exact_precision": 1.0,
+          "atom_recall": 0.82628,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.93499,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 26,
+              "n": 29,
+              "recall": 0.89655
+            },
+            "DEL_gt5bp": {
+              "tp": 14,
+              "n": 18,
+              "recall": 0.77778
+            },
+            "INS_1_5bp": {
+              "tp": 16,
+              "n": 19,
+              "recall": 0.84211
+            },
+            "INS_gt5bp": {
+              "tp": 10,
+              "n": 14,
+              "recall": 0.71429
+            },
+            "MNV": {
+              "tp": 20,
+              "n": 22,
+              "recall": 0.90909
+            },
+            "SNV": {
+              "tp": 441,
+              "n": 538,
+              "recall": 0.8197
+            }
+          }
+        },
+        "VarDict_ZeroFP_A": {
+          "exact_tp": 526,
+          "exact_fp": 1,
+          "exact_fn": 114,
+          "exact_recall": 0.82188,
+          "exact_precision": 0.9981,
+          "atom_recall": 0.82477,
+          "atom_precision": 0.99817,
+          "fp_per_mb": 0.02166,
+          "vaf_pearson_r": 0.94473,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 25,
+              "n": 29,
+              "recall": 0.86207
+            },
+            "DEL_gt5bp": {
+              "tp": 15,
+              "n": 18,
+              "recall": 0.83333
+            },
+            "INS_1_5bp": {
+              "tp": 17,
+              "n": 19,
+              "recall": 0.89474
+            },
+            "INS_gt5bp": {
+              "tp": 11,
+              "n": 14,
+              "recall": 0.78571
+            },
+            "MNV": {
+              "tp": 20,
+              "n": 22,
+              "recall": 0.90909
+            },
+            "SNV": {
+              "tp": 438,
+              "n": 538,
+              "recall": 0.81413
+            }
+          }
+        },
+        "VarDict_ZeroFP_B": {
+          "exact_tp": 575,
+          "exact_fp": 1,
+          "exact_fn": 65,
+          "exact_recall": 0.89844,
+          "exact_precision": 0.99826,
+          "atom_recall": 0.9003,
+          "atom_precision": 0.99832,
+          "fp_per_mb": 0.02166,
+          "vaf_pearson_r": 0.95399,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 28,
+              "n": 29,
+              "recall": 0.96552
+            },
+            "DEL_gt5bp": {
+              "tp": 15,
+              "n": 18,
+              "recall": 0.83333
+            },
+            "INS_1_5bp": {
+              "tp": 18,
+              "n": 19,
+              "recall": 0.94737
+            },
+            "INS_gt5bp": {
+              "tp": 12,
+              "n": 14,
+              "recall": 0.85714
+            },
+            "MNV": {
+              "tp": 21,
+              "n": 22,
+              "recall": 0.95455
+            },
+            "SNV": {
+              "tp": 481,
+              "n": 538,
+              "recall": 0.89405
+            }
+          }
+        }
+      },
+      "delly_sv": {
+        "tp": 12,
+        "n": 13,
+        "fp": 0,
+        "recall": 0.92308
+      },
+      "cnvkit": {
+        "b0": {
+          "homdel_tp": 33,
+          "homdel_n": 34,
+          "homdel_recall": 0.97059,
+          "homdel_chrX_fp": 421,
+          "homdel_auto_fp": 36,
+          "homdel_ppv": 0.06735,
+          "amp_tp": 95,
+          "amp_n": 100,
+          "amp_recall": 0.95,
+          "amp_fp": 13
+        },
+        "b1b": {
+          "homdel_tp": 33,
+          "homdel_n": 34,
+          "homdel_recall": 0.97059,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 36,
+          "homdel_ppv": 0.47826,
+          "amp_tp": 96,
+          "amp_n": 100,
+          "amp_recall": 0.96,
+          "amp_fp": 9
+        },
+        "b2a": {
+          "homdel_tp": 25,
+          "homdel_n": 34,
+          "homdel_recall": 0.73529,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 1,
+          "homdel_ppv": 0.96154,
+          "amp_tp": 83,
+          "amp_n": 100,
+          "amp_recall": 0.83,
+          "amp_fp": 2
+        }
+      }
+    },
+    "MC2_Real_Unbiased_30": {
+      "n_samples": 30,
+      "evaluable_mb": 34.0415,
+      "short_variants": {
+        "LoFreq_OP_A": {
+          "exact_tp": 163,
+          "exact_fp": 0,
+          "exact_fn": 8,
+          "exact_recall": 0.95322,
+          "exact_precision": 1.0,
+          "atom_recall": 0.95322,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.97957,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 135,
+              "n": 143,
+              "recall": 0.94406
+            }
+          }
+        },
+        "LoFreq_OP_B": {
+          "exact_tp": 165,
+          "exact_fp": 0,
+          "exact_fn": 6,
+          "exact_recall": 0.96491,
+          "exact_precision": 1.0,
+          "atom_recall": 0.96491,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.97981,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 137,
+              "n": 143,
+              "recall": 0.95804
+            }
+          }
+        },
+        "FreeBayes_QUAL_A": {
+          "exact_tp": 103,
+          "exact_fp": 0,
+          "exact_fn": 68,
+          "exact_recall": 0.60234,
+          "exact_precision": 1.0,
+          "atom_recall": 0.60234,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.97413,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 10,
+              "n": 16,
+              "recall": 0.625
+            },
+            "DEL_gt5bp": {
+              "tp": 4,
+              "n": 5,
+              "recall": 0.8
+            },
+            "INS_1_5bp": {
+              "tp": 4,
+              "n": 7,
+              "recall": 0.57143
+            },
+            "SNV": {
+              "tp": 85,
+              "n": 143,
+              "recall": 0.59441
+            }
+          }
+        },
+        "FreeBayes_AO5_AF4": {
+          "exact_tp": 163,
+          "exact_fp": 0,
+          "exact_fn": 8,
+          "exact_recall": 0.95322,
+          "exact_precision": 1.0,
+          "atom_recall": 0.95322,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.9801,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 135,
+              "n": 143,
+              "recall": 0.94406
+            }
+          }
+        },
+        "FreeBayes_AO6_AF2": {
+          "exact_tp": 161,
+          "exact_fp": 0,
+          "exact_fn": 10,
+          "exact_recall": 0.94152,
+          "exact_precision": 1.0,
+          "atom_recall": 0.94152,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.98005,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 6,
+              "n": 7,
+              "recall": 0.85714
+            },
+            "SNV": {
+              "tp": 134,
+              "n": 143,
+              "recall": 0.93706
+            }
+          }
+        },
+        "FreeBayes_AO5_AF2": {
+          "exact_tp": 165,
+          "exact_fp": 0,
+          "exact_fn": 6,
+          "exact_recall": 0.96491,
+          "exact_precision": 1.0,
+          "atom_recall": 0.96491,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.98033,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 137,
+              "n": 143,
+              "recall": 0.95804
+            }
+          }
+        },
+        "VarDict_ZeroFP_A": {
+          "exact_tp": 163,
+          "exact_fp": 0,
+          "exact_fn": 8,
+          "exact_recall": 0.95322,
+          "exact_precision": 1.0,
+          "atom_recall": 0.95322,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.98003,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 135,
+              "n": 143,
+              "recall": 0.94406
+            }
+          }
+        },
+        "VarDict_ZeroFP_B": {
+          "exact_tp": 167,
+          "exact_fp": 0,
+          "exact_fn": 4,
+          "exact_recall": 0.97661,
+          "exact_precision": 1.0,
+          "atom_recall": 0.97661,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.98019,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 16,
+              "n": 16,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 5,
+              "n": 5,
+              "recall": 1.0
+            },
+            "INS_1_5bp": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 139,
+              "n": 143,
+              "recall": 0.97203
+            }
+          }
+        }
+      },
+      "delly_sv": {
+        "tp": 2,
+        "n": 2,
+        "fp": 0,
+        "recall": 1.0
+      },
+      "cnvkit": {
+        "b0": {
+          "homdel_tp": 13,
+          "homdel_n": 13,
+          "homdel_recall": 1.0,
+          "homdel_chrX_fp": 320,
+          "homdel_auto_fp": 12,
+          "homdel_ppv": 0.03768,
+          "amp_tp": 37,
+          "amp_n": 37,
+          "amp_recall": 1.0,
+          "amp_fp": 4
+        },
+        "b1b": {
+          "homdel_tp": 13,
+          "homdel_n": 13,
+          "homdel_recall": 1.0,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 14,
+          "homdel_ppv": 0.48148,
+          "amp_tp": 37,
+          "amp_n": 37,
+          "amp_recall": 1.0,
+          "amp_fp": 3
+        },
+        "b2a": {
+          "homdel_tp": 11,
+          "homdel_n": 13,
+          "homdel_recall": 0.84615,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 0,
+          "homdel_ppv": 1.0,
+          "amp_tp": 32,
+          "amp_n": 37,
+          "amp_recall": 0.86486,
+          "amp_fp": 1
+        }
+      }
+    },
+    "MC2_Real_RareStratum_10": {
+      "n_samples": 10,
+      "evaluable_mb": 11.5741,
+      "short_variants": {
+        "LoFreq_OP_A": {
+          "exact_tp": 72,
+          "exact_fp": 17,
+          "exact_fn": 9,
+          "exact_recall": 0.88889,
+          "exact_precision": 0.80899,
+          "atom_recall": 0.97753,
+          "atom_precision": 0.97753,
+          "fp_per_mb": 1.46879,
+          "vaf_pearson_r": 0.97182,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 3,
+              "n": 4,
+              "recall": 0.75
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 7,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "LoFreq_OP_B": {
+          "exact_tp": 72,
+          "exact_fp": 17,
+          "exact_fn": 9,
+          "exact_recall": 0.88889,
+          "exact_precision": 0.80899,
+          "atom_recall": 0.97753,
+          "atom_precision": 0.97753,
+          "fp_per_mb": 1.46879,
+          "vaf_pearson_r": 0.97182,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 3,
+              "n": 4,
+              "recall": 0.75
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 0,
+              "n": 7,
+              "recall": 0.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "FreeBayes_QUAL_A": {
+          "exact_tp": 74,
+          "exact_fp": 0,
+          "exact_fn": 7,
+          "exact_recall": 0.91358,
+          "exact_precision": 1.0,
+          "atom_recall": 0.92135,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.95738,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 58,
+              "n": 64,
+              "recall": 0.90625
+            }
+          }
+        },
+        "FreeBayes_AO5_AF4": {
+          "exact_tp": 80,
+          "exact_fp": 0,
+          "exact_fn": 1,
+          "exact_recall": 0.98765,
+          "exact_precision": 1.0,
+          "atom_recall": 0.98876,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.96229,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "FreeBayes_AO6_AF2": {
+          "exact_tp": 80,
+          "exact_fp": 0,
+          "exact_fn": 1,
+          "exact_recall": 0.98765,
+          "exact_precision": 1.0,
+          "atom_recall": 0.98876,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.96229,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "FreeBayes_AO5_AF2": {
+          "exact_tp": 80,
+          "exact_fp": 0,
+          "exact_fn": 1,
+          "exact_recall": 0.98765,
+          "exact_precision": 1.0,
+          "atom_recall": 0.98876,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.96229,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "VarDict_ZeroFP_A": {
+          "exact_tp": 80,
+          "exact_fp": 0,
+          "exact_fn": 1,
+          "exact_recall": 0.98765,
+          "exact_precision": 1.0,
+          "atom_recall": 0.98876,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.96492,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        },
+        "VarDict_ZeroFP_B": {
+          "exact_tp": 80,
+          "exact_fp": 0,
+          "exact_fn": 1,
+          "exact_recall": 0.98765,
+          "exact_precision": 1.0,
+          "atom_recall": 0.98876,
+          "atom_precision": 1.0,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": 0.96492,
+          "by_fine_class": {
+            "DEL_1_5bp": {
+              "tp": 4,
+              "n": 4,
+              "recall": 1.0
+            },
+            "DEL_gt5bp": {
+              "tp": 1,
+              "n": 2,
+              "recall": 0.5
+            },
+            "INS_1_5bp": {
+              "tp": 3,
+              "n": 3,
+              "recall": 1.0
+            },
+            "INS_gt5bp": {
+              "tp": 1,
+              "n": 1,
+              "recall": 1.0
+            },
+            "MNV": {
+              "tp": 7,
+              "n": 7,
+              "recall": 1.0
+            },
+            "SNV": {
+              "tp": 64,
+              "n": 64,
+              "recall": 1.0
+            }
+          }
+        }
+      },
+      "delly_sv": {
+        "tp": 8,
+        "n": 8,
+        "fp": 0,
+        "recall": 1.0
+      },
+      "cnvkit": {
+        "b0": {
+          "homdel_tp": 17,
+          "homdel_n": 20,
+          "homdel_recall": 0.85,
+          "homdel_chrX_fp": 91,
+          "homdel_auto_fp": 2,
+          "homdel_ppv": 0.15455,
+          "amp_tp": 17,
+          "amp_n": 18,
+          "amp_recall": 0.94444,
+          "amp_fp": 0
+        },
+        "b1b": {
+          "homdel_tp": 17,
+          "homdel_n": 20,
+          "homdel_recall": 0.85,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 2,
+          "homdel_ppv": 0.89474,
+          "amp_tp": 17,
+          "amp_n": 18,
+          "amp_recall": 0.94444,
+          "amp_fp": 0
+        },
+        "b2a": {
+          "homdel_tp": 14,
+          "homdel_n": 20,
+          "homdel_recall": 0.7,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 0,
+          "homdel_ppv": 1.0,
+          "amp_tp": 17,
+          "amp_n": 18,
+          "amp_recall": 0.94444,
+          "amp_fp": 0
+        }
+      }
+    },
+    "MC2_NegCtrl_40": {
+      "n_samples": 40,
+      "evaluable_mb": 46.8412,
+      "short_variants": {
+        "LoFreq_OP_A": {
+          "exact_tp": 0,
+          "exact_fp": 1,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": 0.0,
+          "atom_recall": null,
+          "atom_precision": 0.0,
+          "fp_per_mb": 0.02135,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "LoFreq_OP_B": {
+          "exact_tp": 0,
+          "exact_fp": 1,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": 0.0,
+          "atom_recall": null,
+          "atom_precision": 0.0,
+          "fp_per_mb": 0.02135,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "FreeBayes_QUAL_A": {
+          "exact_tp": 0,
+          "exact_fp": 0,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": null,
+          "atom_recall": null,
+          "atom_precision": null,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "FreeBayes_AO5_AF4": {
+          "exact_tp": 0,
+          "exact_fp": 1,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": 0.0,
+          "atom_recall": null,
+          "atom_precision": 0.0,
+          "fp_per_mb": 0.02135,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "FreeBayes_AO6_AF2": {
+          "exact_tp": 0,
+          "exact_fp": 0,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": null,
+          "atom_recall": null,
+          "atom_precision": null,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "FreeBayes_AO5_AF2": {
+          "exact_tp": 0,
+          "exact_fp": 1,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": 0.0,
+          "atom_recall": null,
+          "atom_precision": 0.0,
+          "fp_per_mb": 0.02135,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "VarDict_ZeroFP_A": {
+          "exact_tp": 0,
+          "exact_fp": 0,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": null,
+          "atom_recall": null,
+          "atom_precision": null,
+          "fp_per_mb": 0.0,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        },
+        "VarDict_ZeroFP_B": {
+          "exact_tp": 0,
+          "exact_fp": 1,
+          "exact_fn": 0,
+          "exact_recall": null,
+          "exact_precision": 0.0,
+          "atom_recall": null,
+          "atom_precision": 0.0,
+          "fp_per_mb": 0.02135,
+          "vaf_pearson_r": null,
+          "by_fine_class": {}
+        }
+      },
+      "delly_sv": {
+        "tp": 0,
+        "n": 0,
+        "fp": 0,
+        "recall": null
+      },
+      "cnvkit": {
+        "b0": {
+          "homdel_tp": 0,
+          "homdel_n": 0,
+          "homdel_recall": null,
+          "homdel_chrX_fp": 653,
+          "homdel_auto_fp": 112,
+          "homdel_ppv": 0.0,
+          "amp_tp": 0,
+          "amp_n": 0,
+          "amp_recall": null,
+          "amp_fp": 13
+        },
+        "b1b": {
+          "homdel_tp": 0,
+          "homdel_n": 0,
+          "homdel_recall": null,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 116,
+          "homdel_ppv": 0.0,
+          "amp_tp": 0,
+          "amp_n": 0,
+          "amp_recall": null,
+          "amp_fp": 13
+        },
+        "b2a": {
+          "homdel_tp": 0,
+          "homdel_n": 0,
+          "homdel_recall": null,
+          "homdel_chrX_fp": 0,
+          "homdel_auto_fp": 1,
+          "homdel_ppv": 0.0,
+          "amp_tp": 0,
+          "amp_n": 0,
+          "amp_recall": null,
+          "amp_fp": 0
+        }
+      }
+    }
+  }
+}

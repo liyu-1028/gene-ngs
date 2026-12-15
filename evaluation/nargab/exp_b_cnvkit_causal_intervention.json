@@ -1,0 +1,2861 @@
+{
+  "pon_8_normals_self_check": {
+    "b0": {
+      "chrX_le_neg020": 107,
+      "auto_le_neg020": 6,
+      "all_ge_pos025": 4
+    },
+    "b1": {
+      "chrX_le_neg020": 0,
+      "auto_le_neg020": 9,
+      "all_ge_pos025": 0
+    },
+    "b2": {
+      "chrX_le_neg020": 0,
+      "auto_le_neg020": 0,
+      "all_ge_pos025": 0
+    }
+  },
+  "V3_Main_120x": {
+    "b0": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 1064,
+            "n": 1139,
+            "rate": 0.93415,
+            "ci95": [
+              0.91824,
+              0.94715
+            ],
+            "log2_mae": 0.05043
+          },
+          "autosome": {
+            "tp": 1057,
+            "n": 1119,
+            "rate": 0.94459,
+            "ci95": [
+              0.92961,
+              0.95654
+            ],
+            "log2_mae": 0.04131
+          },
+          "chrX": {
+            "tp": 7,
+            "n": 20,
+            "rate": 0.35,
+            "ci95": [
+              0.18119,
+              0.56715
+            ],
+            "log2_mae": 0.56046
+          },
+          "exons_lt3": {
+            "tp": 83,
+            "n": 90,
+            "rate": 0.92222,
+            "ci95": [
+              0.84806,
+              0.96182
+            ],
+            "log2_mae": 0.06524
+          },
+          "exons_ge3": {
+            "tp": 981,
+            "n": 1049,
+            "rate": 0.93518,
+            "ci95": [
+              0.91863,
+              0.94855
+            ],
+            "log2_mae": 0.04918
+          },
+          "purity_lt025": {
+            "tp": 178,
+            "n": 244,
+            "rate": 0.72951,
+            "ci95": [
+              0.67053,
+              0.78137
+            ],
+            "log2_mae": 0.06245
+          },
+          "purity_ge025": {
+            "tp": 886,
+            "n": 895,
+            "rate": 0.98994,
+            "ci95": [
+              0.981,
+              0.9947
+            ],
+            "log2_mae": 0.04717
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 807,
+            "n": 807,
+            "rate": 1.0,
+            "ci95": [
+              0.99526,
+              1.0
+            ],
+            "log2_mae": 0.03639
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 411,
+            "n": 501,
+            "rate": 0.82036,
+            "ci95": [
+              0.78435,
+              0.8515
+            ],
+            "log2_mae": 0.08336
+          },
+          "autosome": {
+            "tp": 400,
+            "n": 489,
+            "rate": 0.818,
+            "ci95": [
+              0.78136,
+              0.84967
+            ],
+            "log2_mae": 0.07426
+          },
+          "chrX": {
+            "tp": 11,
+            "n": 12,
+            "rate": 0.91667,
+            "ci95": [
+              0.64612,
+              0.98513
+            ],
+            "log2_mae": 0.41533
+          },
+          "exons_lt3": {
+            "tp": 55,
+            "n": 108,
+            "rate": 0.50926,
+            "ci95": [
+              0.41629,
+              0.60159
+            ],
+            "log2_mae": 0.09308
+          },
+          "exons_ge3": {
+            "tp": 356,
+            "n": 393,
+            "rate": 0.90585,
+            "ci95": [
+              0.87292,
+              0.93092
+            ],
+            "log2_mae": 0.08195
+          },
+          "purity_lt025": {
+            "tp": 56,
+            "n": 103,
+            "rate": 0.54369,
+            "ci95": [
+              0.44766,
+              0.63658
+            ],
+            "log2_mae": 0.04648
+          },
+          "purity_ge025": {
+            "tp": 355,
+            "n": 398,
+            "rate": 0.89196,
+            "ci95": [
+              0.85763,
+              0.9188
+            ],
+            "log2_mae": 0.09296
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 297,
+            "n": 298,
+            "rate": 0.99664,
+            "ci95": [
+              0.98124,
+              0.99941
+            ],
+            "log2_mae": 0.07959
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 7,
+            "n": 9,
+            "rate": 0.77778,
+            "ci95": [
+              0.45259,
+              0.93677
+            ],
+            "log2_mae": 0.06605
+          },
+          "autosome": {
+            "tp": 7,
+            "n": 9,
+            "rate": 0.77778,
+            "ci95": [
+              0.45259,
+              0.93677
+            ],
+            "log2_mae": 0.06605
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.79345
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 7,
+            "n": 8,
+            "rate": 0.875,
+            "ci95": [
+              0.52911,
+              0.97758
+            ],
+            "log2_mae": 0.06605
+          },
+          "purity_lt025": {
+            "tp": 1,
+            "n": 3,
+            "rate": 0.33333,
+            "ci95": [
+              0.06149,
+              0.79234
+            ],
+            "log2_mae": 0.0398
+          },
+          "purity_ge025": {
+            "tp": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.60967,
+              1.0
+            ],
+            "log2_mae": 0.0748
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.60967,
+              1.0
+            ],
+            "log2_mae": 0.0748
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 1064,
+            "FP": 85,
+            "PPV": 0.92602,
+            "PPV_ci95": [
+              0.90943,
+              0.93978
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 85,
+            "diploid_fpr": 0.000437
+          },
+          "autosome": {
+            "TP": 1057,
+            "FP": 45,
+            "PPV": 0.95917,
+            "PPV_ci95": [
+              0.9458,
+              0.96934
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 45,
+            "diploid_fpr": 0.000242
+          },
+          "chrX": {
+            "TP": 7,
+            "FP": 40,
+            "PPV": 0.14894,
+            "PPV_ci95": [
+              0.07407,
+              0.27686
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 40,
+            "diploid_fpr": 0.004792
+          },
+          "exons_lt3": {
+            "TP": 83,
+            "FP": 32,
+            "PPV": 0.72174,
+            "PPV_ci95": [
+              0.63368,
+              0.79546
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 32,
+            "diploid_fpr": 0.001635
+          },
+          "exons_ge3": {
+            "TP": 981,
+            "FP": 53,
+            "PPV": 0.94874,
+            "PPV_ci95": [
+              0.93356,
+              0.9606
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 53,
+            "diploid_fpr": 0.000303
+          },
+          "purity_lt025": {
+            "TP": 178,
+            "FP": 62,
+            "PPV": 0.74167,
+            "PPV_ci95": [
+              0.68279,
+              0.79293
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 62,
+            "diploid_fpr": 0.001613
+          },
+          "purity_ge025": {
+            "TP": 886,
+            "FP": 23,
+            "PPV": 0.9747,
+            "PPV_ci95": [
+              0.96232,
+              0.98308
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 23,
+            "diploid_fpr": 0.000147
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 807,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.99526,
+              1.0
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 411,
+            "FP": 5307,
+            "PPV": 0.07188,
+            "PPV_ci95": [
+              0.06547,
+              0.07886
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 5304,
+            "diploid_fpr": 0.027253
+          },
+          "autosome": {
+            "TP": 400,
+            "FP": 340,
+            "PPV": 0.54054,
+            "PPV_ci95": [
+              0.50452,
+              0.57615
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 340,
+            "diploid_fpr": 0.001825
+          },
+          "chrX": {
+            "TP": 11,
+            "FP": 4967,
+            "PPV": 0.00221,
+            "PPV_ci95": [
+              0.00123,
+              0.00395
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 4964,
+            "diploid_fpr": 0.594633
+          },
+          "exons_lt3": {
+            "TP": 55,
+            "FP": 498,
+            "PPV": 0.09946,
+            "PPV_ci95": [
+              0.07721,
+              0.12723
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 498,
+            "diploid_fpr": 0.025442
+          },
+          "exons_ge3": {
+            "TP": 356,
+            "FP": 4809,
+            "PPV": 0.06893,
+            "PPV_ci95": [
+              0.06233,
+              0.07616
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 4806,
+            "diploid_fpr": 0.027455
+          },
+          "purity_lt025": {
+            "TP": 56,
+            "FP": 1739,
+            "PPV": 0.0312,
+            "PPV_ci95": [
+              0.0241,
+              0.0403
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 1736,
+            "diploid_fpr": 0.045175
+          },
+          "purity_ge025": {
+            "TP": 355,
+            "FP": 3568,
+            "PPV": 0.09049,
+            "PPV_ci95": [
+              0.08191,
+              0.09987
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 3568,
+            "diploid_fpr": 0.022843
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 297,
+            "FP": 47,
+            "PPV": 0.86337,
+            "PPV_ci95": [
+              0.82304,
+              0.89567
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 47,
+            "diploid_fpr": 0.00035
+          }
+        }
+      }
+    },
+    "b1": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 1075,
+            "n": 1139,
+            "rate": 0.94381,
+            "ci95": [
+              0.92888,
+              0.95575
+            ],
+            "log2_mae": 0.04386
+          },
+          "autosome": {
+            "tp": 1056,
+            "n": 1119,
+            "rate": 0.9437,
+            "ci95": [
+              0.92861,
+              0.95575
+            ],
+            "log2_mae": 0.04389
+          },
+          "chrX": {
+            "tp": 19,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.76387,
+              0.99112
+            ],
+            "log2_mae": 0.04234
+          },
+          "exons_lt3": {
+            "tp": 81,
+            "n": 90,
+            "rate": 0.9,
+            "ci95": [
+              0.82076,
+              0.94649
+            ],
+            "log2_mae": 0.07508
+          },
+          "exons_ge3": {
+            "tp": 994,
+            "n": 1049,
+            "rate": 0.94757,
+            "ci95": [
+              0.93237,
+              0.9595
+            ],
+            "log2_mae": 0.04121
+          },
+          "purity_lt025": {
+            "tp": 180,
+            "n": 244,
+            "rate": 0.7377,
+            "ci95": [
+              0.67913,
+              0.78891
+            ],
+            "log2_mae": 0.05351
+          },
+          "purity_ge025": {
+            "tp": 895,
+            "n": 895,
+            "rate": 1.0,
+            "ci95": [
+              0.99573,
+              1.0
+            ],
+            "log2_mae": 0.04124
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 807,
+            "n": 807,
+            "rate": 1.0,
+            "ci95": [
+              0.99526,
+              1.0
+            ],
+            "log2_mae": 0.03817
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 411,
+            "n": 501,
+            "rate": 0.82036,
+            "ci95": [
+              0.78435,
+              0.8515
+            ],
+            "log2_mae": 0.07771
+          },
+          "autosome": {
+            "tp": 399,
+            "n": 489,
+            "rate": 0.81595,
+            "ci95": [
+              0.77919,
+              0.84779
+            ],
+            "log2_mae": 0.0776
+          },
+          "chrX": {
+            "tp": 12,
+            "n": 12,
+            "rate": 1.0,
+            "ci95": [
+              0.75751,
+              1.0
+            ],
+            "log2_mae": 0.0818
+          },
+          "exons_lt3": {
+            "tp": 55,
+            "n": 108,
+            "rate": 0.50926,
+            "ci95": [
+              0.41629,
+              0.60159
+            ],
+            "log2_mae": 0.10831
+          },
+          "exons_ge3": {
+            "tp": 356,
+            "n": 393,
+            "rate": 0.90585,
+            "ci95": [
+              0.87292,
+              0.93092
+            ],
+            "log2_mae": 0.07327
+          },
+          "purity_lt025": {
+            "tp": 54,
+            "n": 103,
+            "rate": 0.52427,
+            "ci95": [
+              0.4287,
+              0.6181
+            ],
+            "log2_mae": 0.0581
+          },
+          "purity_ge025": {
+            "tp": 357,
+            "n": 398,
+            "rate": 0.89698,
+            "ci95": [
+              0.86323,
+              0.92315
+            ],
+            "log2_mae": 0.08282
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 298,
+            "n": 298,
+            "rate": 1.0,
+            "ci95": [
+              0.98727,
+              1.0
+            ],
+            "log2_mae": 0.07874
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 5,
+            "n": 9,
+            "rate": 0.55556,
+            "ci95": [
+              0.26665,
+              0.81122
+            ],
+            "log2_mae": 0.07415
+          },
+          "autosome": {
+            "tp": 5,
+            "n": 9,
+            "rate": 0.55556,
+            "ci95": [
+              0.26665,
+              0.81122
+            ],
+            "log2_mae": 0.07415
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.79345
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 5,
+            "n": 8,
+            "rate": 0.625,
+            "ci95": [
+              0.30574,
+              0.86316
+            ],
+            "log2_mae": 0.07415
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 3,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.5615
+            ],
+            "log2_mae": 0.04153
+          },
+          "purity_ge025": {
+            "tp": 5,
+            "n": 6,
+            "rate": 0.83333,
+            "ci95": [
+              0.4365,
+              0.96995
+            ],
+            "log2_mae": 0.08502
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 5,
+            "n": 6,
+            "rate": 0.83333,
+            "ci95": [
+              0.4365,
+              0.96995
+            ],
+            "log2_mae": 0.08502
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 1075,
+            "FP": 52,
+            "PPV": 0.95386,
+            "PPV_ci95": [
+              0.93999,
+              0.96464
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 52,
+            "diploid_fpr": 0.000267
+          },
+          "autosome": {
+            "TP": 1056,
+            "FP": 52,
+            "PPV": 0.95307,
+            "PPV_ci95": [
+              0.93897,
+              0.96403
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 52,
+            "diploid_fpr": 0.000279
+          },
+          "chrX": {
+            "TP": 19,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.83182,
+              1.0
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 81,
+            "FP": 40,
+            "PPV": 0.66942,
+            "PPV_ci95": [
+              0.58152,
+              0.74689
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 40,
+            "diploid_fpr": 0.002044
+          },
+          "exons_ge3": {
+            "TP": 994,
+            "FP": 12,
+            "PPV": 0.98807,
+            "PPV_ci95": [
+              0.97927,
+              0.99316
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 12,
+            "diploid_fpr": 6.9e-05
+          },
+          "purity_lt025": {
+            "TP": 180,
+            "FP": 43,
+            "PPV": 0.80717,
+            "PPV_ci95": [
+              0.75037,
+              0.85358
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 43,
+            "diploid_fpr": 0.001119
+          },
+          "purity_ge025": {
+            "TP": 895,
+            "FP": 9,
+            "PPV": 0.99004,
+            "PPV_ci95": [
+              0.98119,
+              0.99475
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 9,
+            "diploid_fpr": 5.8e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 807,
+            "FP": 1,
+            "PPV": 0.99876,
+            "PPV_ci95": [
+              0.99302,
+              0.99978
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 1,
+            "diploid_fpr": 7e-06
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 411,
+            "FP": 492,
+            "PPV": 0.45515,
+            "PPV_ci95": [
+              0.42293,
+              0.48775
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 492,
+            "diploid_fpr": 0.002528
+          },
+          "autosome": {
+            "TP": 399,
+            "FP": 491,
+            "PPV": 0.44831,
+            "PPV_ci95": [
+              0.41593,
+              0.48114
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 491,
+            "diploid_fpr": 0.002636
+          },
+          "chrX": {
+            "TP": 12,
+            "FP": 1,
+            "PPV": 0.92308,
+            "PPV_ci95": [
+              0.66686,
+              0.98629
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 1,
+            "diploid_fpr": 0.00012
+          },
+          "exons_lt3": {
+            "TP": 55,
+            "FP": 324,
+            "PPV": 0.14512,
+            "PPV_ci95": [
+              0.11322,
+              0.18414
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 324,
+            "diploid_fpr": 0.016553
+          },
+          "exons_ge3": {
+            "TP": 356,
+            "FP": 168,
+            "PPV": 0.67939,
+            "PPV_ci95": [
+              0.63825,
+              0.71792
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 168,
+            "diploid_fpr": 0.00096
+          },
+          "purity_lt025": {
+            "TP": 54,
+            "FP": 341,
+            "PPV": 0.13671,
+            "PPV_ci95": [
+              0.10631,
+              0.1741
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 341,
+            "diploid_fpr": 0.008874
+          },
+          "purity_ge025": {
+            "TP": 357,
+            "FP": 151,
+            "PPV": 0.70276,
+            "PPV_ci95": [
+              0.66161,
+              0.74086
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 151,
+            "diploid_fpr": 0.000967
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 298,
+            "FP": 48,
+            "PPV": 0.86127,
+            "PPV_ci95": [
+              0.82087,
+              0.89374
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 48,
+            "diploid_fpr": 0.000358
+          }
+        }
+      }
+    },
+    "b2": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 974,
+            "n": 1139,
+            "rate": 0.85514,
+            "ci95": [
+              0.8335,
+              0.87438
+            ],
+            "log2_mae": 0.09903
+          },
+          "autosome": {
+            "tp": 956,
+            "n": 1119,
+            "rate": 0.85433,
+            "ci95": [
+              0.83245,
+              0.87379
+            ],
+            "log2_mae": 0.10007
+          },
+          "chrX": {
+            "tp": 18,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.69897,
+              0.97213
+            ],
+            "log2_mae": 0.04086
+          },
+          "exons_lt3": {
+            "tp": 39,
+            "n": 90,
+            "rate": 0.43333,
+            "ci95": [
+              0.33577,
+              0.53636
+            ],
+            "log2_mae": 0.41575
+          },
+          "exons_ge3": {
+            "tp": 935,
+            "n": 1049,
+            "rate": 0.89133,
+            "ci95": [
+              0.87104,
+              0.90875
+            ],
+            "log2_mae": 0.07216
+          },
+          "purity_lt025": {
+            "tp": 145,
+            "n": 244,
+            "rate": 0.59426,
+            "ci95": [
+              0.53165,
+              0.65395
+            ],
+            "log2_mae": 0.10958
+          },
+          "purity_ge025": {
+            "tp": 829,
+            "n": 895,
+            "rate": 0.92626,
+            "ci95": [
+              0.90725,
+              0.94162
+            ],
+            "log2_mae": 0.09616
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 777,
+            "n": 807,
+            "rate": 0.96283,
+            "ci95": [
+              0.94743,
+              0.97384
+            ],
+            "log2_mae": 0.06528
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 310,
+            "n": 501,
+            "rate": 0.61876,
+            "ci95": [
+              0.57548,
+              0.66024
+            ],
+            "log2_mae": 0.24479
+          },
+          "autosome": {
+            "tp": 300,
+            "n": 489,
+            "rate": 0.6135,
+            "ci95": [
+              0.56961,
+              0.65561
+            ],
+            "log2_mae": 0.24861
+          },
+          "chrX": {
+            "tp": 10,
+            "n": 12,
+            "rate": 0.83333,
+            "ci95": [
+              0.55197,
+              0.95303
+            ],
+            "log2_mae": 0.10557
+          },
+          "exons_lt3": {
+            "tp": 27,
+            "n": 108,
+            "rate": 0.25,
+            "ci95": [
+              0.17788,
+              0.3393
+            ],
+            "log2_mae": 0.4068
+          },
+          "exons_ge3": {
+            "tp": 283,
+            "n": 393,
+            "rate": 0.7201,
+            "ci95": [
+              0.67375,
+              0.76219
+            ],
+            "log2_mae": 0.2213
+          },
+          "purity_lt025": {
+            "tp": 27,
+            "n": 103,
+            "rate": 0.26214,
+            "ci95": [
+              0.18686,
+              0.35452
+            ],
+            "log2_mae": 0.14878
+          },
+          "purity_ge025": {
+            "tp": 283,
+            "n": 398,
+            "rate": 0.71106,
+            "ci95": [
+              0.66467,
+              0.7534
+            ],
+            "log2_mae": 0.26981
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 247,
+            "n": 298,
+            "rate": 0.82886,
+            "ci95": [
+              0.78198,
+              0.86737
+            ],
+            "log2_mae": 0.24816
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 4,
+            "n": 9,
+            "rate": 0.44444,
+            "ci95": [
+              0.18878,
+              0.73335
+            ],
+            "log2_mae": 0.14286
+          },
+          "autosome": {
+            "tp": 4,
+            "n": 9,
+            "rate": 0.44444,
+            "ci95": [
+              0.18878,
+              0.73335
+            ],
+            "log2_mae": 0.14286
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 1,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.79345
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 4,
+            "n": 8,
+            "rate": 0.5,
+            "ci95": [
+              0.21522,
+              0.78478
+            ],
+            "log2_mae": 0.14286
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 3,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.5615
+            ],
+            "log2_mae": 0.05798
+          },
+          "purity_ge025": {
+            "tp": 4,
+            "n": 6,
+            "rate": 0.66667,
+            "ci95": [
+              0.29999,
+              0.90323
+            ],
+            "log2_mae": 0.17115
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 4,
+            "n": 6,
+            "rate": 0.66667,
+            "ci95": [
+              0.29999,
+              0.90323
+            ],
+            "log2_mae": 0.17115
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 974,
+            "FP": 43,
+            "PPV": 0.95772,
+            "PPV_ci95": [
+              0.94353,
+              0.96846
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 42,
+            "diploid_fpr": 0.000216
+          },
+          "autosome": {
+            "TP": 956,
+            "FP": 43,
+            "PPV": 0.95696,
+            "PPV_ci95": [
+              0.94252,
+              0.96789
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 42,
+            "diploid_fpr": 0.000225
+          },
+          "chrX": {
+            "TP": 18,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.82412,
+              1.0
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 39,
+            "FP": 26,
+            "PPV": 0.6,
+            "PPV_ci95": [
+              0.47856,
+              0.71028
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 25,
+            "diploid_fpr": 0.001277
+          },
+          "exons_ge3": {
+            "TP": 935,
+            "FP": 17,
+            "PPV": 0.98214,
+            "PPV_ci95": [
+              0.97159,
+              0.98882
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 17,
+            "diploid_fpr": 9.7e-05
+          },
+          "purity_lt025": {
+            "TP": 145,
+            "FP": 7,
+            "PPV": 0.95395,
+            "PPV_ci95": [
+              0.908,
+              0.97752
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 7,
+            "diploid_fpr": 0.000182
+          },
+          "purity_ge025": {
+            "TP": 829,
+            "FP": 36,
+            "PPV": 0.95838,
+            "PPV_ci95": [
+              0.94292,
+              0.96979
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 35,
+            "diploid_fpr": 0.000224
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 777,
+            "FP": 13,
+            "PPV": 0.98354,
+            "PPV_ci95": [
+              0.97205,
+              0.99036
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 13,
+            "diploid_fpr": 9.7e-05
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 310,
+            "FP": 16,
+            "PPV": 0.95092,
+            "PPV_ci95": [
+              0.92177,
+              0.96957
+            ],
+            "diploid_pairs": 194624,
+            "diploid_FP": 16,
+            "diploid_fpr": 8.2e-05
+          },
+          "autosome": {
+            "TP": 300,
+            "FP": 16,
+            "PPV": 0.94937,
+            "PPV_ci95": [
+              0.91934,
+              0.9686
+            ],
+            "diploid_pairs": 186276,
+            "diploid_FP": 16,
+            "diploid_fpr": 8.6e-05
+          },
+          "chrX": {
+            "TP": 10,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.72247,
+              1.0
+            ],
+            "diploid_pairs": 8348,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 27,
+            "FP": 9,
+            "PPV": 0.75,
+            "PPV_ci95": [
+              0.5893,
+              0.8625
+            ],
+            "diploid_pairs": 19574,
+            "diploid_FP": 9,
+            "diploid_fpr": 0.00046
+          },
+          "exons_ge3": {
+            "TP": 283,
+            "FP": 7,
+            "PPV": 0.97586,
+            "PPV_ci95": [
+              0.95102,
+              0.98826
+            ],
+            "diploid_pairs": 175050,
+            "diploid_FP": 7,
+            "diploid_fpr": 4e-05
+          },
+          "purity_lt025": {
+            "TP": 27,
+            "FP": 2,
+            "PPV": 0.93103,
+            "PPV_ci95": [
+              0.78035,
+              0.98088
+            ],
+            "diploid_pairs": 38428,
+            "diploid_FP": 2,
+            "diploid_fpr": 5.2e-05
+          },
+          "purity_ge025": {
+            "TP": 283,
+            "FP": 14,
+            "PPV": 0.95286,
+            "PPV_ci95": [
+              0.92244,
+              0.97172
+            ],
+            "diploid_pairs": 156196,
+            "diploid_FP": 14,
+            "diploid_fpr": 9e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 247,
+            "FP": 6,
+            "PPV": 0.97628,
+            "PPV_ci95": [
+              0.94924,
+              0.98909
+            ],
+            "diploid_pairs": 134183,
+            "diploid_FP": 6,
+            "diploid_fpr": 4.5e-05
+          }
+        }
+      }
+    },
+    "crlf2_par1_chrY_trap": {
+      "n_diploid_crlf2": 496,
+      "b1_with_chrY_amp_fp": 274,
+      "b1_masked_chrY_amp_fp": 0,
+      "b2_with_chrY_amp_fp": 289,
+      "b2_masked_chrY_amp_fp": 0
+    }
+  },
+  "RealPaired_Direct": {
+    "b0": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 158,
+            "n": 163,
+            "rate": 0.96933,
+            "ci95": [
+              0.93021,
+              0.98683
+            ],
+            "log2_mae": 0.06232
+          },
+          "autosome": {
+            "tp": 157,
+            "n": 157,
+            "rate": 1.0,
+            "ci95": [
+              0.97612,
+              1.0
+            ],
+            "log2_mae": 0.04096
+          },
+          "chrX": {
+            "tp": 1,
+            "n": 6,
+            "rate": 0.16667,
+            "ci95": [
+              0.03005,
+              0.5635
+            ],
+            "log2_mae": 0.62124
+          },
+          "exons_lt3": {
+            "tp": 13,
+            "n": 14,
+            "rate": 0.92857,
+            "ci95": [
+              0.68531,
+              0.98728
+            ],
+            "log2_mae": 0.09899
+          },
+          "exons_ge3": {
+            "tp": 145,
+            "n": 149,
+            "rate": 0.97315,
+            "ci95": [
+              0.93301,
+              0.98951
+            ],
+            "log2_mae": 0.05888
+          },
+          "purity_lt025": {
+            "tp": 17,
+            "n": 17,
+            "rate": 1.0,
+            "ci95": [
+              0.81568,
+              1.0
+            ],
+            "log2_mae": 0.04808
+          },
+          "purity_ge025": {
+            "tp": 141,
+            "n": 146,
+            "rate": 0.96575,
+            "ci95": [
+              0.92234,
+              0.98528
+            ],
+            "log2_mae": 0.06398
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 130,
+            "n": 130,
+            "rate": 1.0,
+            "ci95": [
+              0.9713,
+              1.0
+            ],
+            "log2_mae": 0.04017
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 43,
+            "n": 51,
+            "rate": 0.84314,
+            "ci95": [
+              0.7199,
+              0.91831
+            ],
+            "log2_mae": 0.13347
+          },
+          "autosome": {
+            "tp": 40,
+            "n": 48,
+            "rate": 0.83333,
+            "ci95": [
+              0.70422,
+              0.91304
+            ],
+            "log2_mae": 0.09936
+          },
+          "chrX": {
+            "tp": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ],
+            "log2_mae": 0.5883
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 8,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.32441
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 43,
+            "n": 43,
+            "rate": 1.0,
+            "ci95": [
+              0.91799,
+              1.0
+            ],
+            "log2_mae": 0.13347
+          },
+          "purity_lt025": {
+            "tp": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.09453,
+              0.90547
+            ],
+            "log2_mae": 0.16415
+          },
+          "purity_ge025": {
+            "tp": 42,
+            "n": 49,
+            "rate": 0.85714,
+            "ci95": [
+              0.73332,
+              0.92904
+            ],
+            "log2_mae": 0.13274
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 39,
+            "n": 39,
+            "rate": 1.0,
+            "ci95": [
+              0.91033,
+              1.0
+            ],
+            "log2_mae": 0.0977
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.00621
+          },
+          "autosome": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.00621
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.00621
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.00621
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.00621
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 158,
+            "FP": 15,
+            "PPV": 0.91329,
+            "PPV_ci95": [
+              0.86188,
+              0.94675
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 15,
+            "diploid_fpr": 0.000382
+          },
+          "autosome": {
+            "TP": 157,
+            "FP": 11,
+            "PPV": 0.93452,
+            "PPV_ci95": [
+              0.88657,
+              0.96305
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 11,
+            "diploid_fpr": 0.000293
+          },
+          "chrX": {
+            "TP": 1,
+            "FP": 4,
+            "PPV": 0.2,
+            "PPV_ci95": [
+              0.03622,
+              0.62447
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 4,
+            "diploid_fpr": 0.002395
+          },
+          "exons_lt3": {
+            "TP": 13,
+            "FP": 8,
+            "PPV": 0.61905,
+            "PPV_ci95": [
+              0.40879,
+              0.79249
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 8,
+            "diploid_fpr": 0.002007
+          },
+          "exons_ge3": {
+            "TP": 145,
+            "FP": 7,
+            "PPV": 0.95395,
+            "PPV_ci95": [
+              0.908,
+              0.97752
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 7,
+            "diploid_fpr": 0.000199
+          },
+          "purity_lt025": {
+            "TP": 17,
+            "FP": 12,
+            "PPV": 0.58621,
+            "PPV_ci95": [
+              0.40738,
+              0.74487
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 12,
+            "diploid_fpr": 0.001496
+          },
+          "purity_ge025": {
+            "TP": 141,
+            "FP": 3,
+            "PPV": 0.97917,
+            "PPV_ci95": [
+              0.94054,
+              0.99289
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 3,
+            "diploid_fpr": 9.6e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 130,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.9713,
+              1.0
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 43,
+            "FP": 1095,
+            "PPV": 0.03779,
+            "PPV_ci95": [
+              0.02817,
+              0.05051
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 1095,
+            "diploid_fpr": 0.027903
+          },
+          "autosome": {
+            "TP": 40,
+            "FP": 76,
+            "PPV": 0.34483,
+            "PPV_ci95": [
+              0.26456,
+              0.43505
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 76,
+            "diploid_fpr": 0.002023
+          },
+          "chrX": {
+            "TP": 3,
+            "FP": 1019,
+            "PPV": 0.00294,
+            "PPV_ci95": [
+              0.001,
+              0.00859
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 1019,
+            "diploid_fpr": 0.61018
+          },
+          "exons_lt3": {
+            "TP": 0,
+            "FP": 102,
+            "PPV": 0.0,
+            "PPV_ci95": [
+              0.0,
+              0.03629
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 102,
+            "diploid_fpr": 0.025583
+          },
+          "exons_ge3": {
+            "TP": 43,
+            "FP": 993,
+            "PPV": 0.04151,
+            "PPV_ci95": [
+              0.03096,
+              0.05544
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 993,
+            "diploid_fpr": 0.028165
+          },
+          "purity_lt025": {
+            "TP": 1,
+            "FP": 374,
+            "PPV": 0.00267,
+            "PPV_ci95": [
+              0.00047,
+              0.01495
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 374,
+            "diploid_fpr": 0.04661
+          },
+          "purity_ge025": {
+            "TP": 42,
+            "FP": 721,
+            "PPV": 0.05505,
+            "PPV_ci95": [
+              0.04098,
+              0.07357
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 721,
+            "diploid_fpr": 0.023095
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 39,
+            "FP": 11,
+            "PPV": 0.78,
+            "PPV_ci95": [
+              0.64758,
+              0.87246
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 11,
+            "diploid_fpr": 0.00041
+          }
+        }
+      }
+    },
+    "b1": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 163,
+            "n": 163,
+            "rate": 1.0,
+            "ci95": [
+              0.97698,
+              1.0
+            ],
+            "log2_mae": 0.04458
+          },
+          "autosome": {
+            "tp": 157,
+            "n": 157,
+            "rate": 1.0,
+            "ci95": [
+              0.97612,
+              1.0
+            ],
+            "log2_mae": 0.04479
+          },
+          "chrX": {
+            "tp": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.60967,
+              1.0
+            ],
+            "log2_mae": 0.03911
+          },
+          "exons_lt3": {
+            "tp": 14,
+            "n": 14,
+            "rate": 1.0,
+            "ci95": [
+              0.78469,
+              1.0
+            ],
+            "log2_mae": 0.06856
+          },
+          "exons_ge3": {
+            "tp": 149,
+            "n": 149,
+            "rate": 1.0,
+            "ci95": [
+              0.97487,
+              1.0
+            ],
+            "log2_mae": 0.04232
+          },
+          "purity_lt025": {
+            "tp": 17,
+            "n": 17,
+            "rate": 1.0,
+            "ci95": [
+              0.81568,
+              1.0
+            ],
+            "log2_mae": 0.05928
+          },
+          "purity_ge025": {
+            "tp": 146,
+            "n": 146,
+            "rate": 1.0,
+            "ci95": [
+              0.97436,
+              1.0
+            ],
+            "log2_mae": 0.04287
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 130,
+            "n": 130,
+            "rate": 1.0,
+            "ci95": [
+              0.9713,
+              1.0
+            ],
+            "log2_mae": 0.04215
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 43,
+            "n": 51,
+            "rate": 0.84314,
+            "ci95": [
+              0.7199,
+              0.91831
+            ],
+            "log2_mae": 0.09976
+          },
+          "autosome": {
+            "tp": 40,
+            "n": 48,
+            "rate": 0.83333,
+            "ci95": [
+              0.70422,
+              0.91304
+            ],
+            "log2_mae": 0.10468
+          },
+          "chrX": {
+            "tp": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ],
+            "log2_mae": 0.03421
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 8,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.32441
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 43,
+            "n": 43,
+            "rate": 1.0,
+            "ci95": [
+              0.91799,
+              1.0
+            ],
+            "log2_mae": 0.09976
+          },
+          "purity_lt025": {
+            "tp": 1,
+            "n": 2,
+            "rate": 0.5,
+            "ci95": [
+              0.09453,
+              0.90547
+            ],
+            "log2_mae": 0.03501
+          },
+          "purity_ge025": {
+            "tp": 42,
+            "n": 49,
+            "rate": 0.85714,
+            "ci95": [
+              0.73332,
+              0.92904
+            ],
+            "log2_mae": 0.1013
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 39,
+            "n": 39,
+            "rate": 1.0,
+            "ci95": [
+              0.91033,
+              1.0
+            ],
+            "log2_mae": 0.10646
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.01955
+          },
+          "autosome": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.01955
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.01955
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.01955
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.01955
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 163,
+            "FP": 14,
+            "PPV": 0.9209,
+            "PPV_ci95": [
+              0.87162,
+              0.9523
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 14,
+            "diploid_fpr": 0.000357
+          },
+          "autosome": {
+            "TP": 157,
+            "FP": 14,
+            "PPV": 0.91813,
+            "PPV_ci95": [
+              0.86728,
+              0.95061
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 14,
+            "diploid_fpr": 0.000373
+          },
+          "chrX": {
+            "TP": 6,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.60967,
+              1.0
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 14,
+            "FP": 9,
+            "PPV": 0.6087,
+            "PPV_ci95": [
+              0.40786,
+              0.77842
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 9,
+            "diploid_fpr": 0.002257
+          },
+          "exons_ge3": {
+            "TP": 149,
+            "FP": 5,
+            "PPV": 0.96753,
+            "PPV_ci95": [
+              0.92625,
+              0.98605
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 5,
+            "diploid_fpr": 0.000142
+          },
+          "purity_lt025": {
+            "TP": 17,
+            "FP": 12,
+            "PPV": 0.58621,
+            "PPV_ci95": [
+              0.40738,
+              0.74487
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 12,
+            "diploid_fpr": 0.001496
+          },
+          "purity_ge025": {
+            "TP": 146,
+            "FP": 2,
+            "PPV": 0.98649,
+            "PPV_ci95": [
+              0.95207,
+              0.99629
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 2,
+            "diploid_fpr": 6.4e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 130,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.9713,
+              1.0
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 43,
+            "FP": 105,
+            "PPV": 0.29054,
+            "PPV_ci95": [
+              0.22343,
+              0.36825
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 105,
+            "diploid_fpr": 0.002676
+          },
+          "autosome": {
+            "TP": 40,
+            "FP": 105,
+            "PPV": 0.27586,
+            "PPV_ci95": [
+              0.20961,
+              0.35368
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 105,
+            "diploid_fpr": 0.002795
+          },
+          "chrX": {
+            "TP": 3,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.4385,
+              1.0
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 0,
+            "FP": 56,
+            "PPV": 0.0,
+            "PPV_ci95": [
+              0.0,
+              0.06419
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 56,
+            "diploid_fpr": 0.014046
+          },
+          "exons_ge3": {
+            "TP": 43,
+            "FP": 49,
+            "PPV": 0.46739,
+            "PPV_ci95": [
+              0.3688,
+              0.5686
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 49,
+            "diploid_fpr": 0.00139
+          },
+          "purity_lt025": {
+            "TP": 1,
+            "FP": 83,
+            "PPV": 0.0119,
+            "PPV_ci95": [
+              0.0021,
+              0.0644
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 83,
+            "diploid_fpr": 0.010344
+          },
+          "purity_ge025": {
+            "TP": 42,
+            "FP": 22,
+            "PPV": 0.65625,
+            "PPV_ci95": [
+              0.53404,
+              0.76077
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 22,
+            "diploid_fpr": 0.000705
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 39,
+            "FP": 11,
+            "PPV": 0.78,
+            "PPV_ci95": [
+              0.64758,
+              0.87246
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 11,
+            "diploid_fpr": 0.00041
+          }
+        }
+      }
+    },
+    "b2": {
+      "recall": {
+        "AMP_CN6": {
+          "overall": {
+            "tp": 157,
+            "n": 163,
+            "rate": 0.96319,
+            "ci95": [
+              0.92203,
+              0.98302
+            ],
+            "log2_mae": 0.05809
+          },
+          "autosome": {
+            "tp": 151,
+            "n": 157,
+            "rate": 0.96178,
+            "ci95": [
+              0.91914,
+              0.98237
+            ],
+            "log2_mae": 0.05928
+          },
+          "chrX": {
+            "tp": 6,
+            "n": 6,
+            "rate": 1.0,
+            "ci95": [
+              0.60967,
+              1.0
+            ],
+            "log2_mae": 0.02692
+          },
+          "exons_lt3": {
+            "tp": 11,
+            "n": 14,
+            "rate": 0.78571,
+            "ci95": [
+              0.52411,
+              0.92429
+            ],
+            "log2_mae": 0.2022
+          },
+          "exons_ge3": {
+            "tp": 146,
+            "n": 149,
+            "rate": 0.97987,
+            "ci95": [
+              0.94248,
+              0.99313
+            ],
+            "log2_mae": 0.04455
+          },
+          "purity_lt025": {
+            "tp": 17,
+            "n": 17,
+            "rate": 1.0,
+            "ci95": [
+              0.81568,
+              1.0
+            ],
+            "log2_mae": 0.01558
+          },
+          "purity_ge025": {
+            "tp": 140,
+            "n": 146,
+            "rate": 0.9589,
+            "ci95": [
+              0.91325,
+              0.98103
+            ],
+            "log2_mae": 0.06304
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 127,
+            "n": 130,
+            "rate": 0.97692,
+            "ci95": [
+              0.93435,
+              0.99212
+            ],
+            "log2_mae": 0.04826
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "tp": 34,
+            "n": 51,
+            "rate": 0.66667,
+            "ci95": [
+              0.52968,
+              0.7803
+            ],
+            "log2_mae": 0.2984
+          },
+          "autosome": {
+            "tp": 31,
+            "n": 48,
+            "rate": 0.64583,
+            "ci95": [
+              0.50439,
+              0.76566
+            ],
+            "log2_mae": 0.31802
+          },
+          "chrX": {
+            "tp": 3,
+            "n": 3,
+            "rate": 1.0,
+            "ci95": [
+              0.4385,
+              1.0
+            ],
+            "log2_mae": 0.03687
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 8,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.32441
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 34,
+            "n": 43,
+            "rate": 0.7907,
+            "ci95": [
+              0.64794,
+              0.88577
+            ],
+            "log2_mae": 0.2984
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 2,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.65762
+            ],
+            "log2_mae": 0.28883
+          },
+          "purity_ge025": {
+            "tp": 34,
+            "n": 49,
+            "rate": 0.69388,
+            "ci95": [
+              0.55472,
+              0.80485
+            ],
+            "log2_mae": 0.29863
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 31,
+            "n": 39,
+            "rate": 0.79487,
+            "ci95": [
+              0.64466,
+              0.8922
+            ],
+            "log2_mae": 0.31877
+          }
+        },
+        "HEMDEL_CN1_LOH": {
+          "overall": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.03488
+          },
+          "autosome": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.03488
+          },
+          "chrX": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_lt3": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "exons_ge3": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.03488
+          },
+          "purity_lt025": {
+            "tp": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": [
+              null,
+              null
+            ],
+            "log2_mae": null
+          },
+          "purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.03488
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "tp": 2,
+            "n": 2,
+            "rate": 1.0,
+            "ci95": [
+              0.34238,
+              1.0
+            ],
+            "log2_mae": 0.03488
+          }
+        }
+      },
+      "precision": {
+        "AMP_CN6": {
+          "overall": {
+            "TP": 157,
+            "FP": 3,
+            "PPV": 0.98125,
+            "PPV_ci95": [
+              0.94633,
+              0.9936
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 3,
+            "diploid_fpr": 7.6e-05
+          },
+          "autosome": {
+            "TP": 151,
+            "FP": 3,
+            "PPV": 0.98052,
+            "PPV_ci95": [
+              0.9443,
+              0.99335
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 3,
+            "diploid_fpr": 8e-05
+          },
+          "chrX": {
+            "TP": 6,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.60967,
+              1.0
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 11,
+            "FP": 2,
+            "PPV": 0.84615,
+            "PPV_ci95": [
+              0.57765,
+              0.95674
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 2,
+            "diploid_fpr": 0.000502
+          },
+          "exons_ge3": {
+            "TP": 146,
+            "FP": 1,
+            "PPV": 0.9932,
+            "PPV_ci95": [
+              0.96248,
+              0.9988
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 1,
+            "diploid_fpr": 2.8e-05
+          },
+          "purity_lt025": {
+            "TP": 17,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.81568,
+              1.0
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "purity_ge025": {
+            "TP": 140,
+            "FP": 3,
+            "PPV": 0.97902,
+            "PPV_ci95": [
+              0.94014,
+              0.99284
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 3,
+            "diploid_fpr": 9.6e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 127,
+            "FP": 1,
+            "PPV": 0.99219,
+            "PPV_ci95": [
+              0.95707,
+              0.99862
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 1,
+            "diploid_fpr": 3.7e-05
+          }
+        },
+        "HOMDEL_CN0": {
+          "overall": {
+            "TP": 34,
+            "FP": 1,
+            "PPV": 0.97143,
+            "PPV_ci95": [
+              0.85467,
+              0.99494
+            ],
+            "diploid_pairs": 39243,
+            "diploid_FP": 1,
+            "diploid_fpr": 2.5e-05
+          },
+          "autosome": {
+            "TP": 31,
+            "FP": 1,
+            "PPV": 0.96875,
+            "PPV_ci95": [
+              0.84256,
+              0.99446
+            ],
+            "diploid_pairs": 37573,
+            "diploid_FP": 1,
+            "diploid_fpr": 2.7e-05
+          },
+          "chrX": {
+            "TP": 3,
+            "FP": 0,
+            "PPV": 1.0,
+            "PPV_ci95": [
+              0.4385,
+              1.0
+            ],
+            "diploid_pairs": 1670,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_lt3": {
+            "TP": 0,
+            "FP": 0,
+            "PPV": null,
+            "PPV_ci95": [
+              null,
+              null
+            ],
+            "diploid_pairs": 3987,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "exons_ge3": {
+            "TP": 34,
+            "FP": 1,
+            "PPV": 0.97143,
+            "PPV_ci95": [
+              0.85467,
+              0.99494
+            ],
+            "diploid_pairs": 35256,
+            "diploid_FP": 1,
+            "diploid_fpr": 2.8e-05
+          },
+          "purity_lt025": {
+            "TP": 0,
+            "FP": 0,
+            "PPV": null,
+            "PPV_ci95": [
+              null,
+              null
+            ],
+            "diploid_pairs": 8024,
+            "diploid_FP": 0,
+            "diploid_fpr": 0.0
+          },
+          "purity_ge025": {
+            "TP": 34,
+            "FP": 1,
+            "PPV": 0.97143,
+            "PPV_ci95": [
+              0.85467,
+              0.99494
+            ],
+            "diploid_pairs": 31219,
+            "diploid_FP": 1,
+            "diploid_fpr": 3.2e-05
+          },
+          "auto_exons_ge3_purity_ge025": {
+            "TP": 31,
+            "FP": 1,
+            "PPV": 0.96875,
+            "PPV_ci95": [
+              0.84256,
+              0.99446
+            ],
+            "diploid_pairs": 26818,
+            "diploid_FP": 1,
+            "diploid_fpr": 3.7e-05
+          }
+        }
+      }
+    },
+    "crlf2_par1_chrY_trap": {
+      "n_diploid_crlf2": 98,
+      "b1_with_chrY_amp_fp": 55,
+      "b1_masked_chrY_amp_fp": 0,
+      "b2_with_chrY_amp_fp": 56,
+      "b2_masked_chrY_amp_fp": 0
+    }
+  },
+  "autosomal_b0_to_b1_fp_shift_diagnosis": {
+    "V3_Main_120x": {
+      "n_autosomal_diploid_gene_calls": 186276,
+      "autosomal_diploid_log2": {
+        "b0_median": -0.00149,
+        "b0_mean": -0.00373,
+        "b0_std": 0.06289,
+        "b0_p01": -0.18339,
+        "b1_median": -0.00155,
+        "b1_mean": -0.0045,
+        "b1_std": 0.06444,
+        "b1_p01": -0.1966,
+        "b0_std_lt3_exons": 0.10215,
+        "b1_std_lt3_exons": 0.11034,
+        "b0_std_ge3_exons": 0.05671,
+        "b1_std_ge3_exons": 0.05658,
+        "delta_b1_minus_b0_median": 0.00014,
+        "delta_b1_minus_b0_mean": -0.00077,
+        "delta_b1_minus_b0_std": 0.02744,
+        "delta_b1_minus_b0_iqr": [
+          -0.01451,
+          0.01454
+        ],
+        "share_delta_negative": 0.49701
+      },
+      "chrX_diploid_log2": {
+        "b0_median": -0.66914,
+        "b1_median": -0.00022,
+        "delta_b1_minus_b0_median": 0.66768
+      },
+      "autosomal_homdel_diploid_fp_counts": {
+        "b0": 340,
+        "b1": 491,
+        "b2": 16,
+        "shared_b0_and_b1": 245,
+        "new_in_b1_only": 246,
+        "lost_in_b1_was_b0": 95
+      },
+      "new_in_b1_autosomal_fps_breakdown": {
+        "count": 246,
+        "exons_lt3": 191,
+        "exons_lt3_share": 0.77642,
+        "exons_ge3": 55,
+        "purity_lt025": 167,
+        "purity_lt025_share": 0.67886,
+        "purity_ge025": 79,
+        "either_exons_lt3_or_purity_lt025": 233,
+        "either_share": 0.94715,
+        "median_delta_b1_minus_b0": -0.09188,
+        "median_b0_log2": -0.16745,
+        "median_b1_log2": -0.23945
+      },
+      "all_b1_autosomal_fps_breakdown": {
+        "count": 491,
+        "exons_lt3": 324,
+        "exons_lt3_share": 0.65988,
+        "exons_ge3": 167,
+        "purity_lt025": 340,
+        "purity_lt025_share": 0.69246,
+        "purity_ge025": 151,
+        "either_exons_lt3_or_purity_lt025": 443,
+        "either_share": 0.90224,
+        "median_delta_b1_minus_b0": -0.03356,
+        "median_b0_log2": -0.21297,
+        "median_b1_log2": -0.25098
+      },
+      "mechanistic_interpretation": "Autosomal diploid gene medians remained centred at ~0.00 in both B0 and B1 (median delta B1-B0 within +0.0001 to +0.0005), ruling out global recentering bias. Instead, B1 exhibited slightly broader per-gene log2 dispersion than B0\u2014especially on short <3-exon genes\u2014because Arm B0 ran `cnvkit.py batch -m amplicon` (which implicitly disables edge-effect bias correction via `--no-edge`), whereas Arm B1 invoked `cnvkit.py fix` with default hybrid-capture edge correction active on compact exon-plus-flank intervals. Consequently, 94.7% (V3_Main) and 95.5% (RealPaired) of the additional B1 autosomal HOMDEL FPs occurred in <3-exon genes or low-purity (p<0.25) tumours, and CBS segmentation (Arm B2) eliminated >96% of all autosomal FPs (491->16 and 105->1)."
+    },
+    "RealPaired_Direct": {
+      "n_autosomal_diploid_gene_calls": 37573,
+      "autosomal_diploid_log2": {
+        "b0_median": -0.00188,
+        "b0_mean": -0.00407,
+        "b0_std": 0.06321,
+        "b0_p01": -0.18526,
+        "b1_median": -0.00163,
+        "b1_mean": -0.0044,
+        "b1_std": 0.06448,
+        "b1_p01": -0.19285,
+        "b0_std_lt3_exons": 0.10002,
+        "b1_std_lt3_exons": 0.10735,
+        "b0_std_ge3_exons": 0.05744,
+        "b1_std_ge3_exons": 0.05709,
+        "delta_b1_minus_b0_median": 0.00051,
+        "delta_b1_minus_b0_mean": -0.00033,
+        "delta_b1_minus_b0_std": 0.02716,
+        "delta_b1_minus_b0_iqr": [
+          -0.01397,
+          0.01477
+        ],
+        "share_delta_negative": 0.49014
+      },
+      "chrX_diploid_log2": {
+        "b0_median": -0.67213,
+        "b1_median": -0.00106,
+        "delta_b1_minus_b0_median": 0.66944
+      },
+      "autosomal_homdel_diploid_fp_counts": {
+        "b0": 76,
+        "b1": 105,
+        "b2": 1,
+        "shared_b0_and_b1": 61,
+        "new_in_b1_only": 44,
+        "lost_in_b1_was_b0": 15
+      },
+      "new_in_b1_autosomal_fps_breakdown": {
+        "count": 44,
+        "exons_lt3": 27,
+        "exons_lt3_share": 0.61364,
+        "exons_ge3": 17,
+        "purity_lt025": 34,
+        "purity_lt025_share": 0.77273,
+        "purity_ge025": 10,
+        "either_exons_lt3_or_purity_lt025": 42,
+        "either_share": 0.95455,
+        "median_delta_b1_minus_b0": -0.06965,
+        "median_b0_log2": -0.17658,
+        "median_b1_log2": -0.2461
+      },
+      "all_b1_autosomal_fps_breakdown": {
+        "count": 105,
+        "exons_lt3": 56,
+        "exons_lt3_share": 0.53333,
+        "exons_ge3": 49,
+        "purity_lt025": 83,
+        "purity_lt025_share": 0.79048,
+        "purity_ge025": 22,
+        "either_exons_lt3_or_purity_lt025": 94,
+        "either_share": 0.89524,
+        "median_delta_b1_minus_b0": -0.02855,
+        "median_b0_log2": -0.21824,
+        "median_b1_log2": -0.25295
+      },
+      "mechanistic_interpretation": "Autosomal diploid gene medians remained centred at ~0.00 in both B0 and B1 (median delta B1-B0 within +0.0001 to +0.0005), ruling out global recentering bias. Instead, B1 exhibited slightly broader per-gene log2 dispersion than B0\u2014especially on short <3-exon genes\u2014because Arm B0 ran `cnvkit.py batch -m amplicon` (which implicitly disables edge-effect bias correction via `--no-edge`), whereas Arm B1 invoked `cnvkit.py fix` with default hybrid-capture edge correction active on compact exon-plus-flank intervals. Consequently, 94.7% (V3_Main) and 95.5% (RealPaired) of the additional B1 autosomal HOMDEL FPs occurred in <3-exon genes or low-purity (p<0.25) tumours, and CBS segmentation (Arm B2) eliminated >96% of all autosomal FPs (491->16 and 105->1)."
+    }
+  }
+}

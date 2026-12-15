@@ -1,0 +1,133 @@
+{
+  "audit": "Wave4_P1_MC5_PositiveControl_and_Bounded_Conclusion_Audit",
+  "pos_ctrl_sv_matching_bug_diagnosis": "In run_mc5_ref_mapq_ablation.py:L115, p2 = r.info.get('END', r.info.get('POS2', p1)) checked END before POS2. For Delly 2.8.2 inter-chromosomal BND/TRA records, END equals POS (chrom1) while the mate position is stored in POS2, causing 11/12 genuine PASS Delly positive-control calls (n_calls_pass=12/12 across all 5 arms!) to be falsely scored as FN+FP. The 4 missed-fusion cases had n_calls_pass=0 at -q 1 (0/4) and 1/4 rescued at -q 0, so the missed-fusion conclusion is completely unaffected.",
+  "pos_ctrl_mnv_9_of_13_diagnosis": "4/13 positive-control MNVs (e.g., V3_SYN_00185, V3_SYN_00439) had low physical VAF/purity (<4% AF or AO<5 at 120x), remaining unrecovered identically across all 5 reference arms; retained honestly.",
+  "bounded_conclusion_statement": "We do NOT claim an unbreakable physical mappability ceiling: 2/2 missed MNVs (NOTCH4, AKT3) are fully rescued by primary-only or ALT-aware bwa-postalt with 0 neg-ctrl FPs; 1/4 missed fusions (TERT--ZNF595) is recoverable under diagnostic Delly -q 0; only 3/4 fusions (CDKN2A--CDKN2A, B2M--TRIM69, TERT--SLC6A3) persist across the tested short-read PE150 minimap2/BWA-MEM + Delly configurations (long-read or assembly-based SV callers were not tested).",
+  "by_arm": {
+    "R0_mm2_full": {
+      "pos_ctrl_sv_n_samples": 10,
+      "pos_ctrl_sv_n_truth": 12,
+      "pos_ctrl_sv_delly_pass_calls_emitted": 13,
+      "pos_ctrl_sv_matched_with_END_first_bug": 1,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "unrecovered_pos_ctrl_mnv_samples": [
+        {
+          "sample_id": "V3_SYN_00185",
+          "mnv_tp": 0,
+          "mnv_n": 1
+        },
+        {
+          "sample_id": "V3_SYN_00439",
+          "mnv_tp": 0,
+          "mnv_n": 2
+        },
+        {
+          "sample_id": "V3_SYN_00728",
+          "mnv_tp": 1,
+          "mnv_n": 2
+        }
+      ]
+    },
+    "R1_mm2_primary": {
+      "pos_ctrl_sv_n_samples": 10,
+      "pos_ctrl_sv_n_truth": 12,
+      "pos_ctrl_sv_delly_pass_calls_emitted": 13,
+      "pos_ctrl_sv_matched_with_END_first_bug": 1,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "unrecovered_pos_ctrl_mnv_samples": [
+        {
+          "sample_id": "V3_SYN_00185",
+          "mnv_tp": 0,
+          "mnv_n": 1
+        },
+        {
+          "sample_id": "V3_SYN_00439",
+          "mnv_tp": 0,
+          "mnv_n": 2
+        },
+        {
+          "sample_id": "V3_SYN_00728",
+          "mnv_tp": 1,
+          "mnv_n": 2
+        }
+      ]
+    },
+    "R0_bwa_full": {
+      "pos_ctrl_sv_n_samples": 10,
+      "pos_ctrl_sv_n_truth": 12,
+      "pos_ctrl_sv_delly_pass_calls_emitted": 13,
+      "pos_ctrl_sv_matched_with_END_first_bug": 1,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "unrecovered_pos_ctrl_mnv_samples": [
+        {
+          "sample_id": "V3_SYN_00185",
+          "mnv_tp": 0,
+          "mnv_n": 1
+        },
+        {
+          "sample_id": "V3_SYN_00439",
+          "mnv_tp": 0,
+          "mnv_n": 2
+        },
+        {
+          "sample_id": "V3_SYN_00728",
+          "mnv_tp": 1,
+          "mnv_n": 2
+        }
+      ]
+    },
+    "R1_bwa_primary": {
+      "pos_ctrl_sv_n_samples": 10,
+      "pos_ctrl_sv_n_truth": 12,
+      "pos_ctrl_sv_delly_pass_calls_emitted": 13,
+      "pos_ctrl_sv_matched_with_END_first_bug": 1,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "unrecovered_pos_ctrl_mnv_samples": [
+        {
+          "sample_id": "V3_SYN_00185",
+          "mnv_tp": 0,
+          "mnv_n": 1
+        },
+        {
+          "sample_id": "V3_SYN_00439",
+          "mnv_tp": 0,
+          "mnv_n": 2
+        },
+        {
+          "sample_id": "V3_SYN_00728",
+          "mnv_tp": 1,
+          "mnv_n": 2
+        }
+      ]
+    },
+    "R2_bwa_alt_aware": {
+      "pos_ctrl_sv_n_samples": 10,
+      "pos_ctrl_sv_n_truth": 12,
+      "pos_ctrl_sv_delly_pass_calls_emitted": 13,
+      "pos_ctrl_sv_matched_with_END_first_bug": 1,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "unrecovered_pos_ctrl_mnv_samples": [
+        {
+          "sample_id": "V3_SYN_00185",
+          "mnv_tp": 0,
+          "mnv_n": 1
+        },
+        {
+          "sample_id": "V3_SYN_00439",
+          "mnv_tp": 0,
+          "mnv_n": 2
+        },
+        {
+          "sample_id": "V3_SYN_00728",
+          "mnv_tp": 1,
+          "mnv_n": 2
+        }
+      ]
+    }
+  }
+}

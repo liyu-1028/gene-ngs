@@ -1,0 +1,38 @@
+{
+  "PASS": true,
+  "issues": [],
+  "checks": {
+    "main.pdf_clean": {
+      "stars": 0,
+      "undef_ref_qq": 0,
+      "en_dash_pooled": 0,
+      "broken_braces": 0
+    },
+    "supplementary.pdf_clean": {
+      "stars": 0,
+      "undef_ref_qq": 0,
+      "en_dash_pooled": 0,
+      "broken_braces": 0
+    },
+    "citations": {
+      "total_bibitems": 42,
+      "total_cited": 42,
+      "uncited": [],
+      "undefined": []
+    },
+    "abstract_word_count": 196,
+    "de_ai_banned_hits": {},
+    "engineering_bleed_hits": {},
+    "prose_precision_and_slashes": {
+      "pseudo_0_100": [],
+      "bare_numeric_slashes": []
+    },
+    "required_verified_strings_missing": [],
+    "supplementary_coverage": {
+      "missing_notes": [],
+      "missing_figs": [],
+      "missing_tables": []
+    },
+    "frozen_assets_35_intact": true
+  }
+}

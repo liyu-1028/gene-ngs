@@ -1,0 +1,3207 @@
+{
+  "experiment": "MC4_CNVkit_SelectedFactor_7Arm_IndepPoN_SexControl",
+  "elapsed_seconds": 297.43,
+  "design_note": "Selected-factor controlled intervention (NOT a full 2^4 factorial); oracle-purity adaptive thresholds reported alongside non-oracle fixed-threshold sensitivity.",
+  "V3_Main_120x_oracle_adaptive": {
+    "b0": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 183816,
+          "AMP_CN6": 85,
+          "HOMDEL_CN0": 5304,
+          "HEMDEL_CN1_LOH": 5419
+        },
+        "AMP_CN6": {
+          "Diploid": 71,
+          "AMP_CN6": 1064,
+          "HOMDEL_CN0": 3,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 14,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 411,
+          "HEMDEL_CN1_LOH": 25
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 1,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 6
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00149,
+      "autosomal_diploid_sd_log2": 0.06289,
+      "CRLF2_diploid_amp_fp": 40,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.08065,
+      "AMP_CN6": {
+        "tp": 1064,
+        "n": 1138,
+        "fp_dip": 85,
+        "fp_dip_chrX": 40,
+        "fp_dip_auto": 45,
+        "tp_chrX": 7,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 981,
+        "n_ge3": 1049,
+        "tp_plt": 178,
+        "n_plt": 243,
+        "tp_pge": 886,
+        "n_pge": 895,
+        "recall": 0.93497,
+        "ppv_vs_diploid_fp": 0.92602,
+        "chrX_recall": 0.35,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.93518,
+        "purity_lt25_recall": 0.73251,
+        "purity_ge25_recall": 0.98994
+      },
+      "HOMDEL_CN0": {
+        "tp": 411,
+        "n": 450,
+        "fp_dip": 5304,
+        "fp_dip_chrX": 4964,
+        "fp_dip_auto": 340,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 356,
+        "n_ge3": 393,
+        "tp_plt": 56,
+        "n_plt": 93,
+        "tp_pge": 355,
+        "n_pge": 357,
+        "recall": 0.91333,
+        "ppv_vs_diploid_fp": 0.07192,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90585,
+        "purity_lt25_recall": 0.60215,
+        "purity_ge25_recall": 0.9944
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 7,
+        "n": 8,
+        "fp_dip": 5419,
+        "fp_dip_chrX": 2473,
+        "fp_dip_auto": 2946,
+        "recall": 0.875,
+        "ppv_vs_diploid_fp": 0.00129,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 190986,
+          "AMP_CN6": 322,
+          "HOMDEL_CN0": 334,
+          "HEMDEL_CN1_LOH": 2982
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 15,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 410,
+          "HEMDEL_CN1_LOH": 25
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 5
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00131,
+      "autosomal_diploid_sd_log2": 0.06295,
+      "CRLF2_diploid_amp_fp": 276,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.55645,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 322,
+        "fp_dip_chrX": 276,
+        "fp_dip_auto": 46,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.76984,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 410,
+        "n": 450,
+        "fp_dip": 334,
+        "fp_dip_chrX": 3,
+        "fp_dip_auto": 331,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 355,
+        "n_ge3": 393,
+        "tp_plt": 54,
+        "n_plt": 93,
+        "tp_pge": 356,
+        "n_pge": 357,
+        "recall": 0.91111,
+        "ppv_vs_diploid_fp": 0.55108,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90331,
+        "purity_lt25_recall": 0.58065,
+        "purity_ge25_recall": 0.9972
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 2982,
+        "fp_dip_chrX": 58,
+        "fp_dip_auto": 2924,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00201,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 191256,
+          "AMP_CN6": 46,
+          "HOMDEL_CN0": 334,
+          "HEMDEL_CN1_LOH": 2988
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 14,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 411,
+          "HEMDEL_CN1_LOH": 25
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 5
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00131,
+      "autosomal_diploid_sd_log2": 0.06295,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 46,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 46,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.95904,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 411,
+        "n": 450,
+        "fp_dip": 334,
+        "fp_dip_chrX": 3,
+        "fp_dip_auto": 331,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 356,
+        "n_ge3": 393,
+        "tp_plt": 54,
+        "n_plt": 93,
+        "tp_pge": 357,
+        "n_pge": 357,
+        "recall": 0.91333,
+        "ppv_vs_diploid_fp": 0.55168,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90585,
+        "purity_lt25_recall": 0.58065,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 2988,
+        "fp_dip_chrX": 64,
+        "fp_dip_auto": 2924,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.002,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1c": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 190714,
+          "AMP_CN6": 52,
+          "HOMDEL_CN0": 492,
+          "HEMDEL_CN1_LOH": 3366
+        },
+        "AMP_CN6": {
+          "Diploid": 63,
+          "AMP_CN6": 1075,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 17,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 411,
+          "HEMDEL_CN1_LOH": 22
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 3,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 5
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00155,
+      "autosomal_diploid_sd_log2": 0.06444,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1075,
+        "n": 1138,
+        "fp_dip": 52,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 52,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 81,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 180,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.94464,
+        "ppv_vs_diploid_fp": 0.95386,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.91011,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74074,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 411,
+        "n": 450,
+        "fp_dip": 492,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 491,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 356,
+        "n_ge3": 393,
+        "tp_plt": 54,
+        "n_plt": 93,
+        "tp_pge": 357,
+        "n_pge": 357,
+        "recall": 0.91333,
+        "ppv_vs_diploid_fp": 0.45515,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90585,
+        "purity_lt25_recall": 0.58065,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 5,
+        "n": 8,
+        "fp_dip": 3366,
+        "fp_dip_chrX": 44,
+        "fp_dip_auto": 3322,
+        "recall": 0.625,
+        "ppv_vs_diploid_fp": 0.00148,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_withY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 190974,
+          "AMP_CN6": 332,
+          "HOMDEL_CN0": 335,
+          "HEMDEL_CN1_LOH": 2983
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 15,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 410,
+          "HEMDEL_CN1_LOH": 25
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 1,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 6
+        }
+      },
+      "autosomal_diploid_median_log2": -0.0014,
+      "autosomal_diploid_sd_log2": 0.06296,
+      "CRLF2_diploid_amp_fp": 287,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.57863,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 332,
+        "fp_dip_chrX": 287,
+        "fp_dip_auto": 45,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.76437,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 410,
+        "n": 450,
+        "fp_dip": 335,
+        "fp_dip_chrX": 3,
+        "fp_dip_auto": 332,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 355,
+        "n_ge3": 393,
+        "tp_plt": 54,
+        "n_plt": 93,
+        "tp_pge": 356,
+        "n_pge": 357,
+        "recall": 0.91111,
+        "ppv_vs_diploid_fp": 0.55034,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90331,
+        "purity_lt25_recall": 0.58065,
+        "purity_ge25_recall": 0.9972
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 7,
+        "n": 8,
+        "fp_dip": 2983,
+        "fp_dip_chrX": 58,
+        "fp_dip_auto": 2925,
+        "recall": 0.875,
+        "ppv_vs_diploid_fp": 0.00234,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_noY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 191255,
+          "AMP_CN6": 45,
+          "HOMDEL_CN0": 335,
+          "HEMDEL_CN1_LOH": 2989
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 14,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 411,
+          "HEMDEL_CN1_LOH": 25
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 1,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 6
+        }
+      },
+      "autosomal_diploid_median_log2": -0.0014,
+      "autosomal_diploid_sd_log2": 0.06296,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 45,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 45,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.95989,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 411,
+        "n": 450,
+        "fp_dip": 335,
+        "fp_dip_chrX": 3,
+        "fp_dip_auto": 332,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 55,
+        "n_lt3": 57,
+        "tp_ge3": 356,
+        "n_ge3": 393,
+        "tp_plt": 54,
+        "n_plt": 93,
+        "tp_pge": 357,
+        "n_pge": 357,
+        "recall": 0.91333,
+        "ppv_vs_diploid_fp": 0.55094,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.96491,
+        "ge3_exon_recall": 0.90585,
+        "purity_lt25_recall": 0.58065,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 7,
+        "n": 8,
+        "fp_dip": 2989,
+        "fp_dip_chrX": 64,
+        "fp_dip_auto": 2925,
+        "recall": 0.875,
+        "ppv_vs_diploid_fp": 0.00234,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 194558,
+          "AMP_CN6": 33,
+          "HOMDEL_CN0": 11,
+          "HEMDEL_CN1_LOH": 22
+        },
+        "AMP_CN6": {
+          "Diploid": 161,
+          "AMP_CN6": 977,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 126,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 314,
+          "HEMDEL_CN1_LOH": 10
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 4,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 3
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00478,
+      "autosomal_diploid_sd_log2": 0.02102,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 977,
+        "n": 1138,
+        "fp_dip": 33,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 33,
+        "tp_chrX": 18,
+        "n_chrX": 20,
+        "tp_lt3": 39,
+        "n_lt3": 89,
+        "tp_ge3": 938,
+        "n_ge3": 1049,
+        "tp_plt": 147,
+        "n_plt": 243,
+        "tp_pge": 830,
+        "n_pge": 895,
+        "recall": 0.85852,
+        "ppv_vs_diploid_fp": 0.96733,
+        "chrX_recall": 0.9,
+        "lt3_exon_recall": 0.4382,
+        "ge3_exon_recall": 0.89418,
+        "purity_lt25_recall": 0.60494,
+        "purity_ge25_recall": 0.92737
+      },
+      "HOMDEL_CN0": {
+        "tp": 314,
+        "n": 450,
+        "fp_dip": 11,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 11,
+        "tp_chrX": 10,
+        "n_chrX": 12,
+        "tp_lt3": 28,
+        "n_lt3": 57,
+        "tp_ge3": 286,
+        "n_ge3": 393,
+        "tp_plt": 29,
+        "n_plt": 93,
+        "tp_pge": 285,
+        "n_pge": 357,
+        "recall": 0.69778,
+        "ppv_vs_diploid_fp": 0.96615,
+        "chrX_recall": 0.83333,
+        "lt3_exon_recall": 0.49123,
+        "ge3_exon_recall": 0.72774,
+        "purity_lt25_recall": 0.31183,
+        "purity_ge25_recall": 0.79832
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 4,
+        "n": 8,
+        "fp_dip": 22,
+        "fp_dip_chrX": 2,
+        "fp_dip_auto": 20,
+        "recall": 0.5,
+        "ppv_vs_diploid_fp": 0.15385,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 194548,
+          "AMP_CN6": 42,
+          "HOMDEL_CN0": 16,
+          "HEMDEL_CN1_LOH": 18
+        },
+        "AMP_CN6": {
+          "Diploid": 164,
+          "AMP_CN6": 974,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 133,
+          "AMP_CN6": 1,
+          "HOMDEL_CN0": 310,
+          "HEMDEL_CN1_LOH": 6
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 4,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 3
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00351,
+      "autosomal_diploid_sd_log2": 0.02216,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 974,
+        "n": 1138,
+        "fp_dip": 42,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 42,
+        "tp_chrX": 18,
+        "n_chrX": 20,
+        "tp_lt3": 39,
+        "n_lt3": 89,
+        "tp_ge3": 935,
+        "n_ge3": 1049,
+        "tp_plt": 145,
+        "n_plt": 243,
+        "tp_pge": 829,
+        "n_pge": 895,
+        "recall": 0.85589,
+        "ppv_vs_diploid_fp": 0.95866,
+        "chrX_recall": 0.9,
+        "lt3_exon_recall": 0.4382,
+        "ge3_exon_recall": 0.89133,
+        "purity_lt25_recall": 0.59671,
+        "purity_ge25_recall": 0.92626
+      },
+      "HOMDEL_CN0": {
+        "tp": 310,
+        "n": 450,
+        "fp_dip": 16,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 16,
+        "tp_chrX": 10,
+        "n_chrX": 12,
+        "tp_lt3": 27,
+        "n_lt3": 57,
+        "tp_ge3": 283,
+        "n_ge3": 393,
+        "tp_plt": 27,
+        "n_plt": 93,
+        "tp_pge": 283,
+        "n_pge": 357,
+        "recall": 0.68889,
+        "ppv_vs_diploid_fp": 0.95092,
+        "chrX_recall": 0.83333,
+        "lt3_exon_recall": 0.47368,
+        "ge3_exon_recall": 0.7201,
+        "purity_lt25_recall": 0.29032,
+        "purity_ge25_recall": 0.79272
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 4,
+        "n": 8,
+        "fp_dip": 18,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 18,
+        "recall": 0.5,
+        "ppv_vs_diploid_fp": 0.18182,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    }
+  },
+  "V3_Main_120x_fixed_non_oracle": {
+    "b0": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 185475,
+          "AMP_CN6": 330,
+          "HOMDEL_CN0": 6368,
+          "HEMDEL_CN1_LOH": 2451
+        },
+        "AMP_CN6": {
+          "Diploid": 66,
+          "AMP_CN6": 1069,
+          "HOMDEL_CN0": 3,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 37,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 379,
+          "HEMDEL_CN1_LOH": 34
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 5,
+          "HEMDEL_CN1_LOH": 1
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00149,
+      "autosomal_diploid_sd_log2": 0.06289,
+      "CRLF2_diploid_amp_fp": 108,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.21774,
+      "AMP_CN6": {
+        "tp": 1069,
+        "n": 1138,
+        "fp_dip": 330,
+        "fp_dip_chrX": 108,
+        "fp_dip_auto": 222,
+        "tp_chrX": 12,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 986,
+        "n_ge3": 1049,
+        "tp_plt": 178,
+        "n_plt": 243,
+        "tp_pge": 891,
+        "n_pge": 895,
+        "recall": 0.93937,
+        "ppv_vs_diploid_fp": 0.76412,
+        "chrX_recall": 0.6,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.93994,
+        "purity_lt25_recall": 0.73251,
+        "purity_ge25_recall": 0.99553
+      },
+      "HOMDEL_CN0": {
+        "tp": 379,
+        "n": 450,
+        "fp_dip": 6368,
+        "fp_dip_chrX": 6323,
+        "fp_dip_auto": 45,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 51,
+        "n_lt3": 57,
+        "tp_ge3": 328,
+        "n_ge3": 393,
+        "tp_plt": 24,
+        "n_plt": 93,
+        "tp_pge": 355,
+        "n_pge": 357,
+        "recall": 0.84222,
+        "ppv_vs_diploid_fp": 0.05617,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.89474,
+        "ge3_exon_recall": 0.83461,
+        "purity_lt25_recall": 0.25806,
+        "purity_ge25_recall": 0.9944
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 2451,
+        "fp_dip_chrX": 1216,
+        "fp_dip_auto": 1235,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00244,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 192618,
+          "AMP_CN6": 709,
+          "HOMDEL_CN0": 45,
+          "HEMDEL_CN1_LOH": 1252
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 40,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 382,
+          "HEMDEL_CN1_LOH": 28
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 5,
+          "HEMDEL_CN1_LOH": 1
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00131,
+      "autosomal_diploid_sd_log2": 0.06295,
+      "CRLF2_diploid_amp_fp": 496,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 1.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 709,
+        "fp_dip_chrX": 496,
+        "fp_dip_auto": 213,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.60302,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 382,
+        "n": 450,
+        "fp_dip": 45,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 45,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 51,
+        "n_lt3": 57,
+        "tp_ge3": 331,
+        "n_ge3": 393,
+        "tp_plt": 27,
+        "n_plt": 93,
+        "tp_pge": 355,
+        "n_pge": 357,
+        "recall": 0.84889,
+        "ppv_vs_diploid_fp": 0.89461,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.89474,
+        "ge3_exon_recall": 0.84224,
+        "purity_lt25_recall": 0.29032,
+        "purity_ge25_recall": 0.9944
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 1252,
+        "fp_dip_chrX": 11,
+        "fp_dip_auto": 1241,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00477,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 193114,
+          "AMP_CN6": 213,
+          "HOMDEL_CN0": 45,
+          "HEMDEL_CN1_LOH": 1252
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 39,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 383,
+          "HEMDEL_CN1_LOH": 28
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 5,
+          "HEMDEL_CN1_LOH": 1
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00131,
+      "autosomal_diploid_sd_log2": 0.06295,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 213,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 213,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.83488,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 383,
+        "n": 450,
+        "fp_dip": 45,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 45,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 51,
+        "n_lt3": 57,
+        "tp_ge3": 332,
+        "n_ge3": 393,
+        "tp_plt": 27,
+        "n_plt": 93,
+        "tp_pge": 356,
+        "n_pge": 357,
+        "recall": 0.85111,
+        "ppv_vs_diploid_fp": 0.89486,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.89474,
+        "ge3_exon_recall": 0.84478,
+        "purity_lt25_recall": 0.29032,
+        "purity_ge25_recall": 0.9972
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 1252,
+        "fp_dip_chrX": 11,
+        "fp_dip_auto": 1241,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00477,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1c": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 192627,
+          "AMP_CN6": 234,
+          "HOMDEL_CN0": 92,
+          "HEMDEL_CN1_LOH": 1671
+        },
+        "AMP_CN6": {
+          "Diploid": 63,
+          "AMP_CN6": 1075,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 39,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 379,
+          "HEMDEL_CN1_LOH": 32
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 4,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00155,
+      "autosomal_diploid_sd_log2": 0.06444,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1075,
+        "n": 1138,
+        "fp_dip": 234,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 234,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 81,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 180,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.94464,
+        "ppv_vs_diploid_fp": 0.82124,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.91011,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74074,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 379,
+        "n": 450,
+        "fp_dip": 92,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 92,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 52,
+        "n_lt3": 57,
+        "tp_ge3": 327,
+        "n_ge3": 393,
+        "tp_plt": 24,
+        "n_plt": 93,
+        "tp_pge": 355,
+        "n_pge": 357,
+        "recall": 0.84222,
+        "ppv_vs_diploid_fp": 0.80467,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.91228,
+        "ge3_exon_recall": 0.83206,
+        "purity_lt25_recall": 0.25806,
+        "purity_ge25_recall": 0.9944
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 1671,
+        "fp_dip_chrX": 7,
+        "fp_dip_auto": 1664,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00358,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_withY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 192614,
+          "AMP_CN6": 710,
+          "HOMDEL_CN0": 45,
+          "HEMDEL_CN1_LOH": 1255
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 40,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 381,
+          "HEMDEL_CN1_LOH": 29
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 5,
+          "HEMDEL_CN1_LOH": 1
+        }
+      },
+      "autosomal_diploid_median_log2": -0.0014,
+      "autosomal_diploid_sd_log2": 0.06296,
+      "CRLF2_diploid_amp_fp": 496,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 1.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 710,
+        "fp_dip_chrX": 496,
+        "fp_dip_auto": 214,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.60269,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 381,
+        "n": 450,
+        "fp_dip": 45,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 45,
+        "tp_chrX": 11,
+        "n_chrX": 12,
+        "tp_lt3": 51,
+        "n_lt3": 57,
+        "tp_ge3": 330,
+        "n_ge3": 393,
+        "tp_plt": 26,
+        "n_plt": 93,
+        "tp_pge": 355,
+        "n_pge": 357,
+        "recall": 0.84667,
+        "ppv_vs_diploid_fp": 0.89437,
+        "chrX_recall": 0.91667,
+        "lt3_exon_recall": 0.89474,
+        "ge3_exon_recall": 0.83969,
+        "purity_lt25_recall": 0.27957,
+        "purity_ge25_recall": 0.9944
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 1255,
+        "fp_dip_chrX": 11,
+        "fp_dip_auto": 1244,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00476,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_noY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 193110,
+          "AMP_CN6": 214,
+          "HOMDEL_CN0": 45,
+          "HEMDEL_CN1_LOH": 1255
+        },
+        "AMP_CN6": {
+          "Diploid": 61,
+          "AMP_CN6": 1077,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 39,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 382,
+          "HEMDEL_CN1_LOH": 29
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 2,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 5,
+          "HEMDEL_CN1_LOH": 1
+        }
+      },
+      "autosomal_diploid_median_log2": -0.0014,
+      "autosomal_diploid_sd_log2": 0.06296,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 1077,
+        "n": 1138,
+        "fp_dip": 214,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 214,
+        "tp_chrX": 19,
+        "n_chrX": 20,
+        "tp_lt3": 83,
+        "n_lt3": 89,
+        "tp_ge3": 994,
+        "n_ge3": 1049,
+        "tp_plt": 182,
+        "n_plt": 243,
+        "tp_pge": 895,
+        "n_pge": 895,
+        "recall": 0.9464,
+        "ppv_vs_diploid_fp": 0.83424,
+        "chrX_recall": 0.95,
+        "lt3_exon_recall": 0.93258,
+        "ge3_exon_recall": 0.94757,
+        "purity_lt25_recall": 0.74897,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 382,
+        "n": 450,
+        "fp_dip": 45,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 45,
+        "tp_chrX": 12,
+        "n_chrX": 12,
+        "tp_lt3": 51,
+        "n_lt3": 57,
+        "tp_ge3": 331,
+        "n_ge3": 393,
+        "tp_plt": 26,
+        "n_plt": 93,
+        "tp_pge": 356,
+        "n_pge": 357,
+        "recall": 0.84889,
+        "ppv_vs_diploid_fp": 0.89461,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.89474,
+        "ge3_exon_recall": 0.84224,
+        "purity_lt25_recall": 0.27957,
+        "purity_ge25_recall": 0.9972
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 6,
+        "n": 8,
+        "fp_dip": 1255,
+        "fp_dip_chrX": 11,
+        "fp_dip_auto": 1244,
+        "recall": 0.75,
+        "ppv_vs_diploid_fp": 0.00476,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 194541,
+          "AMP_CN6": 65,
+          "HOMDEL_CN0": 9,
+          "HEMDEL_CN1_LOH": 9
+        },
+        "AMP_CN6": {
+          "Diploid": 144,
+          "AMP_CN6": 994,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 133,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 305,
+          "HEMDEL_CN1_LOH": 12
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 4,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 4,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00478,
+      "autosomal_diploid_sd_log2": 0.02102,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 994,
+        "n": 1138,
+        "fp_dip": 65,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 65,
+        "tp_chrX": 18,
+        "n_chrX": 20,
+        "tp_lt3": 40,
+        "n_lt3": 89,
+        "tp_ge3": 954,
+        "n_ge3": 1049,
+        "tp_plt": 147,
+        "n_plt": 243,
+        "tp_pge": 847,
+        "n_pge": 895,
+        "recall": 0.87346,
+        "ppv_vs_diploid_fp": 0.93862,
+        "chrX_recall": 0.9,
+        "lt3_exon_recall": 0.44944,
+        "ge3_exon_recall": 0.90944,
+        "purity_lt25_recall": 0.60494,
+        "purity_ge25_recall": 0.94637
+      },
+      "HOMDEL_CN0": {
+        "tp": 305,
+        "n": 450,
+        "fp_dip": 9,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 9,
+        "tp_chrX": 10,
+        "n_chrX": 12,
+        "tp_lt3": 28,
+        "n_lt3": 57,
+        "tp_ge3": 277,
+        "n_ge3": 393,
+        "tp_plt": 20,
+        "n_plt": 93,
+        "tp_pge": 285,
+        "n_pge": 357,
+        "recall": 0.67778,
+        "ppv_vs_diploid_fp": 0.97134,
+        "chrX_recall": 0.83333,
+        "lt3_exon_recall": 0.49123,
+        "ge3_exon_recall": 0.70483,
+        "purity_lt25_recall": 0.21505,
+        "purity_ge25_recall": 0.79832
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 4,
+        "n": 8,
+        "fp_dip": 9,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 9,
+        "recall": 0.5,
+        "ppv_vs_diploid_fp": 0.30769,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 194525,
+          "AMP_CN6": 72,
+          "HOMDEL_CN0": 15,
+          "HEMDEL_CN1_LOH": 12
+        },
+        "AMP_CN6": {
+          "Diploid": 146,
+          "AMP_CN6": 992,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 135,
+          "AMP_CN6": 1,
+          "HOMDEL_CN0": 303,
+          "HEMDEL_CN1_LOH": 11
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 4,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 4,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00351,
+      "autosomal_diploid_sd_log2": 0.02216,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 496,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 992,
+        "n": 1138,
+        "fp_dip": 72,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 72,
+        "tp_chrX": 18,
+        "n_chrX": 20,
+        "tp_lt3": 41,
+        "n_lt3": 89,
+        "tp_ge3": 951,
+        "n_ge3": 1049,
+        "tp_plt": 146,
+        "n_plt": 243,
+        "tp_pge": 846,
+        "n_pge": 895,
+        "recall": 0.8717,
+        "ppv_vs_diploid_fp": 0.93233,
+        "chrX_recall": 0.9,
+        "lt3_exon_recall": 0.46067,
+        "ge3_exon_recall": 0.90658,
+        "purity_lt25_recall": 0.60082,
+        "purity_ge25_recall": 0.94525
+      },
+      "HOMDEL_CN0": {
+        "tp": 303,
+        "n": 450,
+        "fp_dip": 15,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 15,
+        "tp_chrX": 10,
+        "n_chrX": 12,
+        "tp_lt3": 27,
+        "n_lt3": 57,
+        "tp_ge3": 276,
+        "n_ge3": 393,
+        "tp_plt": 19,
+        "n_plt": 93,
+        "tp_pge": 284,
+        "n_pge": 357,
+        "recall": 0.67333,
+        "ppv_vs_diploid_fp": 0.95283,
+        "chrX_recall": 0.83333,
+        "lt3_exon_recall": 0.47368,
+        "ge3_exon_recall": 0.70229,
+        "purity_lt25_recall": 0.2043,
+        "purity_ge25_recall": 0.79552
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 4,
+        "n": 8,
+        "fp_dip": 12,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 12,
+        "recall": 0.5,
+        "ppv_vs_diploid_fp": 0.25,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    }
+  },
+  "RealPaired_Direct_oracle_adaptive": {
+    "b0": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 37019,
+          "AMP_CN6": 15,
+          "HOMDEL_CN0": 1095,
+          "HEMDEL_CN1_LOH": 1114
+        },
+        "AMP_CN6": {
+          "Diploid": 4,
+          "AMP_CN6": 158,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 1
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00188,
+      "autosomal_diploid_sd_log2": 0.06321,
+      "CRLF2_diploid_amp_fp": 4,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.04082,
+      "AMP_CN6": {
+        "tp": 158,
+        "n": 163,
+        "fp_dip": 15,
+        "fp_dip_chrX": 4,
+        "fp_dip_auto": 11,
+        "tp_chrX": 1,
+        "n_chrX": 6,
+        "tp_lt3": 13,
+        "n_lt3": 14,
+        "tp_ge3": 145,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 141,
+        "n_pge": 146,
+        "recall": 0.96933,
+        "ppv_vs_diploid_fp": 0.91329,
+        "chrX_recall": 0.16667,
+        "lt3_exon_recall": 0.92857,
+        "ge3_exon_recall": 0.97315,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.96575
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 1095,
+        "fp_dip_chrX": 1019,
+        "fp_dip_auto": 76,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.03779,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 1114,
+        "fp_dip_chrX": 432,
+        "fp_dip_auto": 682,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00179,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38418,
+          "AMP_CN6": 67,
+          "HOMDEL_CN0": 72,
+          "HEMDEL_CN1_LOH": 686
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00161,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 55,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.56122,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 67,
+        "fp_dip_chrX": 55,
+        "fp_dip_auto": 12,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.7087,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 72,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 72,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.37391,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 686,
+        "fp_dip_chrX": 10,
+        "fp_dip_auto": 676,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00291,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38471,
+          "AMP_CN6": 12,
+          "HOMDEL_CN0": 72,
+          "HEMDEL_CN1_LOH": 688
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00161,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 12,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 12,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.93143,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 72,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 72,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.37391,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 688,
+        "fp_dip_chrX": 12,
+        "fp_dip_auto": 676,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.0029,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1c": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38402,
+          "AMP_CN6": 14,
+          "HOMDEL_CN0": 105,
+          "HEMDEL_CN1_LOH": 722
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00163,
+      "autosomal_diploid_sd_log2": 0.06448,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 14,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 14,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.9209,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 105,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 105,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.29054,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 722,
+        "fp_dip_chrX": 6,
+        "fp_dip_auto": 716,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00276,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_withY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38418,
+          "AMP_CN6": 65,
+          "HOMDEL_CN0": 74,
+          "HEMDEL_CN1_LOH": 686
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00177,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 55,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.56122,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 65,
+        "fp_dip_chrX": 55,
+        "fp_dip_auto": 10,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.71491,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 74,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 74,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.36752,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 686,
+        "fp_dip_chrX": 10,
+        "fp_dip_auto": 676,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00291,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_noY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38471,
+          "AMP_CN6": 10,
+          "HOMDEL_CN0": 74,
+          "HEMDEL_CN1_LOH": 688
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00177,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 10,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 10,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.9422,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 74,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 74,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.36752,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 688,
+        "fp_dip_chrX": 12,
+        "fp_dip_auto": 676,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.0029,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 39236,
+          "AMP_CN6": 6,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "AMP_CN6": {
+          "Diploid": 5,
+          "AMP_CN6": 158,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 9,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 34,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00479,
+      "autosomal_diploid_sd_log2": 0.01918,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 158,
+        "n": 163,
+        "fp_dip": 6,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 6,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 12,
+        "n_lt3": 14,
+        "tp_ge3": 146,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 141,
+        "n_pge": 146,
+        "recall": 0.96933,
+        "ppv_vs_diploid_fp": 0.96341,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.85714,
+        "ge3_exon_recall": 0.97987,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.96575
+      },
+      "HOMDEL_CN0": {
+        "tp": 34,
+        "n": 43,
+        "fp_dip": 1,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 1,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 34,
+        "n_ge3": 43,
+        "tp_plt": 0,
+        "n_plt": 1,
+        "tp_pge": 34,
+        "n_pge": 42,
+        "recall": 0.7907,
+        "ppv_vs_diploid_fp": 0.97143,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 0.7907,
+        "purity_lt25_recall": 0.0,
+        "purity_ge25_recall": 0.80952
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 0,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 0,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 1.0,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 39239,
+          "AMP_CN6": 3,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "AMP_CN6": {
+          "Diploid": 6,
+          "AMP_CN6": 157,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 9,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 34,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 2
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00324,
+      "autosomal_diploid_sd_log2": 0.0161,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 157,
+        "n": 163,
+        "fp_dip": 3,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 3,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 11,
+        "n_lt3": 14,
+        "tp_ge3": 146,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 140,
+        "n_pge": 146,
+        "recall": 0.96319,
+        "ppv_vs_diploid_fp": 0.98125,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.78571,
+        "ge3_exon_recall": 0.97987,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.9589
+      },
+      "HOMDEL_CN0": {
+        "tp": 34,
+        "n": 43,
+        "fp_dip": 1,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 1,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 34,
+        "n_ge3": 43,
+        "tp_plt": 0,
+        "n_plt": 1,
+        "tp_pge": 34,
+        "n_pge": 42,
+        "recall": 0.7907,
+        "ppv_vs_diploid_fp": 0.97143,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 0.7907,
+        "purity_lt25_recall": 0.0,
+        "purity_ge25_recall": 0.80952
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 0,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 0,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 1.0,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    }
+  },
+  "RealPaired_Direct_fixed_non_oracle": {
+    "b0": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 37395,
+          "AMP_CN6": 68,
+          "HOMDEL_CN0": 1323,
+          "HEMDEL_CN1_LOH": 457
+        },
+        "AMP_CN6": {
+          "Diploid": 2,
+          "AMP_CN6": 160,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 1
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00188,
+      "autosomal_diploid_sd_log2": 0.06321,
+      "CRLF2_diploid_amp_fp": 21,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.21429,
+      "AMP_CN6": {
+        "tp": 160,
+        "n": 163,
+        "fp_dip": 68,
+        "fp_dip_chrX": 21,
+        "fp_dip_auto": 47,
+        "tp_chrX": 3,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 146,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 143,
+        "n_pge": 146,
+        "recall": 0.9816,
+        "ppv_vs_diploid_fp": 0.70175,
+        "chrX_recall": 0.5,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 0.97987,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.97945
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 1323,
+        "fp_dip_chrX": 1311,
+        "fp_dip_auto": 12,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.03148,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 457,
+        "fp_dip_chrX": 198,
+        "fp_dip_auto": 259,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00436,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38827,
+          "AMP_CN6": 150,
+          "HOMDEL_CN0": 13,
+          "HEMDEL_CN1_LOH": 253
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00161,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 98,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 1.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 150,
+        "fp_dip_chrX": 98,
+        "fp_dip_auto": 52,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.52077,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 13,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 13,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.76786,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 253,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 252,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00784,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38925,
+          "AMP_CN6": 52,
+          "HOMDEL_CN0": 13,
+          "HEMDEL_CN1_LOH": 253
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00161,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 52,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 52,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.75814,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 13,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 13,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.76786,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 253,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 252,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00784,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1c": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38854,
+          "AMP_CN6": 48,
+          "HOMDEL_CN0": 18,
+          "HEMDEL_CN1_LOH": 323
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00163,
+      "autosomal_diploid_sd_log2": 0.06448,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 48,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 48,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.77251,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 18,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 18,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.70492,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 323,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 322,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00615,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_withY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38830,
+          "AMP_CN6": 148,
+          "HOMDEL_CN0": 13,
+          "HEMDEL_CN1_LOH": 252
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00177,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 98,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 1.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 148,
+        "fp_dip_chrX": 98,
+        "fp_dip_auto": 50,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.52412,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 13,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 13,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.76786,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 252,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 251,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00787,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b1d_noY": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 38928,
+          "AMP_CN6": 50,
+          "HOMDEL_CN0": 13,
+          "HEMDEL_CN1_LOH": 252
+        },
+        "AMP_CN6": {
+          "Diploid": 0,
+          "AMP_CN6": 163,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 43,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00177,
+      "autosomal_diploid_sd_log2": 0.0633,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 163,
+        "n": 163,
+        "fp_dip": 50,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 50,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 14,
+        "n_lt3": 14,
+        "tp_ge3": 149,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 146,
+        "n_pge": 146,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.76526,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 1.0,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HOMDEL_CN0": {
+        "tp": 43,
+        "n": 43,
+        "fp_dip": 13,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 13,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 43,
+        "n_ge3": 43,
+        "tp_plt": 1,
+        "n_plt": 1,
+        "tp_pge": 42,
+        "n_pge": 42,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.76786,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 1.0,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 1.0
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 252,
+        "fp_dip_chrX": 1,
+        "fp_dip_auto": 251,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.00787,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2a": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 39234,
+          "AMP_CN6": 6,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 2
+        },
+        "AMP_CN6": {
+          "Diploid": 5,
+          "AMP_CN6": 158,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 9,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 34,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00479,
+      "autosomal_diploid_sd_log2": 0.01918,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 158,
+        "n": 163,
+        "fp_dip": 6,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 6,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 12,
+        "n_lt3": 14,
+        "tp_ge3": 146,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 141,
+        "n_pge": 146,
+        "recall": 0.96933,
+        "ppv_vs_diploid_fp": 0.96341,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.85714,
+        "ge3_exon_recall": 0.97987,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.96575
+      },
+      "HOMDEL_CN0": {
+        "tp": 34,
+        "n": 43,
+        "fp_dip": 1,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 1,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 34,
+        "n_ge3": 43,
+        "tp_plt": 0,
+        "n_plt": 1,
+        "tp_pge": 34,
+        "n_pge": 42,
+        "recall": 0.7907,
+        "ppv_vs_diploid_fp": 0.97143,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 0.7907,
+        "purity_lt25_recall": 0.0,
+        "purity_ge25_recall": 0.80952
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 2,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 2,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.5,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    },
+    "b2b": {
+      "confusion_matrix_4x4": {
+        "Diploid": {
+          "Diploid": 39238,
+          "AMP_CN6": 3,
+          "HOMDEL_CN0": 1,
+          "HEMDEL_CN1_LOH": 1
+        },
+        "AMP_CN6": {
+          "Diploid": 6,
+          "AMP_CN6": 157,
+          "HOMDEL_CN0": 0,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HOMDEL_CN0": {
+          "Diploid": 9,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 34,
+          "HEMDEL_CN1_LOH": 0
+        },
+        "HEMDEL_CN1_LOH": {
+          "Diploid": 0,
+          "AMP_CN6": 0,
+          "HOMDEL_CN0": 2,
+          "HEMDEL_CN1_LOH": 0
+        }
+      },
+      "autosomal_diploid_median_log2": -0.00324,
+      "autosomal_diploid_sd_log2": 0.0161,
+      "CRLF2_diploid_amp_fp": 0,
+      "CRLF2_diploid_n": 98,
+      "CRLF2_diploid_amp_fp_rate": 0.0,
+      "AMP_CN6": {
+        "tp": 157,
+        "n": 163,
+        "fp_dip": 3,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 3,
+        "tp_chrX": 6,
+        "n_chrX": 6,
+        "tp_lt3": 11,
+        "n_lt3": 14,
+        "tp_ge3": 146,
+        "n_ge3": 149,
+        "tp_plt": 17,
+        "n_plt": 17,
+        "tp_pge": 140,
+        "n_pge": 146,
+        "recall": 0.96319,
+        "ppv_vs_diploid_fp": 0.98125,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": 0.78571,
+        "ge3_exon_recall": 0.97987,
+        "purity_lt25_recall": 1.0,
+        "purity_ge25_recall": 0.9589
+      },
+      "HOMDEL_CN0": {
+        "tp": 34,
+        "n": 43,
+        "fp_dip": 1,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 1,
+        "tp_chrX": 3,
+        "n_chrX": 3,
+        "tp_lt3": 0,
+        "n_lt3": 0,
+        "tp_ge3": 34,
+        "n_ge3": 43,
+        "tp_plt": 0,
+        "n_plt": 1,
+        "tp_pge": 34,
+        "n_pge": 42,
+        "recall": 0.7907,
+        "ppv_vs_diploid_fp": 0.97143,
+        "chrX_recall": 1.0,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": 0.7907,
+        "purity_lt25_recall": 0.0,
+        "purity_ge25_recall": 0.80952
+      },
+      "HEMDEL_CN1_LOH": {
+        "tp": 2,
+        "n": 2,
+        "fp_dip": 1,
+        "fp_dip_chrX": 0,
+        "fp_dip_auto": 1,
+        "recall": 1.0,
+        "ppv_vs_diploid_fp": 0.66667,
+        "chrX_recall": null,
+        "lt3_exon_recall": null,
+        "ge3_exon_recall": null,
+        "purity_lt25_recall": null,
+        "purity_ge25_recall": null
+      }
+    }
+  },
+  "PoN_8_self_check": {
+    "b0": {
+      "chrX_homdel_fp": 107,
+      "auto_homdel_fp": 6,
+      "amp_fp": 4,
+      "crlf2_amp_fp": 3
+    },
+    "b1a": {
+      "chrX_homdel_fp": 1,
+      "auto_homdel_fp": 6,
+      "amp_fp": 9,
+      "crlf2_amp_fp": 8
+    },
+    "b1b": {
+      "chrX_homdel_fp": 1,
+      "auto_homdel_fp": 6,
+      "amp_fp": 1,
+      "crlf2_amp_fp": 0
+    },
+    "b1c": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 9,
+      "amp_fp": 0,
+      "crlf2_amp_fp": 0
+    },
+    "b1d_withY": {
+      "chrX_homdel_fp": 1,
+      "auto_homdel_fp": 6,
+      "amp_fp": 9,
+      "crlf2_amp_fp": 8
+    },
+    "b1d_noY": {
+      "chrX_homdel_fp": 1,
+      "auto_homdel_fp": 6,
+      "amp_fp": 1,
+      "crlf2_amp_fp": 0
+    },
+    "b2a": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 0,
+      "amp_fp": 0,
+      "crlf2_amp_fp": 0
+    },
+    "b2b": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 0,
+      "amp_fp": 0,
+      "crlf2_amp_fp": 0
+    }
+  },
+  "Independent_10_diploid_normals": {
+    "b0": {
+      "chrX_homdel_fp": 162,
+      "auto_homdel_fp": 22,
+      "amp_fp": 5,
+      "crlf2_amp_fp": 0
+    },
+    "b1a": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 22,
+      "amp_fp": 14,
+      "crlf2_amp_fp": 10
+    },
+    "b1b": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 22,
+      "amp_fp": 4,
+      "crlf2_amp_fp": 0
+    },
+    "b1c": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 34,
+      "amp_fp": 7,
+      "crlf2_amp_fp": 0
+    },
+    "b1d_withY": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 23,
+      "amp_fp": 14,
+      "crlf2_amp_fp": 10
+    },
+    "b1d_noY": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 23,
+      "amp_fp": 4,
+      "crlf2_amp_fp": 0
+    },
+    "b2a": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 0,
+      "amp_fp": 0,
+      "crlf2_amp_fp": 0
+    },
+    "b2b": {
+      "chrX_homdel_fp": 0,
+      "auto_homdel_fp": 0,
+      "amp_fp": 0,
+      "crlf2_amp_fp": 0
+    }
+  },
+  "Biological_Male_vs_Female_20_minicontrol": {
+    "bio_male_6_heldout": {
+      "female_diploid_pon_noedge": {
+        "n_samples": 6,
+        "chrX_nonPAR_median_log2": -0.9966,
+        "CRLF2_PAR1_median_log2": -0.0003,
+        "chrX_nonPAR_false_del_calls": 96,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 23
+      },
+      "female_official_par_pon": {
+        "n_samples": 6,
+        "chrX_nonPAR_median_log2": -0.9967,
+        "CRLF2_PAR1_median_log2": -0.0001,
+        "chrX_nonPAR_false_del_calls": 96,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 23
+      },
+      "male_haploid_chrX_pon_official_par": {
+        "n_samples": 6,
+        "chrX_nonPAR_median_log2": 0.0066,
+        "CRLF2_PAR1_median_log2": -0.0333,
+        "chrX_nonPAR_false_del_calls": 0,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 22
+      }
+    },
+    "bio_female_10": {
+      "female_diploid_pon_noedge": {
+        "n_samples": 10,
+        "chrX_nonPAR_median_log2": 0.005,
+        "CRLF2_PAR1_median_log2": -0.0253,
+        "chrX_nonPAR_false_del_calls": 0,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 36
+      },
+      "female_official_par_pon": {
+        "n_samples": 10,
+        "chrX_nonPAR_median_log2": 0.0045,
+        "CRLF2_PAR1_median_log2": -0.0247,
+        "chrX_nonPAR_false_del_calls": 0,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 35
+      },
+      "male_haploid_chrX_pon_official_par": {
+        "n_samples": 10,
+        "chrX_nonPAR_median_log2": 1.0008,
+        "CRLF2_PAR1_median_log2": -0.0223,
+        "chrX_nonPAR_false_del_calls": 0,
+        "CRLF2_false_amp_calls": 0,
+        "autosomal_false_calls": 39
+      }
+    }
+  }
+}

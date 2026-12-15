@@ -1,0 +1,1237 @@
+{
+  "audit": "Wave4_P1_MC2_Manifest_Isolation_ClusterCI_and_Poisson_Audit",
+  "manifest_total_samples": 200,
+  "unique_sample_ids": 200,
+  "unique_seq_seeds": 200,
+  "stratum_counts": {
+    "MC2_V3_Unbiased": 80,
+    "MC2_NegCtrl_40": 40,
+    "MC2_Real_Unbiased": 30,
+    "MC2_V3_RareStratum_MNV_bearing": 20,
+    "MC2_V3_RareStratum_INS_gt5_bearing": 10,
+    "MC2_V3_RareStratum_SV_bearing": 10,
+    "MC2_Real_RareStratum_MNV": 5,
+    "MC2_Real_RareStratum_SV": 5
+  },
+  "real_patient_count_in_mc2": 200,
+  "overlap_with_mc10_real_patients": 0,
+  "zero_template_duplication_verified": true,
+  "sample_clustered_95ci_B10000": {
+    "MC2_Real_RareStratum_MNV": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.85714,
+          "ci95": [
+            0.80556,
+            0.88571
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.76056,
+          "ci95": [
+            0.70732,
+            0.79487
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.85714,
+          "ci95": [
+            0.80556,
+            0.88571
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.76056,
+          "ci95": [
+            0.70732,
+            0.79487
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.88889,
+          "ci95": [
+            0.83721,
+            0.92727
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.98413,
+          "ci95": [
+            0.93182,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.98413,
+          "ci95": [
+            0.93182,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.98413,
+          "ci95": [
+            0.93182,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.98413,
+          "ci95": [
+            0.93182,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.98413,
+          "ci95": [
+            0.93182,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_Real_RareStratum_SV": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 5,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_Real_Unbiased": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.95322,
+          "ci95": [
+            0.91525,
+            0.97945
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.96491,
+          "ci95": [
+            0.93043,
+            0.98824
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.60234,
+          "ci95": [
+            0.41764,
+            0.80002
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.95322,
+          "ci95": [
+            0.91463,
+            0.97987
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.94152,
+          "ci95": [
+            0.90908,
+            0.97391
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.96491,
+          "ci95": [
+            0.92982,
+            0.98802
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.95322,
+          "ci95": [
+            0.91477,
+            0.97949
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.97661,
+          "ci95": [
+            0.94737,
+            0.99495
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 30,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_V3_RareStratum_INS_gt5_bearing": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.83857,
+          "ci95": [
+            0.35514,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.85202,
+          "ci95": [
+            0.41284,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.71749,
+          "ci95": [
+            0.0625,
+            0.94416
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.83857,
+          "ci95": [
+            0.3578,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.81166,
+          "ci95": [
+            0.26126,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.84753,
+          "ci95": [
+            0.38889,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.84753,
+          "ci95": [
+            0.37963,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.9148,
+          "ci95": [
+            0.65138,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_V3_RareStratum_MNV_bearing": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.73046,
+          "ci95": [
+            0.57911,
+            0.88319
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.86859,
+          "ci95": [
+            0.81131,
+            0.90118
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.74933,
+          "ci95": [
+            0.60354,
+            0.88449
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.87147,
+          "ci95": [
+            0.8125,
+            0.90441
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.469,
+          "ci95": [
+            0.24821,
+            0.73841
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.78437,
+          "ci95": [
+            0.63065,
+            0.95221
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.75202,
+          "ci95": [
+            0.57521,
+            0.94335
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.79515,
+          "ci95": [
+            0.64029,
+            0.95343
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.79245,
+          "ci95": [
+            0.63736,
+            0.96154
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.99661,
+          "ci95": [
+            0.98718,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.8814,
+          "ci95": [
+            0.77002,
+            0.9738
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.99695,
+          "ci95": [
+            0.98837,
+            1.0
+          ],
+          "n_clusters": 20,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_V3_RareStratum_SV_bearing": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.65,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.64706,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.67391,
+          "ci95": [
+            0.13333,
+            0.82051
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.64286,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.64706,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.63636,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.93478,
+          "ci95": [
+            0.64706,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.95652,
+          "ci95": [
+            0.7,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 10,
+          "B": 10000
+        }
+      }
+    },
+    "MC2_V3_Unbiased": {
+      "LoFreq_OP_A": {
+        "exact_recall": {
+          "point": 0.85567,
+          "ci95": [
+            0.76549,
+            0.92326
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.97076,
+          "ci95": [
+            0.9447,
+            0.991
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_recall": {
+          "point": 0.87801,
+          "ci95": [
+            0.80311,
+            0.93548
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.97148,
+          "ci95": [
+            0.94516,
+            0.99107
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_recall": {
+          "point": 0.58076,
+          "ci95": [
+            0.43299,
+            0.70709
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_recall": {
+          "point": 0.86942,
+          "ci95": [
+            0.78131,
+            0.93712
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.99803,
+          "ci95": [
+            0.99286,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_recall": {
+          "point": 0.8488,
+          "ci95": [
+            0.75,
+            0.9252
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_recall": {
+          "point": 0.87973,
+          "ci95": [
+            0.79813,
+            0.94186
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 0.99805,
+          "ci95": [
+            0.99302,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_recall": {
+          "point": 0.87973,
+          "ci95": [
+            0.79592,
+            0.94453
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_recall": {
+          "point": 0.94674,
+          "ci95": [
+            0.91326,
+            0.97352
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        },
+        "exact_precision": {
+          "point": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "n_clusters": 80,
+          "B": 10000
+        }
+      }
+    }
+  },
+  "negctrl_40_exact_poisson_95ci": {
+    "LoFreq_OP_A": {
+      "fp_count": 1,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.02135,
+      "ci95_rate_per_mb": [
+        0.00054,
+        0.11895
+      ],
+      "upper95_one_sided_per_mb": 0.10128
+    },
+    "LoFreq_OP_B": {
+      "fp_count": 1,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.02135,
+      "ci95_rate_per_mb": [
+        0.00054,
+        0.11895
+      ],
+      "upper95_one_sided_per_mb": 0.10128
+    },
+    "FreeBayes_QUAL_A": {
+      "fp_count": 0,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.0,
+      "ci95_rate_per_mb": [
+        0.0,
+        0.07875
+      ],
+      "upper95_one_sided_per_mb": 0.06396
+    },
+    "FreeBayes_AO5_AF4": {
+      "fp_count": 1,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.02135,
+      "ci95_rate_per_mb": [
+        0.00054,
+        0.11895
+      ],
+      "upper95_one_sided_per_mb": 0.10128
+    },
+    "FreeBayes_AO6_AF2": {
+      "fp_count": 0,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.0,
+      "ci95_rate_per_mb": [
+        0.0,
+        0.07875
+      ],
+      "upper95_one_sided_per_mb": 0.06396
+    },
+    "FreeBayes_AO5_AF2": {
+      "fp_count": 1,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.02135,
+      "ci95_rate_per_mb": [
+        0.00054,
+        0.11895
+      ],
+      "upper95_one_sided_per_mb": 0.10128
+    },
+    "VarDict_ZeroFP_A": {
+      "fp_count": 0,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.0,
+      "ci95_rate_per_mb": [
+        0.0,
+        0.07875
+      ],
+      "upper95_one_sided_per_mb": 0.06396
+    },
+    "VarDict_ZeroFP_B": {
+      "fp_count": 1,
+      "mb_evaluated": 46.8412,
+      "rate_per_mb": 0.02135,
+      "ci95_rate_per_mb": [
+        0.00054,
+        0.11895
+      ],
+      "upper95_one_sided_per_mb": 0.10128
+    }
+  }
+}

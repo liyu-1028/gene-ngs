@@ -1,0 +1,286 @@
+{
+  "generated_utc": "2026-12-13T03:29:02.430755+00:00",
+  "purpose": "Wave 0 authoritative read-only data isolation, split reconciliation, and pre-run SHA-256 baseline",
+  "authoritative_splits_60_20_20": {
+    "total_samples": 10945,
+    "total_unique_patients": 10336,
+    "multi_sample_patients": 562,
+    "by_split": {
+      "locked_blind_test": {
+        "n_samples": 2204,
+        "n_unique_patients_from_samples": 2068,
+        "n_patients_table": 2068
+      },
+      "train": {
+        "n_samples": 6556,
+        "n_unique_patients_from_samples": 6201,
+        "n_patients_table": 6201
+      },
+      "val": {
+        "n_samples": 2185,
+        "n_unique_patients_from_samples": 2067,
+        "n_patients_table": 2067
+      }
+    },
+    "cross_split_patient_overlap": {
+      "locked_blind_test_vs_train": 0,
+      "locked_blind_test_vs_val": 0,
+      "train_vs_val": 0
+    },
+    "matches_frozen_numbers_tex": true,
+    "reconciliation_note": "Reconciled draft protocol v1 memory typo (6,620/6,177 and 2,188/2,059) back to authoritative TSVs and tex/numbers.tex: Train=6,556 samples/6,201 patients, Val=2,185/2,067, Blind=2,204/2,068 (Total=10,945/10,336; 562 multi-sample patients; 0 cross-split patient overlap)."
+  },
+  "real_paired_100_audit": {
+    "n_records": 100,
+    "n_unique_sample_ids": 100,
+    "n_unique_patient_ids": 100,
+    "all_in_blind_split": true,
+    "total_blind_samples_belonging_to_rp100_patients": 110,
+    "extra_multi_sample_records_excluded_by_patient_filter": 10,
+    "reconciliation_note": "Verified exact 100 unique SAMPLE_IDs and 100 unique PATIENT_IDs (no duplicate patient in RealPaired_100). Filtering clinical_blind.tsv (2,204 samples / 2,068 patients) at PATIENT_ID level removes 110 samples across those 100 patients (10 extra paired samples from multi-sample patients), leaving 2,094 samples across 1,968 completely disjoint patients."
+  },
+  "ismb_workspace_audit": {
+    "source_dir": "/home/lyl/research/gene-ngs/evaluation/ismb2027/",
+    "n_samples_touched": 7,
+    "n_patients_touched": 7,
+    "overlap_with_blind_patients": 0,
+    "samples_with_split": [
+      {
+        "SAMPLE_ID": "P-0000640-T02-IM5",
+        "PATIENT_ID": "P-0000640",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0001219-T03-IM5",
+        "PATIENT_ID": "P-0001219",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0003104-T01-IM5",
+        "PATIENT_ID": "P-0003104",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0004423-T01-IM5",
+        "PATIENT_ID": "P-0004423",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0009625-T01-IM5",
+        "PATIENT_ID": "P-0009625",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0011211-T01-IM5",
+        "PATIENT_ID": "P-0011211",
+        "split": "val"
+      },
+      {
+        "SAMPLE_ID": "P-0012358-T01-IM5",
+        "PATIENT_ID": "P-0012358",
+        "split": "val"
+      }
+    ],
+    "explicitly_blocklisted_in_mc2_mc10": true
+  },
+  "v3_discovery_usage": {
+    "v3_main_120x_unique_records": 500,
+    "stress_grid_unique_templates": 60,
+    "overlap_main_vs_grid": 0,
+    "total_used_in_1248_discovery": 560,
+    "mc2_v3_policy": "Fresh generation from frozen Config B .npz under independent seed=20261299 (0 overlap with 20261206 10k release cohort scanned in Gate 0.1).",
+    "mc10_arm_c_policy": "Fresh generation from frozen Config B .npz under independent block seeds 20261301..20261310 (10 blocks x 10 samples; 0 overlap with Discovery or MC2)."
+  },
+  "mc2_and_mc10_real_candidate_pools": {
+    "total_eligible_disjoint_blind_patients_1pp": 1968,
+    "total_eligible_disjoint_blind_samples": 2094,
+    "eligible_by_panel_1pp": {
+      "IM5": 1463,
+      "IM3": 505
+    },
+    "eligible_1pp_with_mnv": 131,
+    "eligible_1pp_with_ins_gt5bp": 57,
+    "eligible_1pp_with_sv": 298,
+    "mc2_real_draw_n": 40,
+    "mc2_real_rule": "Deterministic stratified draw (seed=20261298): 30 Unbiased + 10 RareStratum (5 MNV + 5 SV, disjoint from the 30 Unbiased), 1 sample per patient, strictly excluding RealPaired_100 patients and ISMB 7 patients.",
+    "mc10_arm_a_eligible_im5_patients_after_mc2": ">= 1423 (exact count computed deterministically after removing MC2_Real 40 PATIENT_IDs; 100 IM5 patients drawn across 10 blocks x 10 samples/block -> 0 patient overlap across Discovery RealPaired, ISMB, MC2_Real, and MC10_ArmA)."
+  },
+  "frozen_assets_prerun_sha256_count": 35,
+  "frozen_assets_prerun_sha256": [
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/MANIFEST_V3_SHA256.txt",
+      "size_bytes": 277438,
+      "sha256": "440eabf384170fae34537b2bd32ca9ee584a24a89a7dffea22dcf3b24282154d"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/model/v3_gamma_logistic_configB_frozen.npz",
+      "size_bytes": 9742956,
+      "sha256": "c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/beds/IM3_compact_grch38.bed",
+      "size_bytes": 147481,
+      "sha256": "e3dfe999c406b7ee0194a04e9a4021b08ccc5d660852c33356929884baff7461"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/beds/IM5_compact_grch38.bed",
+      "size_bytes": 165014,
+      "sha256": "8ec13d7da5e3670cf58ff938ae08a08a34a7bef7c65f229fe995f67b3e93e83b"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/blind_100_real_paired.json",
+      "size_bytes": 255708,
+      "sha256": "2e407bf038de4d6a383731c5c66a5103d9296942221bfd485189f55b753042bf"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/blind_lifted_mutations.tsv",
+      "size_bytes": 1323064,
+      "sha256": "1558d213f45490760e8008611a275dcf90df60f7d6d84f977a0133642fed0dda"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/blind_lifted_svs.tsv",
+      "size_bytes": 31392,
+      "sha256": "aa61505c9f83bf2de1233ac68e1970dde3cfd1f30e8866443f1fc214710bdde5"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/full_ngs_1248_summary.json",
+      "size_bytes": 477,
+      "sha256": "75b07cdd43f358600affc7c28480ea8d62fb3d93f6fb5e4183c71f0dd06912b8"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/v3_sequencing_sample_manifest_1248.tsv",
+      "size_bytes": 383663,
+      "sha256": "1833a39b9ea4cd8e7b0ff9d784c4b3a6c311615b30a186767217df4943dad86b"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/manifests/v3_tabular_and_selection_manifest.json",
+      "size_bytes": 18470,
+      "sha256": "7d2ae3f3b3fadd355d3937faaa1e6ca73cc8cc116d06c13005b4a420331610f4"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/tabular/v3_synthetic_cohort.csv",
+      "size_bytes": 1349547,
+      "sha256": "058a7efdb4e0ca440bb8bac7232415ec5e45b83e37908ca646b86914c69e694e"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/tabular/v3_truth_cna_grch38.tsv",
+      "size_bytes": 997515,
+      "sha256": "774ae1bc75579ae01d94ef333ebd0f05746fcec6524fb582273b2a83e1ca8ab2"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/tabular/v3_truth_sv_grch38.tsv",
+      "size_bytes": 128720,
+      "sha256": "0b41c4427185c6b77b7b3e2262d0d853acc03f30351cab72a9541e972d21a4a1"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/data/v3_release/tabular/v3_truth_variants_grch38.tsv",
+      "size_bytes": 6252488,
+      "sha256": "41b814c76fea42b2e515f38a5f8a15a5d108a50195f498e0e6b6d8c7e090c7e9"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/full_01_freeze_tabular_report.json",
+      "size_bytes": 1111,
+      "sha256": "9e984861e65e654756b19d2c0f47ac7e1533cd68adc6cfee5c0af4d71f00baa1"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/full_ngs_and_u4_report.json",
+      "size_bytes": 93738,
+      "sha256": "129d5f56fc84550bc024b1cdce17c11e61d3ee7ecd345c2dd74d91701af160b2"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p0_01_unique_value_and_fair_comparison.json",
+      "size_bytes": 244296,
+      "sha256": "d23ea9a95fd4ca3d09d6ead1b25a349e2e1224a47e399a13d05bfbb0ec8d4651"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p0_02_linkage_verification_report.json",
+      "size_bytes": 1438,
+      "sha256": "1d60fc19a72d6a6133d663da8e363eb06eb2614a18d6510684ba642b95258540"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p0_03_physical_truth_audit_report.json",
+      "size_bytes": 30726,
+      "sha256": "72ff06a72360a62b1c3a232b16efaf3436474de1cd47f3415fb600c723a5bcff"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p0_04_tmb_and_vep_audit_report.json",
+      "size_bytes": 10327,
+      "sha256": "8b865c21b7ca54dcf21269902f95339f3928cd1de3530621768dd68e808cca47"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p0_audit_report.json",
+      "size_bytes": 125031,
+      "sha256": "5fe8daa182296ea2c0ebfce188ad5444f7af1cc738113ed62653bd565a6d0afb"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/p2_statistical_audit_2000boot_groupkfold.json",
+      "size_bytes": 6669,
+      "sha256": "e5c839f4802e183808b466df6cea013784f39e0c6f32b1e75ebfa2c2658df747"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release/single_shot_blind_tabular_report.json",
+      "size_bytes": 34589,
+      "sha256": "fc1380a0691c4bf8d43acdc7eb13f83885dfa45aa36f9e72019152f7dc5d90c7"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_a_freebayes_qual_vs_ao_audit.json",
+      "size_bytes": 277904,
+      "sha256": "54176bac3d17c6099778587d01bb948c0ffbebbbcbd5641b261fdfbe2abcb6b3"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_a_pr_curves.json",
+      "size_bytes": 119084,
+      "sha256": "5a3479c05ff6d6c52f1c76cc4fd876a29df90408abe0017ef032682555ff5b79"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_a_short_variant_benchmark.json",
+      "size_bytes": 362513,
+      "sha256": "b2f1282ef2f083a9a2a3ff81c2c8d7a6444e3138b26995a2c6d7d06455c94357"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_b_cnvkit_causal_intervention.json",
+      "size_bytes": 68353,
+      "sha256": "0e042a53a28b534c8d173b0686d0e759b81a9987c2c6191e87bde10f908fa832"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_c_aligner_and_delly_2x2.json",
+      "size_bytes": 248009,
+      "sha256": "45127025e19e75eee77121124b84de47c2d4f0faa48893844c7bd7a30e76ddf9"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_c_missed_4_fusions_anatomy.json",
+      "size_bytes": 32020,
+      "sha256": "f28f3de376cf44832012ec2478d6629e627b23c6754f5fc769ea23e52a3b6e7d"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/gate0_preflight_report.json",
+      "size_bytes": 14757,
+      "sha256": "eae8166920a3859d46c08a6f4815e48637cca186a1d6424dae01b0b632ddd282"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/nargab_manuscript_audit_report.json",
+      "size_bytes": 810,
+      "sha256": "052cfd31deda2c4c9bd0ca9269c381d4cca25f2fe8cd289dcac55e01dde00061"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_a_mnv_event_level_comparison.tsv",
+      "size_bytes": 18177,
+      "sha256": "570a7368f7ccab761e99939b32f9db3f4948aaaedaaeb7178c96a79cf6568139"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab/exp_b_cnvkit_stratified_table.tsv",
+      "size_bytes": 8109,
+      "sha256": "2e66fbb7b3220658cc0029da19206e0cdc0a34679deba74006a918bfe1942f2f"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs/evaluation/ismb2027/gate_c/GATE_C_FROZEN_SHA256.tsv",
+      "size_bytes": 3917,
+      "sha256": "1d67ce43e50ef582414437fa765ba3dce79ae8f92696ed9469977ceecf6450c0"
+    },
+    {
+      "path": "/home/lyl/research/gene-ngs/evaluation/ismb2027/gate_c/task07_gate_c_audit_report.json",
+      "size_bytes": 7523,
+      "sha256": "fd12cefa1263db45d07112321e756f1bee7dc76b3c863072b32bfac69f89d8e4"
+    }
+  ]
+}

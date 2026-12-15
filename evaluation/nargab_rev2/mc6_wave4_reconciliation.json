@@ -1,0 +1,14 @@
+{
+  "audit": "Wave4_P1_MC6_MNV_Classification_and_RTG_vcfdist_Reconciliation",
+  "realpaired_18_mnv_exact_reconciliation": {
+    "total_maf_labeled_mnv_in_realpaired": 18,
+    "normalized_1bp_snv_artifact_count": 1,
+    "normalized_1bp_snv_event": "RealPaired_043_Direct chr1:26763281 A>G (labeled DNP/MNV in upstream MSK MAF before left-trimming; normalizes to 1-bp SNV, which is why LoFreq OP_A shows 1/18 exact MNV TP and MC9 physical cis-phasing is N/A on this locus)",
+    "true_multibase_mnv_count": 17,
+    "alt_contig_mapq0_missed_multibase_mnv": "RealPaired_045_Direct chr1:243695665 CC>AT (AKT3; MAPQ=0 on unmitigated full hg38.fa, rescued 100% by primary-only / ALT-aware bwa-postalt in MC5)",
+    "physically_cis_verified_multibase_mnv_in_mm2_bam": 16,
+    "freebayes_ao5_af4_and_vardict_b_exact_recovery": "16/16 physically mappable true multi-base MNVs (16/17 all true multi-base MNVs; 16/18 MAF-labeled MNVs, or 17/18 including normalized SNV)"
+  },
+  "rtg_vcfeval_scope": "Full 4,800 sample x operating-point runs across all 500 V3_Main + 100 RealPaired identical minimap2 BAMs using --squash-ploidy without forging phasing.",
+  "vcfdist_non_applicability_reason": "Under Pre-Launch Amendment 3, VCF phasing/diploid genotypes were strictly NOT forged. vcfdist v2.6.4 requires phased diploid GT records and therefore matched 0 records on somatic unphased VCFs (40/40 runs exited cleanly with 0 matched records); vcfdist is explicitly reported as non-applicable to unphased somatic VCFs, while full allele/haplotype equivalence is established by 4,800/4,800 rtg vcfeval runs."
+}

@@ -1,0 +1,793 @@
+run_id	subgrid	bam_id	n_independent_loci_in_bam	loci_coords	replicate	seed	target_vaf	target_depth	base_qual	map_qual	config_id	calling_mode	ploidy	extra_flags
+MC3_RUN_0001	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0002	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0003	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0004	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0005	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0006	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0007	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0008	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r1	3	chrToy:4000,10000,16000	1	301	0.02	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0009	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0010	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0011	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0012	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0013	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0014	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0015	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0016	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r2	3	chrToy:4000,10000,16000	2	302	0.02	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0017	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0018	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0019	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0020	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0021	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0022	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0023	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0024	primary_vaf_depth_mode_ploidy	MC3_P_v02_d030_r3	3	chrToy:4000,10000,16000	3	303	0.02	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0025	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0026	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0027	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0028	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0029	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0030	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0031	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0032	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r1	3	chrToy:4000,10000,16000	1	301	0.02	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0033	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0034	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0035	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0036	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0037	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0038	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0039	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0040	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r2	3	chrToy:4000,10000,16000	2	302	0.02	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0041	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0042	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0043	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0044	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0045	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0046	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0047	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0048	primary_vaf_depth_mode_ploidy	MC3_P_v02_d080_r3	3	chrToy:4000,10000,16000	3	303	0.02	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0049	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0050	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0051	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0052	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0053	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0054	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0055	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0056	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r1	3	chrToy:4000,10000,16000	1	301	0.02	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0057	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0058	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0059	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0060	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0061	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0062	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0063	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0064	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r2	3	chrToy:4000,10000,16000	2	302	0.02	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0065	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0066	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0067	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0068	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0069	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0070	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0071	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0072	primary_vaf_depth_mode_ploidy	MC3_P_v02_d120_r3	3	chrToy:4000,10000,16000	3	303	0.02	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0073	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0074	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0075	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0076	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0077	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0078	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0079	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0080	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r1	3	chrToy:4000,10000,16000	1	301	0.02	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0081	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0082	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0083	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0084	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0085	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0086	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0087	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0088	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r2	3	chrToy:4000,10000,16000	2	302	0.02	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0089	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0090	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0091	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0092	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0093	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0094	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0095	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0096	primary_vaf_depth_mode_ploidy	MC3_P_v02_d180_r3	3	chrToy:4000,10000,16000	3	303	0.02	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0097	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0098	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0099	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0100	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0101	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0102	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0103	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0104	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r1	3	chrToy:4000,10000,16000	1	301	0.02	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0105	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0106	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0107	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0108	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0109	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0110	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0111	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0112	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r2	3	chrToy:4000,10000,16000	2	302	0.02	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0113	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0114	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0115	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0116	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0117	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0118	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0119	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0120	primary_vaf_depth_mode_ploidy	MC3_P_v02_d500_r3	3	chrToy:4000,10000,16000	3	303	0.02	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0121	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0122	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0123	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0124	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0125	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0126	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0127	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0128	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r1	3	chrToy:4000,10000,16000	1	301	0.05	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0129	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0130	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0131	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0132	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0133	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0134	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0135	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0136	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r2	3	chrToy:4000,10000,16000	2	302	0.05	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0137	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0138	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0139	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0140	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0141	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0142	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0143	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0144	primary_vaf_depth_mode_ploidy	MC3_P_v05_d030_r3	3	chrToy:4000,10000,16000	3	303	0.05	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0145	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0146	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0147	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0148	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0149	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0150	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0151	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0152	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0153	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0154	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0155	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0156	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0157	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0158	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0159	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0160	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0161	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0162	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0163	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0164	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0165	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0166	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0167	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0168	primary_vaf_depth_mode_ploidy	MC3_P_v05_d080_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0169	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0170	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0171	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0172	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0173	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0174	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0175	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0176	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r1	3	chrToy:4000,10000,16000	1	301	0.05	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0177	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0178	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0179	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0180	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0181	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0182	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0183	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0184	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r2	3	chrToy:4000,10000,16000	2	302	0.05	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0185	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0186	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0187	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0188	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0189	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0190	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0191	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0192	primary_vaf_depth_mode_ploidy	MC3_P_v05_d120_r3	3	chrToy:4000,10000,16000	3	303	0.05	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0193	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0194	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0195	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0196	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0197	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0198	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0199	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0200	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0201	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0202	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0203	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0204	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0205	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0206	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0207	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0208	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0209	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0210	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0211	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0212	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0213	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0214	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0215	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0216	primary_vaf_depth_mode_ploidy	MC3_P_v05_d180_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0217	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0218	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0219	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0220	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0221	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0222	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0223	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0224	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r1	3	chrToy:4000,10000,16000	1	301	0.05	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0225	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0226	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0227	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0228	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0229	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0230	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0231	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0232	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r2	3	chrToy:4000,10000,16000	2	302	0.05	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0233	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0234	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0235	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0236	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0237	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0238	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0239	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0240	primary_vaf_depth_mode_ploidy	MC3_P_v05_d500_r3	3	chrToy:4000,10000,16000	3	303	0.05	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0241	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0242	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0243	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0244	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0245	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0246	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0247	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0248	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r1	3	chrToy:4000,10000,16000	1	301	0.1	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0249	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0250	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0251	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0252	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0253	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0254	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0255	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0256	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r2	3	chrToy:4000,10000,16000	2	302	0.1	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0257	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0258	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0259	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0260	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0261	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0262	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0263	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0264	primary_vaf_depth_mode_ploidy	MC3_P_v10_d030_r3	3	chrToy:4000,10000,16000	3	303	0.1	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0265	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0266	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0267	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0268	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0269	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0270	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0271	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0272	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r1	3	chrToy:4000,10000,16000	1	301	0.1	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0273	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0274	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0275	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0276	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0277	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0278	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0279	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0280	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r2	3	chrToy:4000,10000,16000	2	302	0.1	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0281	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0282	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0283	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0284	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0285	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0286	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0287	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0288	primary_vaf_depth_mode_ploidy	MC3_P_v10_d080_r3	3	chrToy:4000,10000,16000	3	303	0.1	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0289	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0290	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0291	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0292	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0293	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0294	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0295	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0296	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r1	3	chrToy:4000,10000,16000	1	301	0.1	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0297	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0298	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0299	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0300	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0301	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0302	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0303	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0304	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r2	3	chrToy:4000,10000,16000	2	302	0.1	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0305	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0306	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0307	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0308	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0309	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0310	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0311	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0312	primary_vaf_depth_mode_ploidy	MC3_P_v10_d120_r3	3	chrToy:4000,10000,16000	3	303	0.1	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0313	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0314	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0315	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0316	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0317	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0318	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0319	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0320	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r1	3	chrToy:4000,10000,16000	1	301	0.1	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0321	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0322	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0323	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0324	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0325	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0326	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0327	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0328	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r2	3	chrToy:4000,10000,16000	2	302	0.1	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0329	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0330	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0331	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0332	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0333	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0334	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0335	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0336	primary_vaf_depth_mode_ploidy	MC3_P_v10_d180_r3	3	chrToy:4000,10000,16000	3	303	0.1	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0337	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0338	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0339	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0340	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0341	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0342	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0343	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0344	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r1	3	chrToy:4000,10000,16000	1	301	0.1	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0345	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0346	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0347	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0348	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0349	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0350	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0351	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0352	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r2	3	chrToy:4000,10000,16000	2	302	0.1	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0353	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0354	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0355	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0356	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0357	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0358	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0359	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0360	primary_vaf_depth_mode_ploidy	MC3_P_v10_d500_r3	3	chrToy:4000,10000,16000	3	303	0.1	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0361	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0362	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0363	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0364	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0365	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0366	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0367	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0368	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r1	3	chrToy:4000,10000,16000	1	301	0.2	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0369	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0370	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0371	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0372	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0373	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0374	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0375	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0376	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r2	3	chrToy:4000,10000,16000	2	302	0.2	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0377	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0378	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0379	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0380	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0381	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0382	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0383	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0384	primary_vaf_depth_mode_ploidy	MC3_P_v20_d030_r3	3	chrToy:4000,10000,16000	3	303	0.2	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0385	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0386	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0387	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0388	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0389	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0390	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0391	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0392	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r1	3	chrToy:4000,10000,16000	1	301	0.2	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0393	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0394	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0395	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0396	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0397	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0398	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0399	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0400	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r2	3	chrToy:4000,10000,16000	2	302	0.2	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0401	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0402	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0403	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0404	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0405	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0406	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0407	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0408	primary_vaf_depth_mode_ploidy	MC3_P_v20_d080_r3	3	chrToy:4000,10000,16000	3	303	0.2	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0409	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0410	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0411	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0412	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0413	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0414	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0415	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0416	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r1	3	chrToy:4000,10000,16000	1	301	0.2	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0417	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0418	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0419	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0420	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0421	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0422	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0423	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0424	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r2	3	chrToy:4000,10000,16000	2	302	0.2	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0425	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0426	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0427	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0428	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0429	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0430	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0431	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0432	primary_vaf_depth_mode_ploidy	MC3_P_v20_d120_r3	3	chrToy:4000,10000,16000	3	303	0.2	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0433	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0434	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0435	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0436	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0437	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0438	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0439	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0440	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r1	3	chrToy:4000,10000,16000	1	301	0.2	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0441	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0442	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0443	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0444	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0445	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0446	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0447	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0448	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r2	3	chrToy:4000,10000,16000	2	302	0.2	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0449	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0450	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0451	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0452	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0453	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0454	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0455	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0456	primary_vaf_depth_mode_ploidy	MC3_P_v20_d180_r3	3	chrToy:4000,10000,16000	3	303	0.2	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0457	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0458	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0459	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0460	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0461	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0462	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0463	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0464	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r1	3	chrToy:4000,10000,16000	1	301	0.2	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0465	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0466	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0467	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0468	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0469	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0470	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0471	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0472	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r2	3	chrToy:4000,10000,16000	2	302	0.2	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0473	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0474	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0475	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0476	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0477	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0478	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0479	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0480	primary_vaf_depth_mode_ploidy	MC3_P_v20_d500_r3	3	chrToy:4000,10000,16000	3	303	0.2	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0481	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0482	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0483	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0484	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0485	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0486	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0487	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0488	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r1	3	chrToy:4000,10000,16000	1	301	0.5	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0489	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0490	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0491	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0492	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0493	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0494	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0495	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0496	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r2	3	chrToy:4000,10000,16000	2	302	0.5	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0497	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	default_p2	default	2	-p 2
+MC3_RUN_0498	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0499	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0500	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0501	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0502	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0503	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0504	primary_vaf_depth_mode_ploidy	MC3_P_v50_d030_r3	3	chrToy:4000,10000,16000	3	303	0.5	30	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0505	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0506	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0507	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0508	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0509	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0510	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0511	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0512	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r1	3	chrToy:4000,10000,16000	1	301	0.5	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0513	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0514	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0515	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0516	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0517	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0518	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0519	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0520	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r2	3	chrToy:4000,10000,16000	2	302	0.5	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0521	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	default_p2	default	2	-p 2
+MC3_RUN_0522	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0523	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0524	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0525	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0526	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0527	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0528	primary_vaf_depth_mode_ploidy	MC3_P_v50_d080_r3	3	chrToy:4000,10000,16000	3	303	0.5	80	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0529	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0530	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0531	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0532	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0533	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0534	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0535	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0536	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r1	3	chrToy:4000,10000,16000	1	301	0.5	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0537	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0538	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0539	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0540	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0541	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0542	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0543	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0544	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r2	3	chrToy:4000,10000,16000	2	302	0.5	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0545	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	default_p2	default	2	-p 2
+MC3_RUN_0546	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0547	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0548	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0549	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0550	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0551	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0552	primary_vaf_depth_mode_ploidy	MC3_P_v50_d120_r3	3	chrToy:4000,10000,16000	3	303	0.5	120	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0553	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0554	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0555	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0556	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0557	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0558	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0559	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0560	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r1	3	chrToy:4000,10000,16000	1	301	0.5	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0561	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0562	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0563	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0564	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0565	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0566	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0567	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0568	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r2	3	chrToy:4000,10000,16000	2	302	0.5	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0569	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	default_p2	default	2	-p 2
+MC3_RUN_0570	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0571	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0572	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0573	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0574	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0575	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0576	primary_vaf_depth_mode_ploidy	MC3_P_v50_d180_r3	3	chrToy:4000,10000,16000	3	303	0.5	180	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0577	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0578	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0579	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0580	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0581	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0582	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0583	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0584	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r1	3	chrToy:4000,10000,16000	1	301	0.5	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0585	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0586	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0587	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0588	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0589	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0590	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0591	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0592	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r2	3	chrToy:4000,10000,16000	2	302	0.5	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0593	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	default_p2	default	2	-p 2
+MC3_RUN_0594	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0595	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0596	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pc_p20	pooled_continuous	20	--pooled-continuous -p 20
+MC3_RUN_0597	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0598	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0599	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pc_p2_ab_off	pooled_continuous_ab_off	2	--pooled-continuous -p 2 --allele-balance-priors-off
+MC3_RUN_0600	primary_vaf_depth_mode_ploidy	MC3_P_v50_d500_r3	3	chrToy:4000,10000,16000	3	303	0.5	500	30	60	pc_p2_hwe_bin_off	pooled_continuous_hwe_bin_off	2	--pooled-continuous -p 2 --hwe-priors-off --binomial-obs-priors-off
+MC3_RUN_0601	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0602	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0603	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0604	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0605	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0606	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0607	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0608	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0609	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0610	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0611	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0612	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0613	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0614	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0615	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0616	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0617	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0618	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0619	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0620	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0621	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0622	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0623	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0624	bq_mq_sensitivity	MC3_Q_v05_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0625	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0626	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0627	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0628	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0629	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0630	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0631	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0632	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0633	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0634	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0635	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0636	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0637	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0638	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0639	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0640	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0641	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0642	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0643	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0644	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0645	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0646	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0647	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0648	bq_mq_sensitivity	MC3_Q_v05_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0649	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0650	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0651	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0652	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0653	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0654	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0655	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0656	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0657	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0658	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0659	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0660	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0661	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0662	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0663	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0664	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0665	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0666	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0667	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0668	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0669	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0670	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0671	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0672	bq_mq_sensitivity	MC3_Q_v05_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0673	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0674	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0675	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0676	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0677	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0678	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0679	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0680	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0681	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0682	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0683	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0684	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0685	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0686	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0687	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0688	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.05	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0689	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0690	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0691	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0692	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.05	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0693	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0694	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0695	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0696	bq_mq_sensitivity	MC3_Q_v05_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.05	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0697	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0698	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0699	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0700	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0701	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0702	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0703	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0704	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0705	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0706	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0707	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0708	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0709	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0710	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0711	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0712	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0713	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0714	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0715	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0716	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0717	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0718	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0719	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0720	bq_mq_sensitivity	MC3_Q_v15_d080_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0721	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0722	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0723	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0724	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0725	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0726	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0727	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0728	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0729	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0730	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0731	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0732	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0733	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0734	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0735	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0736	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0737	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0738	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0739	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0740	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0741	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0742	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0743	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0744	bq_mq_sensitivity	MC3_Q_v15_d080_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	80	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0745	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0746	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0747	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0748	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0749	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0750	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0751	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0752	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0753	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0754	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0755	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0756	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0757	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0758	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0759	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0760	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0761	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0762	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0763	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0764	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0765	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0766	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0767	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0768	bq_mq_sensitivity	MC3_Q_v15_d180_bq20_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	20	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0769	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0770	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0771	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0772	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0773	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0774	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0775	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0776	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0777	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	20	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0778	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	20	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0779	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	20	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0780	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq20_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	20	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0781	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0782	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0783	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0784	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r1	3	chrToy:4000,10000,16000	1	301	0.15	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0785	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0786	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0787	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0788	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r2	3	chrToy:4000,10000,16000	2	302	0.15	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10
+MC3_RUN_0789	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	60	pc_p2	pooled_continuous	2	--pooled-continuous -p 2
+MC3_RUN_0790	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	60	pc_p10	pooled_continuous	10	--pooled-continuous -p 10
+MC3_RUN_0791	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	60	pd_p2	pooled_discrete	2	--pooled-discrete -p 2
+MC3_RUN_0792	bq_mq_sensitivity	MC3_Q_v15_d180_bq35_mq60_r3	3	chrToy:4000,10000,16000	3	303	0.15	180	35	60	pd_p10	pooled_discrete	10	--pooled-discrete -p 10

@@ -1,0 +1,472 @@
+{
+  "manifest_version": "2.1_prelaunch_amended_frozen",
+  "status": "FROZEN_PRE_EXECUTION",
+  "immutable_isolation_contract": {
+    "read_only_protected_paths": [
+      "/home/lyl/research/gene-ngs-nargab/data/v3_release",
+      "/home/lyl/research/gene-ngs-nargab/evaluation/v3_release",
+      "/home/lyl/research/gene-ngs-nargab/evaluation/nargab",
+      "/home/lyl/research/gene-ngs"
+    ],
+    "prerun_sha256_baseline_file": "evaluation/nargab_rev2/DATA_ISOLATION_AUDIT.json",
+    "postrun_sha256_verification_mandatory": true
+  },
+  "references_and_models": {
+    "frozen_tabular_model": {
+      "path": "data/v3_release/model/v3_gamma_logistic_configB_frozen.npz",
+      "sha256": "c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018"
+    },
+    "hg38_full_unmasked_alt": {
+      "path": "data/v3_pilot/ref/hg38.fa",
+      "contigs_total": 455,
+      "contigs_primary_unloc": 194,
+      "contigs_alt": 261,
+      "sha256": "5be01555d98347fdb3714dc84c6f77c9d8bc774adcf32c6f7a8fa06f5baf5e51"
+    },
+    "hg38_primary_only": {
+      "path": "data/nargab_rev2_work/ref/hg38_primary_only.fa",
+      "contigs_total": 194,
+      "contigs_alt": 0,
+      "sha256": "dbb2cdcc81772c7a1df59cca5b1321048d531f8e88e4ad5ae6162e52b71f4814"
+    },
+    "hg38_official_broad_alt_sam": {
+      "path": "data/nargab_rev2_work/ref/hg38.fa.alt",
+      "source_url": "https://storage.googleapis.com/gcp-public-data--broad-references/hg38/v0/Homo_sapiens_assembly38.fasta.64.alt",
+      "records": 3171,
+      "local_alt_contig_coverage": "261/261 (100.0%)",
+      "sha256": "d9254da07b8030e26129dc29d9d02b9c30a360b233a367ce041691c00407d510"
+    },
+    "bwa_postalt_js": {
+      "path": "data/nargab_rev2_work/ref/bwa-postalt.js",
+      "source_url": "https://raw.githubusercontent.com/lh3/bwa/master/bwakit/bwa-postalt.js",
+      "sha256": "5648b6830f88f9a04a1682110e9e16ac95dd093d7aa8d070aa9686955a634fc1"
+    }
+  },
+  "verified_software_command_contracts": {
+    "minimap2": {
+      "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/minimap2",
+      "version": "2.31-r1302",
+      "cmd": "minimap2 -ax sr -Y -t {threads} {ref} {r1} {r2}",
+      "supports_alt_flag": false
+    },
+    "bwa_mem_standard": {
+      "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/bwa",
+      "version": "0.7.19-r1273",
+      "cmd": "bwa mem -M -t {threads} -R {rg} {ref} {r1} {r2}"
+    },
+    "bwa_mem_alt_aware": {
+      "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/bwa",
+      "postalt_runtime": "/home/lyl/.micromamba/envs/v3-bio/bin/k8",
+      "cmd": "bwa mem -M -t {threads} -R {rg} {alt_indexed_hg38_fa} {r1} {r2} | k8 data/nargab_rev2_work/ref/bwa-postalt.js data/nargab_rev2_work/ref/hg38.fa.alt | samtools sort"
+    },
+    "lofreq": {
+      "bin": "/home/lyl/.micromamba/envs/v3-callers/bin/lofreq",
+      "version": "2.1.5",
+      "cmd_tumor_only": "lofreq indelqual --dindel -f {ref} -o {iq_bam} {bam} && lofreq call-parallel --pp-threads {t} --call-indels -f {ref} -l {bed} -o {vcf} {iq_bam}",
+      "cmd_tumor_normal_native": "lofreq somatic -n {n_iq_bam} -t {t_iq_bam} -f {ref} -l {bed} --threads {t} --call-indels -o {prefix}",
+      "frozen_operating_points": {
+        "OP_A": {
+          "min_qual": 20.0,
+          "min_af": 0.04
+        },
+        "OP_B": {
+          "min_qual": 15.0,
+          "min_af": 0.02
+        }
+      }
+    },
+    "freebayes": {
+      "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/freebayes",
+      "version": "v1.3.10",
+      "cmd_standard": "freebayes -f {ref} -t {bed} --pooled-continuous --use-best-n-alleles 4 --max-complex-gap 4 --min-alternate-fraction 0.01 --min-alternate-count 2 --min-base-quality 20 --min-mapping-quality 1 {bam}",
+      "frozen_operating_points": {
+        "QUAL_A": {
+          "min_qual": 0.0101,
+          "min_af": 0.04
+        },
+        "AO5_AF4": {
+          "min_ao": 5,
+          "min_af": 0.04
+        },
+        "AO6_AF2": {
+          "min_ao": 6,
+          "min_af": 0.02
+        },
+        "AO5_AF2": {
+          "min_ao": 5,
+          "min_af": 0.02
+        }
+      }
+    },
+    "vardict_java": {
+      "bin": "/home/lyl/.local/share/mamba/envs/nargab-vardict/bin/vardict-java",
+      "version": "1.8.4",
+      "cmd_tumor_only": "vardict-java -G {ref} -f 0.01 -N {sid} -b {bam} -c 1 -S 2 -E 3 -g 4 -r 2 -Q 1 -q 20 -th 1 {bed} | teststrandbias.R | var2vcf_valid.pl -N {sid} -E -f 0.01",
+      "cmd_tumor_normal_native": "vardict-java -G {ref} -f 0.01 -N {sid} -b '{t_bam}|{n_bam}' -c 1 -S 2 -E 3 -g 4 -r 2 -Q 1 -q 20 -th 1 {bed} | testsomatic.R | var2vcf_paired.pl -N '{sid}|NORMAL' -f 0.01",
+      "frozen_operating_points": {
+        "ZeroFP_A": {
+          "filter": "PASS",
+          "min_af": 0.04
+        },
+        "ZeroFP_B": {
+          "filter": "PASS",
+          "min_qual": 42.01,
+          "min_af": 0.02
+        }
+      }
+    },
+    "cnvkit": {
+      "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/cnvkit.py",
+      "version": "0.9.13",
+      "selected_factor_arms": {
+        "B0": {
+          "explicit_sex": false,
+          "chrY_par1_mask_stage": "none",
+          "edge_correction": false,
+          "cbs": false
+        },
+        "B1a": {
+          "explicit_sex": "female",
+          "chrY_par1_mask_stage": "none",
+          "edge_correction": false,
+          "cbs": false
+        },
+        "B1b": {
+          "explicit_sex": "female",
+          "chrY_par1_mask_stage": "gene_aggregation_and_cbs_input",
+          "edge_correction": false,
+          "cbs": false
+        },
+        "B1c": {
+          "explicit_sex": "female",
+          "chrY_par1_mask_stage": "gene_aggregation_and_cbs_input",
+          "edge_correction": true,
+          "cbs": false
+        },
+        "B1d_official_par": {
+          "explicit_sex": "female",
+          "diploid_parx_genome": "grch38",
+          "edge_correction": false,
+          "cbs": false
+        },
+        "B2a": {
+          "explicit_sex": "female",
+          "chrY_par1_mask_stage": "pre_cbs_cnr_and_gene_aggregation",
+          "edge_correction": false,
+          "cbs": true
+        },
+        "B2b": {
+          "explicit_sex": "female",
+          "chrY_par1_mask_stage": "pre_cbs_cnr_and_gene_aggregation",
+          "edge_correction": true,
+          "cbs": true
+        }
+      },
+      "purity_regime": "oracle_truth_purity_known_a_priori (explicitly labeled as upper-bound oracle-purity evaluation; non-oracle fixed-threshold sensitivity also recorded)"
+    },
+    "delly": {
+      "bin": "/home/lyl/.micromamba/envs/v3-callers/bin/delly",
+      "version": "2.8.2",
+      "cmd_default": "delly sr -q 1 -r 20 -c 25 -g {ref} -o {bcf} {bam}",
+      "cmd_relaxed": "delly sr -q 1 -r 1 -c 15 -g {ref} -o {bcf} {bam}",
+      "cmd_diagnostic_mapq0": "delly sr -q 0 -r 20 -c 25 -g {ref} -o {bcf} {bam}"
+    },
+    "three_tier_evaluators": {
+      "bcftools": {
+        "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/bcftools",
+        "version": "1.24"
+      },
+      "rtg_vcfeval": {
+        "bin": "/home/lyl/.local/share/mamba/envs/v3-eval-vcf/bin/rtg",
+        "version": "3.13",
+        "cmd": "rtg vcfeval -b {truth_gz} -c {call_gz} -t {sdf} --squash-ploidy --all-records --bed-regions {bed} -o {out}"
+      },
+      "vcfdist": {
+        "bin": "/home/lyl/.local/share/mamba/envs/v3-eval-vcf/bin/vcfdist",
+        "version": "v2.6.4"
+      },
+      "gt_handling_rule": "Unphased GT=0/1 assigned ONLY to caller-emitted PASS/calibrated somatic records that carry 0/0 under FreeBayes diploid prior so rtg vcfeval --squash-ploidy evaluates them; phased '|' genotypes are NEVER forged."
+    },
+    "independent_simulators": {
+      "wgsim": {
+        "bin": "/home/lyl/.micromamba/envs/v3-bio/bin/wgsim",
+        "version": "1.24"
+      },
+      "independent_read_editor": {
+        "script": "src/nargab_rev2/wave0_unit_tests.py (promoted to independent_bam_spikein.py)",
+        "zero_v3_imports": true,
+        "wave0_unit_test_pass": true
+      }
+    }
+  },
+  "experiment_specific_frozen_locks": {
+    "mc1_fault_benchmark": {
+      "label_generator_isolated_from_auditor": true,
+      "total_events": 200,
+      "classes": [
+        "no_fault_tp",
+        "no_fault_tn_negctrl",
+        "template_injection_failure",
+        "fastq_probe_failure_flank_err",
+        "physical_stochastic_dropout",
+        "alt_contig_mapq0",
+        "primary_paralogy_mapq0",
+        "caller_mnv_splitting",
+        "caller_diploid_qual_collapse",
+        "cnv_ploidy_par1_bias",
+        "composite_low_vaf_plus_mapq0",
+        "composite_mnv_plus_qual_collapse",
+        "unknown_insufficient_evidence"
+      ],
+      "scoring_rules": {
+        "single_fault_exact_match": "1.0 if predicted_set == truth_set else 0.0",
+        "composite_fault_jaccard_partial_credit": "Report BOTH strict exact-set accuracy AND partial-attribution Jaccard/F1 score",
+        "unknown_handling": "Explicit class in confusion matrix; forced over-attribution on ambiguous cases penalized as misattribution"
+      }
+    },
+    "mc2_confirmatory_locks": {
+      "total_samples": 200,
+      "v3_seed_tabular": 20261299,
+      "v3_seeds_seq": "900001..900120",
+      "real_select_seed": 20261298,
+      "real_seeds_seq": "910001..910040",
+      "negctrl_seeds_seq": "920001..920040",
+      "strata": {
+        "MC2_V3_Unbiased": {
+          "n_samples": 80,
+          "rule": "IID draw from fresh Config B seed=20261299"
+        },
+        "MC2_V3_RareStratum": {
+          "n_samples": 40,
+          "rule": "20 MNV-bearing + 10 INS_gt5bp-bearing + 10 SV-bearing disjoint from Unbiased",
+          "min_event_floors": {
+            "MNV": 22,
+            "INS_gt5bp": 10,
+            "SV": 12
+          }
+        },
+        "MC2_Real_Unbiased": {
+          "n_samples": 30,
+          "rule": "1pp disjoint blind patients (excl RealPaired_100 + ISMB 7)"
+        },
+        "MC2_Real_RareStratum": {
+          "n_samples": 10,
+          "rule": "5 MNV-bearing + 5 SV-bearing disjoint from Real_Unbiased",
+          "min_event_floors": {
+            "MNV": 6,
+            "SV": 6
+          }
+        },
+        "MC2_NegCtrl_40": {
+          "n_samples": 40,
+          "panel": "IM5",
+          "evaluable_mb": 46.8412
+        }
+      }
+    },
+    "mc3_freebayes_mechanism_locks": {
+      "independent_loci_n": 3,
+      "replicate_seeds": [
+        301,
+        302,
+        303
+      ],
+      "total_unique_bams": 123,
+      "total_locus_instances": 369,
+      "total_freebayes_calls": 792,
+      "manifest_file": "evaluation/nargab_rev2/MC3_GRID_MANIFEST.tsv",
+      "orthogonal_2x2_mode_x_ploidy": [
+        "pc_p2",
+        "pc_p10",
+        "pd_p2",
+        "pd_p10"
+      ],
+      "separate_candidate_generation_vs_qual_filtering": true,
+      "falsification_open": true
+    },
+    "mc8_statistical_inference_locks": {
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261288,
+      "cluster_units": {
+        "V3_Main_RealPaired_MC2_MC10": "sample/patient",
+        "StressGrid_540": "60 unique underlying templates",
+        "SEQC2_MC7": "paired genomic loci & 250kb contiguous genomic blocks"
+      },
+      "aligner_tost_margin_pct": 1.0,
+      "primary_hypothesis_families": {
+        "F1_AxisA_Callers": "Pairwise recall & precision contrasts (LoFreq vs FreeBayes AO+AF vs VarDictJava)",
+        "F2_AxisB_CNVkit": "Pairwise contrasts across B0/B1a/B1b/B1c/B2a/B2b",
+        "F3_AxisC_Aligner_Ref": "BWA-MEM vs minimap2 TOST + Primary vs Full-ALT rescue contrasts",
+        "F4_MC10_Generators": "10-block paired contrasts across Arms A/B/C/D"
+      },
+      "multiplicity_methods": [
+        "Holm-Bonferroni (FWER=0.05)",
+        "Benjamini-Hochberg (FDR=0.05)"
+      ]
+    },
+    "mc10_four_way_locks": {
+      "design": "10 blocks x 10 samples/arm = 100 samples/arm (400 total)",
+      "block_seeds": [
+        101,
+        202,
+        303,
+        404,
+        505,
+        606,
+        707,
+        808,
+        909,
+        1010
+      ],
+      "failure_scenario_dedup_key": "(modality, fine_class, failure_cause_class, vaf_bin, repeat_or_exon_bin, caller_id)",
+      "burden_matched_sensitivity": "Per-block subsampling without replacement to identical min(N_SNV, N_Indel, N_MNV, N_CNA, N_SV) across Arms A/B/C/D over 200 bootstrap draws",
+      "unknown_handling": "Unknown/Indeterminate failures tracked in separate column and excluded from named-mechanism coverage numerator"
+    }
+  },
+  "prelaunch_amended_utc": "2026-12-13T03:51:29.089492+00:00",
+  "prelaunch_amendments_applied": {
+    "amendment_1_mc7_a2_denominators": {
+      "wave0_smoke_excluded": {
+        "name": "wave0_smoke_excluded",
+        "chrom": "chr22",
+        "start_0based": 20000000,
+        "end_0based": 20005000,
+        "raw_span_bp": 5000,
+        "hc_evaluable_bp": 5000,
+        "hc_evaluable_mb": 0.005,
+        "sSNV_total": 0,
+        "sSNV_HighConf": 0,
+        "sSNV_MedConf": 0,
+        "sSNV_tvaf_lt10": 0,
+        "sSNV_tvaf_10_20": 0,
+        "sSNV_tvaf_ge20": 0,
+        "sSNV_adjacent_le4bp_pairs": 0,
+        "sINDEL_total": 0,
+        "sINDEL_HighConf": 0,
+        "sINDEL_MedConf": 0
+      },
+      "primary_common_3depth_20p005_22": {
+        "name": "mc7_a2_primary_common_3depth",
+        "chrom": "chr22",
+        "start_0based": 20005000,
+        "end_0based": 22000000,
+        "raw_span_bp": 1995000,
+        "hc_evaluable_bp": 1501651,
+        "hc_evaluable_mb": 1.501651,
+        "sSNV_total": 17,
+        "sSNV_HighConf": 15,
+        "sSNV_MedConf": 2,
+        "sSNV_tvaf_lt10": 2,
+        "sSNV_tvaf_10_20": 2,
+        "sSNV_tvaf_ge20": 13,
+        "sSNV_adjacent_le4bp_pairs": 1,
+        "sINDEL_total": 1,
+        "sINDEL_HighConf": 1,
+        "sINDEL_MedConf": 0
+      },
+      "extended_30x_80x_22_24": {
+        "name": "mc7_a2_extended_30x_80x",
+        "chrom": "chr22",
+        "start_0based": 22000000,
+        "end_0based": 24000000,
+        "raw_span_bp": 2000000,
+        "hc_evaluable_bp": 1889765,
+        "hc_evaluable_mb": 1.889765,
+        "sSNV_total": 89,
+        "sSNV_HighConf": 87,
+        "sSNV_MedConf": 2,
+        "sSNV_tvaf_lt10": 10,
+        "sSNV_tvaf_10_20": 14,
+        "sSNV_tvaf_ge20": 65,
+        "sSNV_adjacent_le4bp_pairs": 1,
+        "sINDEL_total": 5,
+        "sINDEL_HighConf": 5,
+        "sINDEL_MedConf": 0
+      },
+      "combined_excl_smoke": {
+        "name": "mc7_a2_combined_excl_smoke",
+        "chrom": "chr22",
+        "start_0based": 20005000,
+        "end_0based": 24000000,
+        "raw_span_bp": 3995000,
+        "hc_evaluable_bp": 3391416,
+        "hc_evaluable_mb": 3.391416,
+        "sSNV_total": 106,
+        "sSNV_HighConf": 102,
+        "sSNV_MedConf": 4,
+        "sSNV_tvaf_lt10": 12,
+        "sSNV_tvaf_10_20": 16,
+        "sSNV_tvaf_ge20": 78,
+        "sSNV_adjacent_le4bp_pairs": 2,
+        "sINDEL_total": 6,
+        "sINDEL_HighConf": 6,
+        "sINDEL_MedConf": 0
+      },
+      "md5_entries_loaded": 87
+    },
+    "amendment_2_mc7_b_downsample_only": {
+      "read_duplication_forbidden": true,
+      "rule": "Strictly downsample ONLY from real normal BAMs whose measured non-duplicate effective depth >= target depth; record 4-level VAF (target, injected, fastq_supported, bam_observed) and retain all failed_injections records."
+    },
+    "amendment_3_mc6_evaluators": {
+      "rtg_vcfeval_scope": "Full-cohort allele/haplotype-equivalent evaluation across all 608 samples & 3 callers (unphased GT=0/1 mapping logged in transformation log; zero forged '|' phasing).",
+      "vcfdist_scope": "Strictly restricted to physically BAM-verified phased / cis-MNV subset; raw VCFs and conversion logs archived."
+    },
+    "amendment_4_mc3_unified_grid": {
+      "manifest_path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC3_GRID_MANIFEST.tsv",
+      "total_unique_bams": 123,
+      "total_locus_instances": 369,
+      "total_freebayes_calls": 792,
+      "primary_bams": 75,
+      "primary_calls": 600,
+      "bq_mq_bams": 48,
+      "bq_mq_calls": 192,
+      "orthogonal_mode_x_ploidy_rule": "Mode (pooled-continuous vs pooled-discrete) and Ploidy (-p 2 vs -p 10) are crossed orthogonally; joint changes are NEVER interpreted as single-factor mechanisms."
+    },
+    "amendment_5_mc2_mc10_manifests_and_isolation": {
+      "mc2_manifest_path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC2_SAMPLE_MANIFEST.tsv",
+      "mc10_manifest_path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC10_SAMPLE_MANIFEST.tsv",
+      "mc2_total_samples": 200,
+      "mc10_total_samples": 400,
+      "mc10_blocks": 10,
+      "mc10_samples_per_arm_per_block": 10,
+      "mc10_arm_a_eligible_im5_pool_after_mc2": 1414,
+      "mc2_real_precall_truth_summary": {
+        "unbiased_30": {
+          "n_patients": 30,
+          "n_snv": 143,
+          "n_mnv": 0,
+          "n_ins_gt5": 0,
+          "n_del_gt5": 5,
+          "n_sv": 2
+        },
+        "rare_stratum_10": {
+          "n_patients": 10,
+          "n_mnv": 7,
+          "n_sv": 8
+        }
+      },
+      "isolation_assertions": {
+        "MC2_Real_vs_RealPaired100_overlap": 0,
+        "MC2_Real_vs_ISMB7_overlap": 0,
+        "MC10_ArmA_vs_RealPaired100_overlap": 0,
+        "MC10_ArmA_vs_ISMB7_overlap": 0,
+        "MC10_ArmA_vs_MC2_Real_overlap": 0,
+        "ALL_ISOLATION_ASSERTIONS_PASS": true
+      },
+      "no_post_hoc_sample_replacement_rule": true
+    },
+    "amendment_6_stats_and_engineering_contract": {
+      "negative_control_self_filtering_forbidden": true,
+      "independent_normal_comparator_for_0pct_seqc2": "SPP_GT_0-1_3.bwa.dedup.bam (disjoint replicate _3)",
+      "unified_freebayes_qual_threshold": 0.0101,
+      "primary_inference": "cluster_paired_bootstrap_and_mcnemar",
+      "manifest_sha256s": {
+        "MC3_GRID_MANIFEST.tsv": "f17135afdba5729bda0e09790997a65108aa69b36acd39c8365ca8174b9a2c8e",
+        "MC2_SAMPLE_MANIFEST.tsv": "35d4a1001654db186622d92252c7e9ecac07bf977ace4b01f8ad2eaccbbb77ea",
+        "MC10_SAMPLE_MANIFEST.tsv": "fb4fdcc306e1d63a6cb3c895cea9deec3c9bdbd1b1a4f3bfccd61841c359d725",
+        "SEQC2_SOURCE_MANIFEST.tsv": "ea7445b1baa1bafbb41c96654fac21c448382f766ac005e6c5253008bd423c01"
+      }
+    }
+  }
+}

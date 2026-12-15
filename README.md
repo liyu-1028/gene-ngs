@@ -1,13 +1,48 @@
-# gene-ngs: V3 Reproducibility Code for Synthetic Pan-Cancer Genomic Records & Controllable GRCh38 Targeted Sequencing Reads
+# gene-ngs: Five-Layer Physical Truth Auditing & Controllable GRCh38 Targeted Cancer Sequencing Benchmark
 
-This repository provides the end-to-end generation, blind-test evaluation, physical NGS simulation/calling, P0 honesty audit, and verification code supporting **Version 3 (V3)** of the **Synthetic pan-cancer genomic records linked to controllable targeted sequencing reads (MSK-IMPACT 2017 V3 benchmark)** dataset.
+This repository provides the end-to-end generation, five-layer physical truth auditing framework, standalone auditing CLI, multi-caller/CNVkit/aligner benchmarking suite, wet-lab SEQC2 validation code, and frozen verification artifacts supporting:
 
-## Release Status
+> **Five-layer physical truth auditing diagnoses hidden failure modes in targeted somatic cancer sequencing**  
+> Yanlong Li (ORCID: `0009-0004-2203-7434`), Zhangyi Shen* (ORCID: `0000-0001-7112-6880`), Zhichao Li, Kunpeng Ji, Ao Dong, Wenjie Li, Fulong Chen  
+> *NAR Genomics and Bioinformatics* (submitted)
 
-- **ScienceDB Dataset Record**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a)
+## Release Status & Persistent Identifiers
+
+- **Zenodo Code & Structured Evaluation Archive (`v3.2-nargab`)**: [10.5281/zenodo.25218277](https://doi.org/10.5281/zenodo.25218277) (MIT License for software; CC-BY 4.0 for original structured evaluation outputs)
+- **ScienceDB Dataset Record (`V3`, 24.60 GiB, 1,248 PE150 FASTQ pairs)**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a) (ODbL 1.0)
   - **Version 3 (V3)**: **53 files (`24.60 GiB` / `26.41 GB` decimal)** prepared for ScienceDB, including `42` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv`, 5-layer physical/novelty audits, `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`, `evaluation/p0_04_tmb_and_vep_audit_report.json`, and `evaluation/p2_statistical_audit_2000boot_groupkfold.json`), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`52` hashed objects excluding self).
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
-- **Code Release**: `v3.0.2` (MIT License) — see [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Code Release**: `v3.2-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt); see also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Standalone Five-Layer Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (supports both **Full 5-Layer Mode** for synthetic benchmarks with Layer 2 logs and **Partial Real-Data Mode** for wet-lab BAM + VCF + optional FASTQ without Layer 2 logs).
+
+### Quickstart: Standalone Five-Layer Physical Truth Auditor
+```bash
+# 1. Self-contained 5-scenario smoke test (Full + Partial Real-Data Mode)
+python src/nargab_rev2/physical_truth_audit_cli.py --smoke-test
+
+# 2. Partial Real-Data Mode on any real BAM + VCF + GRCh38 truth TSV
+python src/nargab_rev2/physical_truth_audit_cli.py \
+  --truth truth_variants.tsv \
+  --bam sample.bam \
+  --vcf caller.vcf.gz \
+  --mode partial \
+  --out audit_results.json
+```
+
+### NARGAB Benchmarking & Auditing Modules (`src/nargab/`, `src/nargab_rev2/`, `evaluation/nargab_rev2/`)
+- `src/nargab_rev2/physical_truth_audit_cli.py`: Standalone general-purpose five-layer physical truth auditor.
+- `src/nargab_rev2/run_mc1_fault_benchmark.py`, `run_mc1_realpipeline_benchmark.py` & `run_rev3_targeted_audits.py`: Blinded 200-event controlled benchmark (13 fault classes), same-evidence flat baseline (`+28.0 pp` architectural gain), leave-one-layer-out ablations, 48-event unseen/composite/jitter stress test, 54-event `wgsim` real-pipeline benchmark, multi-scale SEQC2 block sign-flip sensitivity (100–1,000 kb), FreeBayes high-ploidy PoN specificity (`p = 2, 10, 20`), `CNVkit CDKN2B` `mask_bad_bins` causal proof, and Kish effective sample-size covariate diagnostics.
+- `src/nargab_rev2/run_mc2_confirmatory_200.py`: Isolated 200-sample simulated confirmatory cohort runner (zero patient/sample/template/seed overlap).
+- `src/nargab_rev2/run_mc3_freebayes_mechanism.py`: 123-BAM, 792-call FreeBayes mechanism sweep across VAF, depth, calling mode, ploidy, prior flags, BQ and MQ.
+- `src/nargab_rev2/run_mc4_addons_and_analyze.py`: Selected-factor 8-configuration `CNVkit` intervention + simulated XY/XX sex-ploidy and 10-normal specificity controls.
+- `src/nargab_rev2/run_mc5_ref_mapq_ablation.py`: 5-arm GRCh38 reference-assembly (Full+ALT / Primary / `bwa-postalt`) and relaxed MAPQ ablation.
+- `src/nargab_rev2/run_mc6_mc9_analyze.py` & `run_mc7_external_eval.py`: Unified identical-BAM 3-tier (`rtg vcfeval`) scoring, full 600-tumour BAM audit, and external wet-lab SEQC2 HCC1395/HCC1395BL + 194× real-background spike-in + independent `wgsim` validation.
+- `src/nargab_rev2/run_mc8_stats_and_final_audit.py` & `audit_final_manuscript.py`: `B = 10,000` cluster-paired bootstrap/TOST/Holm inference and automated manuscript/checksum verification.
+
+---
+
+## Frozen V3 Dataset Architecture & Baseline Summary
+
 - **Unified 1,248-Sample Sequencing Manifest**: [`manifests/v3_sequencing_sample_manifest_1248.tsv`](manifests/v3_sequencing_sample_manifest_1248.tsv) (exact 1:1 / 1:2 / 1:9 linkage across all `1,248` PE150 pairs; `560` synthetic templates linked + `9,440` tabular-only).
 - **Frozen Generative Model**: `data/v3_release/model/v3_gamma_logistic_configB_frozen.npz` (`SHA-256: c1e37bee7ac418f612743da8d5d6ef382fa9215042456b22932ded4b4666b018`).
 

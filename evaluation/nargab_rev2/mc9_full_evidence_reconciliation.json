@@ -1,0 +1,40 @@
+{
+  "audit": "Wave4_P1_MC9_Indel_503_Reconciliation_and_Full_600_Coverage_Check",
+  "v3_main_indel_count_correction": {
+    "v1_report_arithmetic_typo": 403,
+    "authoritative_exact_sum": 503,
+    "components": {
+      "DEL_1_5bp": 256,
+      "DEL_gt5bp": 116,
+      "INS_1_5bp": 115,
+      "INS_gt5bp": 16
+    },
+    "short_variant_total_check": {
+      "snv": 3115,
+      "mnv": 94,
+      "indels": 503,
+      "sum": 3712,
+      "matches_3712": true
+    },
+    "sv_total": 175
+  },
+  "realpaired_direct_check": {
+    "components": {
+      "DEL_1_5bp": 62,
+      "DEL_gt5bp": 28,
+      "INS_1_5bp": 28,
+      "INS_gt5bp": 1
+    },
+    "indels_sum": 119,
+    "short_variant_total_check": {
+      "snv": 811,
+      "mnv": 18,
+      "indels": 119,
+      "sum": 948,
+      "matches_948": true
+    },
+    "sv_total": 19
+  },
+  "layer3b_bam_ckpt_files_verified": 600,
+  "all_600_tumours_100pct_audited": true
+}

@@ -1,0 +1,7097 @@
+{
+  "experiment": "MC5_Reference_and_MAPQ_4Way_Ablation",
+  "elapsed_seconds": 1431.32,
+  "n_samples": 42,
+  "aggregate_by_arm": {
+    "R0_mm2_full": {
+      "missed_fusions_rescued_q1": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 0,
+        "V3_SYN_09361": 0
+      },
+      "missed_fusions_rescued_q0": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 1,
+        "V3_SYN_09361": 0
+      },
+      "missed_mnvs_rescued_m1": {
+        "RealPaired_045_Direct": false,
+        "V3_SYN_06080": false
+      },
+      "missed_mnvs_rescued_m0": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": false
+      },
+      "pos_ctrl_sv_tp_q1": 1,
+      "pos_ctrl_sv_n": 12,
+      "pos_ctrl_sv_fp_q1": 12,
+      "pos_ctrl_sv_tp_q0": 1,
+      "pos_ctrl_sv_fp_q0": 12,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "pos_ctrl_short_fp_m1": 0,
+      "pos_ctrl_mnv_tp_m0": 9,
+      "pos_ctrl_short_fp_m0": 1,
+      "neg_ctrl_fb_m1_fp": 0,
+      "neg_ctrl_fb_m0_fp": 0,
+      "neg_ctrl_delly_q1_fp": 0,
+      "neg_ctrl_delly_q0_fp": 0
+    },
+    "R1_mm2_primary": {
+      "missed_fusions_rescued_q1": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 0,
+        "V3_SYN_09361": 0
+      },
+      "missed_fusions_rescued_q0": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 1,
+        "V3_SYN_09361": 0
+      },
+      "missed_mnvs_rescued_m1": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": true
+      },
+      "missed_mnvs_rescued_m0": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": true
+      },
+      "pos_ctrl_sv_tp_q1": 1,
+      "pos_ctrl_sv_n": 12,
+      "pos_ctrl_sv_fp_q1": 12,
+      "pos_ctrl_sv_tp_q0": 1,
+      "pos_ctrl_sv_fp_q0": 12,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "pos_ctrl_short_fp_m1": 0,
+      "pos_ctrl_mnv_tp_m0": 9,
+      "pos_ctrl_short_fp_m0": 1,
+      "neg_ctrl_fb_m1_fp": 0,
+      "neg_ctrl_fb_m0_fp": 0,
+      "neg_ctrl_delly_q1_fp": 0,
+      "neg_ctrl_delly_q0_fp": 0
+    },
+    "R0_bwa_full": {
+      "missed_fusions_rescued_q1": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 0,
+        "V3_SYN_09361": 0
+      },
+      "missed_fusions_rescued_q0": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 1,
+        "V3_SYN_09361": 0
+      },
+      "missed_mnvs_rescued_m1": {
+        "RealPaired_045_Direct": false,
+        "V3_SYN_06080": false
+      },
+      "missed_mnvs_rescued_m0": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": false
+      },
+      "pos_ctrl_sv_tp_q1": 1,
+      "pos_ctrl_sv_n": 12,
+      "pos_ctrl_sv_fp_q1": 12,
+      "pos_ctrl_sv_tp_q0": 1,
+      "pos_ctrl_sv_fp_q0": 12,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "pos_ctrl_short_fp_m1": 0,
+      "pos_ctrl_mnv_tp_m0": 9,
+      "pos_ctrl_short_fp_m0": 1,
+      "neg_ctrl_fb_m1_fp": 0,
+      "neg_ctrl_fb_m0_fp": 0,
+      "neg_ctrl_delly_q1_fp": 0,
+      "neg_ctrl_delly_q0_fp": 0
+    },
+    "R1_bwa_primary": {
+      "missed_fusions_rescued_q1": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 0,
+        "V3_SYN_09361": 0
+      },
+      "missed_fusions_rescued_q0": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 1,
+        "V3_SYN_09361": 0
+      },
+      "missed_mnvs_rescued_m1": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": true
+      },
+      "missed_mnvs_rescued_m0": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": true
+      },
+      "pos_ctrl_sv_tp_q1": 1,
+      "pos_ctrl_sv_n": 12,
+      "pos_ctrl_sv_fp_q1": 12,
+      "pos_ctrl_sv_tp_q0": 1,
+      "pos_ctrl_sv_fp_q0": 12,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "pos_ctrl_short_fp_m1": 0,
+      "pos_ctrl_mnv_tp_m0": 9,
+      "pos_ctrl_short_fp_m0": 1,
+      "neg_ctrl_fb_m1_fp": 0,
+      "neg_ctrl_fb_m0_fp": 0,
+      "neg_ctrl_delly_q1_fp": 0,
+      "neg_ctrl_delly_q0_fp": 0
+    },
+    "R2_bwa_alt_aware": {
+      "missed_fusions_rescued_q1": {
+        "V3_SYN_01632": 0,
+        "V3_SYN_02371": 0,
+        "V3_SYN_03107": 0,
+        "V3_SYN_09361": 0
+      },
+      "missed_fusions_rescued_q0": {},
+      "missed_mnvs_rescued_m1": {
+        "RealPaired_045_Direct": true,
+        "V3_SYN_06080": true
+      },
+      "missed_mnvs_rescued_m0": {},
+      "pos_ctrl_sv_tp_q1": 1,
+      "pos_ctrl_sv_n": 12,
+      "pos_ctrl_sv_fp_q1": 12,
+      "pos_ctrl_sv_tp_q0": 0,
+      "pos_ctrl_sv_fp_q0": 0,
+      "pos_ctrl_mnv_tp_m1": 9,
+      "pos_ctrl_mnv_n": 13,
+      "pos_ctrl_short_fp_m1": 0,
+      "pos_ctrl_mnv_tp_m0": 0,
+      "pos_ctrl_short_fp_m0": 0,
+      "neg_ctrl_fb_m1_fp": 0,
+      "neg_ctrl_fb_m0_fp": 0,
+      "neg_ctrl_delly_q1_fp": 0,
+      "neg_ctrl_delly_q0_fp": 0
+    }
+  },
+  "per_sample_records": [
+    {
+      "sample_id": "V3_SYN_01632",
+      "role": "missed_fusion",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 4,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "B2M--TRIM69",
+              "b1": {
+                "dp": 124,
+                "mq0_frac": 0.9919,
+                "med_mq": 0.0,
+                "sc25": 8,
+                "sa": 8
+              },
+              "b2": {
+                "dp": 18,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 11,
+                "sa": 9
+              }
+            }
+          ]
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "B2M--TRIM69",
+              "b1": {
+                "dp": 240,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 16,
+                "sa": 15
+              },
+              "b2": {
+                "dp": 29,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 18,
+                "sa": 15
+              }
+            }
+          ]
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "B2M--TRIM69",
+              "b1": {
+                "dp": 98,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 5,
+                "sa": 5
+              },
+              "b2": {
+                "dp": 10,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 5,
+                "sa": 5
+              }
+            }
+          ]
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "B2M--TRIM69",
+              "b1": {
+                "dp": 235,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 11,
+                "sa": 11
+              },
+              "b2": {
+                "dp": 19,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 8,
+                "sa": 8
+              }
+            }
+          ]
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "B2M--TRIM69",
+              "b1": {
+                "dp": 235,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 11,
+                "sa": 11
+              },
+              "b2": {
+                "dp": 19,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 8,
+                "sa": 8
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_02371",
+      "role": "missed_fusion",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 7,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "CDKN2A--CDKN2A",
+              "b1": {
+                "dp": 185,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              },
+              "b2": {
+                "dp": 392,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              }
+            }
+          ]
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "CDKN2A--CDKN2A",
+              "b1": {
+                "dp": 185,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              },
+              "b2": {
+                "dp": 392,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              }
+            }
+          ]
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "CDKN2A--CDKN2A",
+              "b1": {
+                "dp": 185,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              },
+              "b2": {
+                "dp": 391,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 0,
+                "sa": 0
+              }
+            }
+          ]
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "CDKN2A--CDKN2A",
+              "b1": {
+                "dp": 185,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              },
+              "b2": {
+                "dp": 391,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 0,
+                "sa": 0
+              }
+            }
+          ]
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "CDKN2A--CDKN2A",
+              "b1": {
+                "dp": 185,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 1,
+                "sa": 1
+              },
+              "b2": {
+                "dp": 391,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 0,
+                "sa": 0
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_03107",
+      "role": "missed_fusion",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 8,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "TERT--ZNF595",
+              "b1": {
+                "dp": 1072,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 20,
+                "sa": 18
+              },
+              "b2": {
+                "dp": 19,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 10,
+                "sa": 10
+              }
+            }
+          ]
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "TERT--ZNF595",
+              "b1": {
+                "dp": 1072,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 20,
+                "sa": 18
+              },
+              "b2": {
+                "dp": 16,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 10,
+                "sa": 10
+              }
+            }
+          ]
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "TERT--ZNF595",
+              "b1": {
+                "dp": 1065,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 13,
+                "sa": 12
+              },
+              "b2": {
+                "dp": 11,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 5,
+                "sa": 5
+              }
+            }
+          ]
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "TERT--ZNF595",
+              "b1": {
+                "dp": 1065,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 13,
+                "sa": 12
+              },
+              "b2": {
+                "dp": 11,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 5,
+                "sa": 5
+              }
+            }
+          ]
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "TERT--ZNF595",
+              "b1": {
+                "dp": 1065,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 13,
+                "sa": 12
+              },
+              "b2": {
+                "dp": 11,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 5,
+                "sa": 5
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_09361",
+      "role": "missed_fusion",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 5,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 2,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "ROS1--TMEM181",
+              "b1": {
+                "dp": 400,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 60,
+                "sa": 59
+              },
+              "b2": {
+                "dp": 107,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 66,
+                "sa": 59
+              }
+            },
+            {
+              "fusion": "TERT--SLC6A3",
+              "b1": {
+                "dp": 988,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 53,
+                "sa": 47
+              },
+              "b2": {
+                "dp": 56,
+                "mq0_frac": 0.9464,
+                "med_mq": 0.0,
+                "sc25": 32,
+                "sa": 30
+              }
+            }
+          ]
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "ROS1--TMEM181",
+              "b1": {
+                "dp": 400,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 60,
+                "sa": 59
+              },
+              "b2": {
+                "dp": 107,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 66,
+                "sa": 59
+              }
+            },
+            {
+              "fusion": "TERT--SLC6A3",
+              "b1": {
+                "dp": 988,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 53,
+                "sa": 47
+              },
+              "b2": {
+                "dp": 83,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 51,
+                "sa": 47
+              }
+            }
+          ]
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "ROS1--TMEM181",
+              "b1": {
+                "dp": 374,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 34,
+                "sa": 31
+              },
+              "b2": {
+                "dp": 74,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 31
+              }
+            },
+            {
+              "fusion": "TERT--SLC6A3",
+              "b1": {
+                "dp": 968,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 30
+              },
+              "b2": {
+                "dp": 25,
+                "mq0_frac": 1.0,
+                "med_mq": 0.0,
+                "sc25": 14,
+                "sa": 13
+              }
+            }
+          ]
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "ROS1--TMEM181",
+              "b1": {
+                "dp": 374,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 34,
+                "sa": 31
+              },
+              "b2": {
+                "dp": 74,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 31
+              }
+            },
+            {
+              "fusion": "TERT--SLC6A3",
+              "b1": {
+                "dp": 968,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 30
+              },
+              "b2": {
+                "dp": 56,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 24,
+                "sa": 23
+              }
+            }
+          ]
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "missed_sv_anatomy": [
+            {
+              "fusion": "ROS1--TMEM181",
+              "b1": {
+                "dp": 374,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 34,
+                "sa": 31
+              },
+              "b2": {
+                "dp": 74,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 31
+              }
+            },
+            {
+              "fusion": "TERT--SLC6A3",
+              "b1": {
+                "dp": 968,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 33,
+                "sa": 30
+              },
+              "b2": {
+                "dp": 56,
+                "mq0_frac": 0.0,
+                "med_mq": 60.0,
+                "sc25": 24,
+                "sa": 23
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "RealPaired_045_Direct",
+      "role": "missed_mnv",
+      "group": "RealPaired_Direct",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 12,
+      "n_truth_mnv": 2,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "missed_mnv_anatomy": {
+            "gene": "AKT3",
+            "locus": "chr1:243695665 CC>AT",
+            "mapq_stats": {
+              "dp": 83,
+              "mq0_frac": 0.9398,
+              "med_mq": 0.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": false,
+            "fb_m0_called": true
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "missed_mnv_anatomy": {
+            "gene": "AKT3",
+            "locus": "chr1:243695665 CC>AT",
+            "mapq_stats": {
+              "dp": 168,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": true
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "missed_mnv_anatomy": {
+            "gene": "AKT3",
+            "locus": "chr1:243695665 CC>AT",
+            "mapq_stats": {
+              "dp": 92,
+              "mq0_frac": 1.0,
+              "med_mq": 0.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": false,
+            "fb_m0_called": true
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "missed_mnv_anatomy": {
+            "gene": "AKT3",
+            "locus": "chr1:243695665 CC>AT",
+            "mapq_stats": {
+              "dp": 168,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": true
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 12,
+            "tp": 12,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "missed_mnv_anatomy": {
+            "gene": "AKT3",
+            "locus": "chr1:243695665 CC>AT",
+            "mapq_stats": {
+              "dp": 168,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": null
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_06080",
+      "role": "missed_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 30,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 28,
+            "tp": 28,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 28,
+            "tp": 28,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "missed_mnv_anatomy": {
+            "gene": "NOTCH4",
+            "locus": "chr6:32198467 GG>AA",
+            "mapq_stats": {
+              "dp": 38,
+              "mq0_frac": 1.0,
+              "med_mq": 0.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": false,
+            "fb_m0_called": false
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 29,
+            "tp": 29,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 29,
+            "tp": 29,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "missed_mnv_anatomy": {
+            "gene": "NOTCH4",
+            "locus": "chr6:32198467 GG>AA",
+            "mapq_stats": {
+              "dp": 239,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": true
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 28,
+            "tp": 28,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 28,
+            "tp": 28,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "missed_mnv_anatomy": {
+            "gene": "NOTCH4",
+            "locus": "chr6:32198467 GG>AA",
+            "mapq_stats": {
+              "dp": 37,
+              "mq0_frac": 1.0,
+              "med_mq": 0.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": false,
+            "fb_m0_called": false
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 29,
+            "tp": 29,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 29,
+            "tp": 29,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "missed_mnv_anatomy": {
+            "gene": "NOTCH4",
+            "locus": "chr6:32198467 GG>AA",
+            "mapq_stats": {
+              "dp": 239,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 0
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": true
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 29,
+            "tp": 29,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "missed_mnv_anatomy": {
+            "gene": "NOTCH4",
+            "locus": "chr6:32198467 GG>AA",
+            "mapq_stats": {
+              "dp": 239,
+              "mq0_frac": 0.0,
+              "med_mq": 60.0,
+              "sc25": 0,
+              "sa": 1
+            },
+            "fb_m1_called": true,
+            "fb_m0_called": null
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM3_01",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM3",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM3_02",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM3",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM3_03",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM3",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM3_04",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM3",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM5_01",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM5",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 1,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 1,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM5_02",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM5",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM5_03",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM5",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "PoN_IM5_04",
+      "role": "neg_pon",
+      "group": "Normal_PoN_IM5",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00380",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00836",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00850",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_01544",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_02320",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_02389",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_02423",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_02631",
+      "role": "neg_zeromut",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 0,
+            "n_calls_all": 0,
+            "n_truth_sv": 0,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 0,
+            "per_sv_pass": []
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00185",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 5,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00298",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 76,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 74,
+            "tp": 74,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 75,
+            "tp": 75,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 76,
+            "tp": 76,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 76,
+            "tp": 76,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 74,
+            "tp": 74,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 75,
+            "tp": 75,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 76,
+            "tp": 76,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 76,
+            "tp": 76,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 76,
+            "tp": 76,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00439",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 3,
+      "n_truth_mnv": 2,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 2
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00531",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 45,
+      "n_truth_mnv": 2,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 42,
+            "tp": 42,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 45,
+            "tp": 44,
+            "fp": 1,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 44,
+            "tp": 44,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 46,
+            "tp": 45,
+            "fp": 1,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 42,
+            "tp": 42,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 46,
+            "tp": 45,
+            "fp": 1,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 44,
+            "tp": 44,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 46,
+            "tp": 45,
+            "fp": 1,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 44,
+            "tp": 44,
+            "fp": 0,
+            "mnv_tp": 2,
+            "mnv_n": 2
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00582",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 7,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 7,
+            "tp": 7,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00629",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 6,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 6,
+            "tp": 6,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00728",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 102,
+      "n_truth_mnv": 2,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 96,
+            "tp": 96,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 97,
+            "tp": 97,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 99,
+            "tp": 99,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 99,
+            "tp": 99,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 96,
+            "tp": 96,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 97,
+            "tp": 97,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 99,
+            "tp": 99,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 99,
+            "tp": 99,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 99,
+            "tp": 99,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00988",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 8,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_01168",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM3",
+      "core_bp": 1034859,
+      "n_truth_short": 10,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 10,
+            "tp": 10,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_01334",
+      "role": "pos_ctrl_mnv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 4,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 0,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00070",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 4,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 1,
+            "tp_all": 1,
+            "fp_pass": 0,
+            "per_sv_pass": [
+              true
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00093",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 4,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 4,
+            "tp": 4,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00368",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 11,
+      "n_truth_mnv": 1,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 11,
+            "tp": 11,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 1
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00410",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 1,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00543",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 46,
+      "n_truth_mnv": 2,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 8,
+            "tp": 8,
+            "fp": 0,
+            "mnv_tp": 1,
+            "mnv_n": 2
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00702",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 0,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 2,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 0,
+            "tp": 0,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 2,
+            "n_calls_all": 2,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 2,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00725",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 3,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00796",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 4,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 2,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 3,
+            "tp": 3,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 3,
+            "n_calls_all": 3,
+            "n_truth_sv": 2,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 3,
+            "per_sv_pass": [
+              false,
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00831",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 5,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 2,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 5,
+            "tp": 5,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    },
+    {
+      "sample_id": "V3_SYN_00960",
+      "role": "pos_ctrl_sv",
+      "group": "V3_Main_120x",
+      "panel_id": "IM5",
+      "core_bp": 1171030,
+      "n_truth_short": 1,
+      "n_truth_mnv": 0,
+      "n_truth_sv": 1,
+      "status": "complete",
+      "arms": {
+        "R0_mm2_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_mm2_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R0_bwa_full": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R1_bwa_primary": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          },
+          "R3_fb_m0_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "R3_delly_q0": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        },
+        "R2_bwa_alt_aware": {
+          "fb_m1_ao5_af4": {
+            "n_calls": 1,
+            "tp": 1,
+            "fp": 0,
+            "mnv_tp": 0,
+            "mnv_n": 0
+          },
+          "delly_q1": {
+            "n_calls_pass": 1,
+            "n_calls_all": 1,
+            "n_truth_sv": 1,
+            "tp_pass": 0,
+            "tp_all": 0,
+            "fp_pass": 1,
+            "per_sv_pass": [
+              false
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

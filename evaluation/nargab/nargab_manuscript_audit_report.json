@@ -1,0 +1,34 @@
+{
+  "main_tex": {
+    "file": "main.tex",
+    "labels_count": 10,
+    "refs_count": 10,
+    "missing_refs": [],
+    "bibitems_count": 25,
+    "cites_count": 25,
+    "missing_cites": [],
+    "unused_bibitems": [],
+    "used_custom_macros": 400,
+    "undefined_macros": [],
+    "graphics_count": 6,
+    "missing_graphics": []
+  },
+  "supplementary_tex": {
+    "file": "supplementary.tex",
+    "labels_count": 14,
+    "refs_count": 8,
+    "missing_refs": [],
+    "bibitems_count": 0,
+    "cites_count": 0,
+    "missing_cites": [],
+    "unused_bibitems": [],
+    "used_custom_macros": 303,
+    "undefined_macros": [],
+    "graphics_count": 4,
+    "missing_graphics": []
+  },
+  "json_macro_spot_checks_total": 8,
+  "json_macro_mismatches": [],
+  "frozen_v3_release_modifications": [],
+  "all_checks_passed": true
+}

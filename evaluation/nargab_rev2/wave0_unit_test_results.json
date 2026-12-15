@@ -1,0 +1,320 @@
+{
+  "tests": {
+    "independent_bam_spikein": {
+      "pairs_written": 13334,
+      "realigned_reads": 26668,
+      "proper_pair_pct": 100.0,
+      "cigar_and_qual_array_valid": true,
+      "events_verified": [
+        {
+          "name": "SNV_15pct",
+          "target_vaf": 0.15,
+          "observed_bam_call": {
+            "dp": 227,
+            "ao": 27,
+            "vaf": 0.1189,
+            "qual": 0.0
+          },
+          "vaf_within_3sigma": true
+        },
+        {
+          "name": "MNV_3bp_20pct",
+          "target_vaf": 0.2,
+          "observed_bam_call": {
+            "dp": 207,
+            "ao": 31,
+            "vaf": 0.1498,
+            "qual": 3.70661e-14
+          },
+          "vaf_within_3sigma": true
+        },
+        {
+          "name": "DEL_3bp_15pct",
+          "target_vaf": 0.15,
+          "observed_bam_call": {
+            "dp": 203,
+            "ao": 21,
+            "vaf": 0.1034,
+            "qual": 0.0
+          },
+          "vaf_within_3sigma": true
+        },
+        {
+          "name": "DEL_10bp_15pct",
+          "target_vaf": 0.15,
+          "observed_bam_call": {
+            "dp": 171,
+            "ao": 21,
+            "vaf": 0.1228,
+            "qual": 0.0
+          },
+          "vaf_within_3sigma": true
+        },
+        {
+          "name": "INS_3bp_15pct",
+          "target_vaf": 0.15,
+          "observed_bam_call": {
+            "dp": 195,
+            "ao": 25,
+            "vaf": 0.1282,
+            "qual": 5.58107e-14
+          },
+          "vaf_within_3sigma": true
+        },
+        {
+          "name": "INS_9bp_15pct",
+          "target_vaf": 0.15,
+          "observed_bam_call": {
+            "dp": 219,
+            "ao": 27,
+            "vaf": 0.1233,
+            "qual": 0.0
+          },
+          "vaf_within_3sigma": true
+        }
+      ],
+      "PASS": true
+    },
+    "mc9_core_exact_competitive_probe": {
+      "events": [
+        {
+          "name": "SNV_15pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "REF",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 180,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26488
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 190,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26478
+          },
+          "spiked_exact": {
+            "ALT": 23,
+            "REF": 157,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26488
+          },
+          "spiked_fuzzy2": {
+            "ALT": 26,
+            "REF": 164,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26478
+          },
+          "PASS": true
+        },
+        {
+          "name": "MNV_3bp_20pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "NO_HIT",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 162,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26506
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 175,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26493
+          },
+          "spiked_exact": {
+            "ALT": 25,
+            "REF": 137,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26506
+          },
+          "spiked_fuzzy2": {
+            "ALT": 28,
+            "REF": 147,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26493
+          },
+          "PASS": true
+        },
+        {
+          "name": "DEL_3bp_15pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "NO_HIT",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 154,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26514
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 162,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26506
+          },
+          "spiked_exact": {
+            "ALT": 20,
+            "REF": 136,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26512
+          },
+          "spiked_fuzzy2": {
+            "ALT": 21,
+            "REF": 143,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26504
+          },
+          "PASS": true
+        },
+        {
+          "name": "DEL_10bp_15pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "NO_HIT",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 128,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26540
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 138,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26530
+          },
+          "spiked_exact": {
+            "ALT": 21,
+            "REF": 108,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26539
+          },
+          "spiked_fuzzy2": {
+            "ALT": 21,
+            "REF": 118,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26529
+          },
+          "PASS": true
+        },
+        {
+          "name": "INS_3bp_15pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "NO_HIT",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 160,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26508
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 171,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26497
+          },
+          "spiked_exact": {
+            "ALT": 18,
+            "REF": 141,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26509
+          },
+          "spiked_fuzzy2": {
+            "ALT": 19,
+            "REF": 150,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26499
+          },
+          "PASS": true
+        },
+        {
+          "name": "INS_9bp_15pct",
+          "synthetic_flank_mm1_result": "ALT",
+          "synthetic_core_mm1_result": "NO_HIT",
+          "wt_negctrl_exact": {
+            "ALT": 0,
+            "REF": 180,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26488
+          },
+          "wt_negctrl_fuzzy2": {
+            "ALT": 0,
+            "REF": 190,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26478
+          },
+          "spiked_exact": {
+            "ALT": 23,
+            "REF": 156,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26489
+          },
+          "spiked_fuzzy2": {
+            "ALT": 27,
+            "REF": 162,
+            "AMBIGUOUS": 0,
+            "NO_HIT": 26479
+          },
+          "PASS": true
+        }
+      ],
+      "PASS": true
+    }
+  },
+  "smoke": {
+    "rtg_vcfeval": {
+      "rc": 0,
+      "summary": "Threshold  True-pos-baseline  True-pos-call  False-pos  False-neg  Precision  Sensitivity  F-measure\n----------------------------------------------------------------------------------------------------\n     None                  6              6          0          0     1.0000       1.0000     1.0000"
+    },
+    "vcfdist": {
+      "rc": 0,
+      "stdout_tail": ""
+    },
+    "lofreq": {
+      "rc": 0,
+      "n_calls": 7
+    },
+    "vardict_java": {
+      "rc": 0,
+      "n_calls": 264
+    },
+    "freebayes_modes": {
+      "pooled_cont_m1": {
+        "rc": 0,
+        "snv15_qual": 0.0
+      },
+      "pooled_cont_m0": {
+        "rc": 0,
+        "snv15_qual": 0.0
+      },
+      "pooled_cont_ab_off": {
+        "rc": 0,
+        "snv15_qual": 2.12793e-07
+      },
+      "pooled_disc_p10": {
+        "rc": 0,
+        "snv15_qual": 236.432
+      },
+      "default_diploid": {
+        "rc": 0,
+        "snv15_qual": 0.0
+      }
+    },
+    "delly_sr_mapq": {
+      "q1": {
+        "rc": 0,
+        "stderr_tail": "[2026-Dec-13 11:37:37] Done."
+      },
+      "q0": {
+        "rc": 0,
+        "stderr_tail": "[2026-Dec-13 11:37:38] Done."
+      }
+    },
+    "cnvkit_flags": {
+      "has_diploid_parx_genome": true,
+      "has_no_edge": true
+    }
+  },
+  "elapsed_seconds": 230.52,
+  "all_unit_tests_passed": true
+}

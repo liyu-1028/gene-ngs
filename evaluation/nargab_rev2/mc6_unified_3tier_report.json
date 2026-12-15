@@ -1,0 +1,1097 @@
+{
+  "elapsed_seconds": 7200.13,
+  "identical_bam_source": "minimap2 -ax sr (608 core 120x samples)",
+  "identical_bam_auprc": {
+    "V3_Main_120x": {
+      "LoFreq_mm2_all": {
+        "exact_record_auprc": 0.8208,
+        "atomized_constituent_auprc": 0.89153
+      },
+      "FreeBayes_mm2_QUAL": {
+        "exact_record_auprc": 0.5709,
+        "atomized_constituent_auprc": 0.57326
+      },
+      "FreeBayes_mm2_AO": {
+        "exact_record_auprc": 0.91081,
+        "atomized_constituent_auprc": 0.91081
+      },
+      "VarDict_mm2_PASS_QUAL": {
+        "exact_record_auprc": 0.9505,
+        "atomized_constituent_auprc": 0.95167
+      },
+      "VarDict_mm2_ALL_QUAL": {
+        "exact_record_auprc": 0.9669,
+        "atomized_constituent_auprc": 0.96793
+      }
+    },
+    "RealPaired_Direct": {
+      "LoFreq_mm2_all": {
+        "exact_record_auprc": 0.91292,
+        "atomized_constituent_auprc": 0.95483
+      },
+      "FreeBayes_mm2_QUAL": {
+        "exact_record_auprc": 0.73037,
+        "atomized_constituent_auprc": 0.72892
+      },
+      "FreeBayes_mm2_AO": {
+        "exact_record_auprc": 0.96205,
+        "atomized_constituent_auprc": 0.96067
+      },
+      "VarDict_mm2_PASS_QUAL": {
+        "exact_record_auprc": 0.97043,
+        "atomized_constituent_auprc": 0.96888
+      },
+      "VarDict_mm2_ALL_QUAL": {
+        "exact_record_auprc": 0.9967,
+        "atomized_constituent_auprc": 0.99572
+      }
+    }
+  },
+  "operating_points_3tier": {
+    "V3_Main_120x": {
+      "LoFreq_OP_A": {
+        "exact_record": {
+          "tp_base": 3172,
+          "tp_call": 3172,
+          "fp": 168,
+          "fn": 540,
+          "recall": 0.85453,
+          "precision": 0.9497,
+          "f1": 0.8996
+        },
+        "atomized_constituent": {
+          "tp_base": 3336,
+          "tp_call": 3336,
+          "fp": 4,
+          "fn": 470,
+          "recall": 0.87651,
+          "precision": 0.9988,
+          "f1": 0.93367
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3254,
+          "tp_call": 3336,
+          "fp": 4,
+          "fn": 458,
+          "recall": 0.87662,
+          "precision": 0.9988,
+          "f1": 0.93373
+        },
+        "exact_mnv_tp": 0,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 226,
+            "n": 256,
+            "recall": 0.88281
+          },
+          "DEL_gt5bp": {
+            "tp": 100,
+            "n": 116,
+            "recall": 0.86207
+          },
+          "INS_1_5bp": {
+            "tp": 96,
+            "n": 115,
+            "recall": 0.83478
+          },
+          "INS_gt5bp": {
+            "tp": 15,
+            "n": 16,
+            "recall": 0.9375
+          },
+          "MNV": {
+            "tp": 0,
+            "n": 94,
+            "recall": 0.0
+          },
+          "SNV": {
+            "tp": 2735,
+            "n": 3115,
+            "recall": 0.87801
+          }
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_record": {
+          "tp_base": 3226,
+          "tp_call": 3226,
+          "fp": 172,
+          "fn": 486,
+          "recall": 0.86907,
+          "precision": 0.94938,
+          "f1": 0.90745
+        },
+        "atomized_constituent": {
+          "tp_base": 3390,
+          "tp_call": 3390,
+          "fp": 8,
+          "fn": 416,
+          "recall": 0.8907,
+          "precision": 0.99765,
+          "f1": 0.94114
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3308,
+          "tp_call": 3390,
+          "fp": 8,
+          "fn": 404,
+          "recall": 0.89116,
+          "precision": 0.99765,
+          "f1": 0.9414
+        },
+        "exact_mnv_tp": 0,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 238,
+            "n": 256,
+            "recall": 0.92969
+          },
+          "DEL_gt5bp": {
+            "tp": 105,
+            "n": 116,
+            "recall": 0.90517
+          },
+          "INS_1_5bp": {
+            "tp": 104,
+            "n": 115,
+            "recall": 0.90435
+          },
+          "INS_gt5bp": {
+            "tp": 16,
+            "n": 16,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 0,
+            "n": 94,
+            "recall": 0.0
+          },
+          "SNV": {
+            "tp": 2763,
+            "n": 3115,
+            "recall": 0.887
+          }
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_record": {
+          "tp_base": 2084,
+          "tp_call": 2084,
+          "fp": 2,
+          "fn": 1628,
+          "recall": 0.56142,
+          "precision": 0.99904,
+          "f1": 0.71887
+        },
+        "atomized_constituent": {
+          "tp_base": 2145,
+          "tp_call": 2145,
+          "fp": 2,
+          "fn": 1661,
+          "recall": 0.56358,
+          "precision": 0.99907,
+          "f1": 0.72065
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 2084,
+          "tp_call": 2084,
+          "fp": 2,
+          "fn": 1628,
+          "recall": 0.56142,
+          "precision": 0.99904,
+          "f1": 0.71887
+        },
+        "exact_mnv_tp": 61,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 140,
+            "n": 256,
+            "recall": 0.54688
+          },
+          "DEL_gt5bp": {
+            "tp": 66,
+            "n": 116,
+            "recall": 0.56897
+          },
+          "INS_1_5bp": {
+            "tp": 60,
+            "n": 115,
+            "recall": 0.52174
+          },
+          "INS_gt5bp": {
+            "tp": 9,
+            "n": 16,
+            "recall": 0.5625
+          },
+          "MNV": {
+            "tp": 61,
+            "n": 94,
+            "recall": 0.64894
+          },
+          "SNV": {
+            "tp": 1748,
+            "n": 3115,
+            "recall": 0.56116
+          }
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_record": {
+          "tp_base": 3256,
+          "tp_call": 3256,
+          "fp": 2,
+          "fn": 456,
+          "recall": 0.87716,
+          "precision": 0.99939,
+          "f1": 0.93429
+        },
+        "atomized_constituent": {
+          "tp_base": 3338,
+          "tp_call": 3338,
+          "fp": 2,
+          "fn": 468,
+          "recall": 0.87704,
+          "precision": 0.9994,
+          "f1": 0.93423
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3256,
+          "tp_call": 3256,
+          "fp": 2,
+          "fn": 456,
+          "recall": 0.87716,
+          "precision": 0.99939,
+          "f1": 0.93429
+        },
+        "exact_mnv_tp": 82,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 226,
+            "n": 256,
+            "recall": 0.88281
+          },
+          "DEL_gt5bp": {
+            "tp": 102,
+            "n": 116,
+            "recall": 0.87931
+          },
+          "INS_1_5bp": {
+            "tp": 95,
+            "n": 115,
+            "recall": 0.82609
+          },
+          "INS_gt5bp": {
+            "tp": 15,
+            "n": 16,
+            "recall": 0.9375
+          },
+          "MNV": {
+            "tp": 82,
+            "n": 94,
+            "recall": 0.87234
+          },
+          "SNV": {
+            "tp": 2736,
+            "n": 3115,
+            "recall": 0.87833
+          }
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_record": {
+          "tp_base": 3196,
+          "tp_call": 3196,
+          "fp": 2,
+          "fn": 516,
+          "recall": 0.86099,
+          "precision": 0.99937,
+          "f1": 0.92504
+        },
+        "atomized_constituent": {
+          "tp_base": 3274,
+          "tp_call": 3274,
+          "fp": 2,
+          "fn": 532,
+          "recall": 0.86022,
+          "precision": 0.99939,
+          "f1": 0.9246
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3196,
+          "tp_call": 3196,
+          "fp": 2,
+          "fn": 516,
+          "recall": 0.86099,
+          "precision": 0.99937,
+          "f1": 0.92504
+        },
+        "exact_mnv_tp": 78,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 224,
+            "n": 256,
+            "recall": 0.875
+          },
+          "DEL_gt5bp": {
+            "tp": 99,
+            "n": 116,
+            "recall": 0.85345
+          },
+          "INS_1_5bp": {
+            "tp": 95,
+            "n": 115,
+            "recall": 0.82609
+          },
+          "INS_gt5bp": {
+            "tp": 15,
+            "n": 16,
+            "recall": 0.9375
+          },
+          "MNV": {
+            "tp": 78,
+            "n": 94,
+            "recall": 0.82979
+          },
+          "SNV": {
+            "tp": 2685,
+            "n": 3115,
+            "recall": 0.86196
+          }
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_record": {
+          "tp_base": 3287,
+          "tp_call": 3287,
+          "fp": 4,
+          "fn": 425,
+          "recall": 0.88551,
+          "precision": 0.99878,
+          "f1": 0.93874
+        },
+        "atomized_constituent": {
+          "tp_base": 3369,
+          "tp_call": 3369,
+          "fp": 4,
+          "fn": 437,
+          "recall": 0.88518,
+          "precision": 0.99881,
+          "f1": 0.93857
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3287,
+          "tp_call": 3287,
+          "fp": 4,
+          "fn": 425,
+          "recall": 0.88551,
+          "precision": 0.99878,
+          "f1": 0.93874
+        },
+        "exact_mnv_tp": 82,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 229,
+            "n": 256,
+            "recall": 0.89453
+          },
+          "DEL_gt5bp": {
+            "tp": 102,
+            "n": 116,
+            "recall": 0.87931
+          },
+          "INS_1_5bp": {
+            "tp": 95,
+            "n": 115,
+            "recall": 0.82609
+          },
+          "INS_gt5bp": {
+            "tp": 15,
+            "n": 16,
+            "recall": 0.9375
+          },
+          "MNV": {
+            "tp": 82,
+            "n": 94,
+            "recall": 0.87234
+          },
+          "SNV": {
+            "tp": 2764,
+            "n": 3115,
+            "recall": 0.88732
+          }
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_record": {
+          "tp_base": 3273,
+          "tp_call": 3273,
+          "fp": 6,
+          "fn": 439,
+          "recall": 0.88173,
+          "precision": 0.99817,
+          "f1": 0.93635
+        },
+        "atomized_constituent": {
+          "tp_base": 3358,
+          "tp_call": 3358,
+          "fp": 4,
+          "fn": 448,
+          "recall": 0.88229,
+          "precision": 0.99881,
+          "f1": 0.93694
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3273,
+          "tp_call": 3274,
+          "fp": 5,
+          "fn": 439,
+          "recall": 0.88173,
+          "precision": 0.99848,
+          "f1": 0.93648
+        },
+        "exact_mnv_tp": 83,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 226,
+            "n": 256,
+            "recall": 0.88281
+          },
+          "DEL_gt5bp": {
+            "tp": 108,
+            "n": 116,
+            "recall": 0.93103
+          },
+          "INS_1_5bp": {
+            "tp": 96,
+            "n": 115,
+            "recall": 0.83478
+          },
+          "INS_gt5bp": {
+            "tp": 16,
+            "n": 16,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 83,
+            "n": 94,
+            "recall": 0.88298
+          },
+          "SNV": {
+            "tp": 2744,
+            "n": 3115,
+            "recall": 0.8809
+          }
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_record": {
+          "tp_base": 3463,
+          "tp_call": 3463,
+          "fp": 9,
+          "fn": 249,
+          "recall": 0.93292,
+          "precision": 0.99741,
+          "f1": 0.96409
+        },
+        "atomized_constituent": {
+          "tp_base": 3552,
+          "tp_call": 3552,
+          "fp": 8,
+          "fn": 254,
+          "recall": 0.93326,
+          "precision": 0.99775,
+          "f1": 0.96443
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 3463,
+          "tp_call": 3464,
+          "fp": 8,
+          "fn": 249,
+          "recall": 0.93292,
+          "precision": 0.9977,
+          "f1": 0.96422
+        },
+        "exact_mnv_tp": 87,
+        "exact_mnv_n": 94,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 239,
+            "n": 256,
+            "recall": 0.93359
+          },
+          "DEL_gt5bp": {
+            "tp": 109,
+            "n": 116,
+            "recall": 0.93966
+          },
+          "INS_1_5bp": {
+            "tp": 103,
+            "n": 115,
+            "recall": 0.89565
+          },
+          "INS_gt5bp": {
+            "tp": 16,
+            "n": 16,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 87,
+            "n": 94,
+            "recall": 0.92553
+          },
+          "SNV": {
+            "tp": 2909,
+            "n": 3115,
+            "recall": 0.93387
+          }
+        }
+      }
+    },
+    "RealPaired_Direct": {
+      "LoFreq_OP_A": {
+        "exact_record": {
+          "tp_base": 888,
+          "tp_call": 888,
+          "fp": 35,
+          "fn": 60,
+          "recall": 0.93671,
+          "precision": 0.96208,
+          "f1": 0.94923
+        },
+        "atomized_constituent": {
+          "tp_base": 918,
+          "tp_call": 918,
+          "fp": 5,
+          "fn": 47,
+          "recall": 0.9513,
+          "precision": 0.99458,
+          "f1": 0.97246
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 905,
+          "tp_call": 922,
+          "fp": 1,
+          "fn": 43,
+          "recall": 0.95464,
+          "precision": 0.99892,
+          "f1": 0.97628
+        },
+        "exact_mnv_tp": 1,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 57,
+            "n": 62,
+            "recall": 0.91935
+          },
+          "DEL_gt5bp": {
+            "tp": 21,
+            "n": 28,
+            "recall": 0.75
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 1,
+            "n": 18,
+            "recall": 0.05556
+          },
+          "SNV": {
+            "tp": 781,
+            "n": 811,
+            "recall": 0.96301
+          }
+        }
+      },
+      "LoFreq_OP_B": {
+        "exact_record": {
+          "tp_base": 892,
+          "tp_call": 892,
+          "fp": 36,
+          "fn": 56,
+          "recall": 0.94093,
+          "precision": 0.96121,
+          "f1": 0.95096
+        },
+        "atomized_constituent": {
+          "tp_base": 922,
+          "tp_call": 922,
+          "fp": 6,
+          "fn": 43,
+          "recall": 0.95544,
+          "precision": 0.99353,
+          "f1": 0.97412
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 909,
+          "tp_call": 926,
+          "fp": 2,
+          "fn": 39,
+          "recall": 0.95886,
+          "precision": 0.99784,
+          "f1": 0.97796
+        },
+        "exact_mnv_tp": 1,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 57,
+            "n": 62,
+            "recall": 0.91935
+          },
+          "DEL_gt5bp": {
+            "tp": 25,
+            "n": 28,
+            "recall": 0.89286
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 1,
+            "n": 18,
+            "recall": 0.05556
+          },
+          "SNV": {
+            "tp": 781,
+            "n": 811,
+            "recall": 0.96301
+          }
+        }
+      },
+      "FreeBayes_QUAL_A": {
+        "exact_record": {
+          "tp_base": 679,
+          "tp_call": 679,
+          "fp": 0,
+          "fn": 269,
+          "recall": 0.71624,
+          "precision": 1.0,
+          "f1": 0.83467
+        },
+        "atomized_constituent": {
+          "tp_base": 690,
+          "tp_call": 690,
+          "fp": 0,
+          "fn": 275,
+          "recall": 0.71503,
+          "precision": 1.0,
+          "f1": 0.83384
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 679,
+          "tp_call": 679,
+          "fp": 0,
+          "fn": 269,
+          "recall": 0.71624,
+          "precision": 1.0,
+          "f1": 0.83467
+        },
+        "exact_mnv_tp": 12,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 50,
+            "n": 62,
+            "recall": 0.80645
+          },
+          "DEL_gt5bp": {
+            "tp": 18,
+            "n": 28,
+            "recall": 0.64286
+          },
+          "INS_1_5bp": {
+            "tp": 21,
+            "n": 28,
+            "recall": 0.75
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 12,
+            "n": 18,
+            "recall": 0.66667
+          },
+          "SNV": {
+            "tp": 577,
+            "n": 811,
+            "recall": 0.71147
+          }
+        }
+      },
+      "FreeBayes_AO5_AF4": {
+        "exact_record": {
+          "tp_base": 906,
+          "tp_call": 906,
+          "fp": 0,
+          "fn": 42,
+          "recall": 0.9557,
+          "precision": 1.0,
+          "f1": 0.97735
+        },
+        "atomized_constituent": {
+          "tp_base": 921,
+          "tp_call": 921,
+          "fp": 0,
+          "fn": 44,
+          "recall": 0.9544,
+          "precision": 1.0,
+          "f1": 0.97667
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 906,
+          "tp_call": 906,
+          "fp": 0,
+          "fn": 42,
+          "recall": 0.9557,
+          "precision": 1.0,
+          "f1": 0.97735
+        },
+        "exact_mnv_tp": 16,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 59,
+            "n": 62,
+            "recall": 0.95161
+          },
+          "DEL_gt5bp": {
+            "tp": 22,
+            "n": 28,
+            "recall": 0.78571
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 16,
+            "n": 18,
+            "recall": 0.88889
+          },
+          "SNV": {
+            "tp": 781,
+            "n": 811,
+            "recall": 0.96301
+          }
+        }
+      },
+      "FreeBayes_AO6_AF2": {
+        "exact_record": {
+          "tp_base": 896,
+          "tp_call": 896,
+          "fp": 0,
+          "fn": 52,
+          "recall": 0.94515,
+          "precision": 1.0,
+          "f1": 0.9718
+        },
+        "atomized_constituent": {
+          "tp_base": 911,
+          "tp_call": 911,
+          "fp": 0,
+          "fn": 54,
+          "recall": 0.94404,
+          "precision": 1.0,
+          "f1": 0.97122
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 896,
+          "tp_call": 896,
+          "fp": 0,
+          "fn": 52,
+          "recall": 0.94515,
+          "precision": 1.0,
+          "f1": 0.9718
+        },
+        "exact_mnv_tp": 16,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 58,
+            "n": 62,
+            "recall": 0.93548
+          },
+          "DEL_gt5bp": {
+            "tp": 22,
+            "n": 28,
+            "recall": 0.78571
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 16,
+            "n": 18,
+            "recall": 0.88889
+          },
+          "SNV": {
+            "tp": 772,
+            "n": 811,
+            "recall": 0.95191
+          }
+        }
+      },
+      "FreeBayes_AO5_AF2": {
+        "exact_record": {
+          "tp_base": 907,
+          "tp_call": 907,
+          "fp": 1,
+          "fn": 41,
+          "recall": 0.95675,
+          "precision": 0.9989,
+          "f1": 0.97737
+        },
+        "atomized_constituent": {
+          "tp_base": 922,
+          "tp_call": 922,
+          "fp": 1,
+          "fn": 43,
+          "recall": 0.95544,
+          "precision": 0.99892,
+          "f1": 0.97669
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 907,
+          "tp_call": 907,
+          "fp": 1,
+          "fn": 41,
+          "recall": 0.95675,
+          "precision": 0.9989,
+          "f1": 0.97737
+        },
+        "exact_mnv_tp": 16,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 59,
+            "n": 62,
+            "recall": 0.95161
+          },
+          "DEL_gt5bp": {
+            "tp": 23,
+            "n": 28,
+            "recall": 0.82143
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 16,
+            "n": 18,
+            "recall": 0.88889
+          },
+          "SNV": {
+            "tp": 781,
+            "n": 811,
+            "recall": 0.96301
+          }
+        }
+      },
+      "VarDict_ZeroFP_A": {
+        "exact_record": {
+          "tp_base": 912,
+          "tp_call": 912,
+          "fp": 0,
+          "fn": 36,
+          "recall": 0.96203,
+          "precision": 1.0,
+          "f1": 0.98065
+        },
+        "atomized_constituent": {
+          "tp_base": 927,
+          "tp_call": 927,
+          "fp": 0,
+          "fn": 38,
+          "recall": 0.96062,
+          "precision": 1.0,
+          "f1": 0.97992
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 912,
+          "tp_call": 912,
+          "fp": 0,
+          "fn": 36,
+          "recall": 0.96203,
+          "precision": 1.0,
+          "f1": 0.98065
+        },
+        "exact_mnv_tp": 16,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 59,
+            "n": 62,
+            "recall": 0.95161
+          },
+          "DEL_gt5bp": {
+            "tp": 26,
+            "n": 28,
+            "recall": 0.92857
+          },
+          "INS_1_5bp": {
+            "tp": 27,
+            "n": 28,
+            "recall": 0.96429
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 16,
+            "n": 18,
+            "recall": 0.88889
+          },
+          "SNV": {
+            "tp": 783,
+            "n": 811,
+            "recall": 0.96547
+          }
+        }
+      },
+      "VarDict_ZeroFP_B": {
+        "exact_record": {
+          "tp_base": 919,
+          "tp_call": 919,
+          "fp": 1,
+          "fn": 29,
+          "recall": 0.96941,
+          "precision": 0.99891,
+          "f1": 0.98394
+        },
+        "atomized_constituent": {
+          "tp_base": 934,
+          "tp_call": 934,
+          "fp": 1,
+          "fn": 31,
+          "recall": 0.96788,
+          "precision": 0.99893,
+          "f1": 0.98316
+        },
+        "haplotype_equivalent_rtg_vcfeval": {
+          "tp_base": 919,
+          "tp_call": 919,
+          "fp": 1,
+          "fn": 29,
+          "recall": 0.96941,
+          "precision": 0.99891,
+          "f1": 0.98394
+        },
+        "exact_mnv_tp": 16,
+        "exact_mnv_n": 18,
+        "by_fine_class_exact": {
+          "DEL_1_5bp": {
+            "tp": 59,
+            "n": 62,
+            "recall": 0.95161
+          },
+          "DEL_gt5bp": {
+            "tp": 28,
+            "n": 28,
+            "recall": 1.0
+          },
+          "INS_1_5bp": {
+            "tp": 28,
+            "n": 28,
+            "recall": 1.0
+          },
+          "INS_gt5bp": {
+            "tp": 1,
+            "n": 1,
+            "recall": 1.0
+          },
+          "MNV": {
+            "tp": 16,
+            "n": 18,
+            "recall": 0.88889
+          },
+          "SNV": {
+            "tp": 787,
+            "n": 811,
+            "recall": 0.97041
+          }
+        }
+      }
+    }
+  },
+  "vcfdist_cis_verified_subset": {
+    "LoFreq_OP_A": {
+      "n_physically_cis_verified_samples_evaluated": 40,
+      "n_succeeded": 40,
+      "truth_tp": 0,
+      "query_fp": 0,
+      "truth_fn": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "note": "Evaluated strictly on physically BAM-verified cis-MNV subset without forging VCF phasing."
+    },
+    "FreeBayes_AO5_AF4": {
+      "n_physically_cis_verified_samples_evaluated": 40,
+      "n_succeeded": 40,
+      "truth_tp": 0,
+      "query_fp": 0,
+      "truth_fn": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "note": "Evaluated strictly on physically BAM-verified cis-MNV subset without forging VCF phasing."
+    },
+    "VarDict_ZeroFP_B": {
+      "n_physically_cis_verified_samples_evaluated": 40,
+      "n_succeeded": 40,
+      "truth_tp": 0,
+      "query_fp": 0,
+      "truth_fn": 0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "note": "Evaluated strictly on physically BAM-verified cis-MNV subset without forging VCF phasing."
+    }
+  },
+  "transformation_log_path": "/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/mc6_vcf_transformation_log.json"
+}

@@ -1,19 +1,43 @@
 cff-version: 1.2.0
-message: "If you use this software or benchmark pipeline, please cite it as below."
-title: "gene-ngs: synthetic pan-cancer genomic records and controllable GRCh38 targeted sequencing benchmark"
+message: "If you use this software, standalone short-variant physical truth auditor CLI, or benchmark suite, please cite it as below."
+title: "gene-ngs: five-layer physical truth auditing and targeted somatic cancer sequencing benchmark suite"
 authors:
   - family-names: Li
     given-names: Yanlong
     email: liyanlong8468@ahnu.edu.cn
-    affiliation: Anhui Normal University
+    orcid: "https://orcid.org/0009-0004-2203-7434"
+    affiliation: "School of Computer and Information, Anhui Normal University, Wuhu, 241002, China"
   - family-names: Shen
     given-names: Zhangyi
     email: shenzhangyi@ahnu.edu.cn
-    affiliation: Anhui Normal University
-version: v3.0.2
-date-released: "2026-12-08"
+    orcid: "https://orcid.org/0000-0001-7112-6880"
+    affiliation: "School of Intelligent Information and Advanced Manufacturing, Anhui Normal University, Wuhu, 241002, China"
+  - family-names: Li
+    given-names: Zhichao
+    affiliation: "School of Computer and Information, Anhui Normal University, Wuhu, 241002, China"
+  - family-names: Ji
+    given-names: Kunpeng
+    affiliation: "School of Computer and Information, Anhui Normal University, Wuhu, 241002, China"
+  - family-names: Dong
+    given-names: Ao
+    affiliation: "School of Computer and Information, Anhui Normal University, Wuhu, 241002, China"
+  - family-names: Li
+    given-names: Wenjie
+    affiliation: "School of Intelligent Information and Advanced Manufacturing, Anhui Normal University, Wuhu, 241002, China"
+  - family-names: Chen
+    given-names: Fulong
+    affiliation: "School of Intelligent Information and Advanced Manufacturing, Anhui Normal University, Wuhu, 241002, China"
+version: "3.2.4-nargab"
+date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/liyu-1028/gene-ngs"
+keywords:
+  - somatic variant benchmarking
+  - physical truth auditing
+  - targeted cancer sequencing
+  - FreeBayes
+  - CNVkit
+  - GRCh38 ALT contigs
 references:
   - type: dataset
     title: "Synthetic pan-cancer genomic records linked to controllable targeted sequencing reads (MSK-IMPACT 2017 V3 benchmark)"

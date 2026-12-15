@@ -1164,15 +1164,21 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
 
 
 def main() -> None:
+    import sys
+    include_legacy = "--include-legacy-156" in sys.argv
     apply_nargab_style()
     D = load_all()
-    render_fig1(D)
+    if include_legacy:
+        render_fig1(D)
     render_fig2(D)
     render_fig3(D)
     render_fig4(D)
-    render_fig5(D)
-    render_fig6(D)
+    if include_legacy:
+        render_fig5(D)
+        render_fig6(D)
     render_graphical_abstract(D)
+    if not include_legacy:
+        print("NOTE: Publication Fig 1, Fig 5, Fig 6 are rendered by render_signature_figs_1_5_6.py (pass --include-legacy-156 for legacy panels).")
     print("ALL 6 NARGAB-REFACTORED FIGURES + GRAPHICAL ABSTRACT RENDERED SUCCESSFULLY.")
 
 

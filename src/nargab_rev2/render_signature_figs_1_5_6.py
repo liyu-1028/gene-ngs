@@ -1048,7 +1048,7 @@ def render_sig_fig6() -> None:
     ax_d.text(
         0.50, -0.30,
         "Delly 2×2 invariant: 171/175 V3, 19/19 Real, 0/8 PoN\n"
-        "(V3 tabular novelty, TMB & MIA audits in §3.6 & Supp. Figs. 1–4)",
+        "(V3 tabular novelty, TMB & MIA audits in §3.7 & Supp. Figs. 1–4)",
         transform=ax_d.transAxes, ha="center", va="top", fontsize=4.65, color=P["muted"], linespacing=1.22,
     )
 

@@ -121,7 +121,7 @@ def main() -> None:
 
     # 5. Required strings, SEQC2 accessions, NARGAB citations & zero orphaned Supplementary items
     required_in_pdf = [
-        "10.5281/zenodo.25219184",
+        "10.5281/zenodo.25224756",
         "10.57760/sciencedb.0131a",
         "https://github.com/liyu-1028/gene-ngs",
         "PRJNA489865",

@@ -13,19 +13,20 @@ This repository provides the end-to-end generation, five-layer physical truth au
   - **Version 3 (V3)**: **53 files (`24.60 GiB` / `26.41 GB` decimal)** prepared for ScienceDB, including `42` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv`, 5-layer physical/novelty audits, `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`, `evaluation/p0_04_tmb_and_vep_audit_report.json`, and `evaluation/p2_statistical_audit_2000boot_groupkfold.json`), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`52` hashed objects excluding self).
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
 - **Code Release**: `v3.2-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt); see also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
-- **Standalone Five-Layer Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (supports both **Full 5-Layer Mode** for synthetic benchmarks with Layer 2 logs and **Partial Real-Data Mode** for wet-lab BAM + VCF + optional FASTQ without Layer 2 logs).
+- **Standalone Short-Variant Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (scoped explicitly to SNVs, indels and *cis*-MNVs with configurable caller operating-point profiles `freebayes_qual_a`, `freebayes_ao5_af4`, `lofreq_op_a`, `vardict_op_b`, `custom`; exact local-allele CIGAR/homopolymer BAM verification; variant-supporting-read MAPQ statistics; and FASTQ-vs-BAM conflict detection; full multi-modality CNA/SV/FP/RTG analyses reside in dedicated scripts below). Verified by [`src/nargab_rev2/test_physical_truth_audit_cli.py`](src/nargab_rev2/test_physical_truth_audit_cli.py).
 
-### Quickstart: Standalone Five-Layer Physical Truth Auditor
+### Quickstart: Standalone Short-Variant Physical Truth Auditor
 ```bash
-# 1. Self-contained 5-scenario smoke test (Full + Partial Real-Data Mode)
-python src/nargab_rev2/physical_truth_audit_cli.py --smoke-test
+# 1. Self-contained smoke + BAM indel/homopolymer/profile/SEQC2 regression suite
+python src/nargab_rev2/test_physical_truth_audit_cli.py
 
-# 2. Partial Real-Data Mode on any real BAM + VCF + GRCh38 truth TSV
+# 2. Partial Real-Data Mode on any real BAM + VCF + GRCh38 short-variant truth TSV
 python src/nargab_rev2/physical_truth_audit_cli.py \
+  --fasta GRCh38.primary.fa \
   --truth truth_variants.tsv \
   --bam sample.bam \
   --vcf caller.vcf.gz \
-  --mode partial \
+  --profile freebayes_qual_a \
   --out audit_results.json
 ```
 

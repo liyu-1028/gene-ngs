@@ -351,7 +351,7 @@ def render_sig_fig1() -> None:
         ("MAPQ=0 / homology", 61, P["fb_qual"]),
         ("Indel / other caller", 33, P["plum"]),
         ("Unknown (honest)", 6, P["neutral"]),
-        ("Stochastic <2 reads", 134, P["steel_deep"]),
+        ("Low probe <2 (113 BAM<2)", 134, P["steel_deep"]),
     ], gap2)
 
     # Track top-down offsets for clean non-crossing ribbons
@@ -380,7 +380,7 @@ def render_sig_fig1() -> None:
         ("FASTQ ≥2", "MAPQ=0 / homology",    61, P["fb_qual"]),
         ("FASTQ ≥2", "Indel / other caller", 33, P["plum"]),
         ("FASTQ ≥2", "Unknown (honest)",      6, P["neutral"]),
-        ("FASTQ <2", "Stochastic <2 reads", 134, P["steel_deep"]),
+        ("FASTQ <2", "Low probe <2 (113 BAM<2)", 134, P["steel_deep"]),
     ]
     for s, t, v, col in flows_12:
         draw_sankey_ribbon(ax_b, col_x[1] + bar_w, cur1_out[s] - v, cur1_out[s],
@@ -447,6 +447,11 @@ def render_sig_fig1() -> None:
     ax_c.set_title("Blinded 4-tier fault validation", pad=26)
     style_grid(ax_c, "y")
     ax_c.legend(loc="lower center", bbox_to_anchor=(0.48, 1.01), ncol=2, frameon=False, fontsize=5.15, columnspacing=0.6)
+    ax_c.text(
+        0.50, -0.22,
+        "Same-evidence baselines & ablations in Table 1\n(Flat Single 72%, Flat Multi-Label 90%, −L2 92%)",
+        transform=ax_c.transAxes, ha="center", va="top", fontsize=4.65, color=P["muted"], linespacing=1.20,
+    )
 
     save_fig(fig, "fig1")
 
@@ -1041,10 +1046,9 @@ def render_sig_fig6() -> None:
     ax_d.legend(loc="lower center", bbox_to_anchor=(0.50, 0.02), ncol=3, frameon=True,
                 facecolor="white", framealpha=0.92, edgecolor="none", fontsize=5.0, columnspacing=0.55)
     ax_d.text(
-        0.50, -0.32,
+        0.50, -0.30,
         "Delly 2×2 invariant: 171/175 V3, 19/19 Real, 0/8 PoN\n"
-        "Parametric V3: 3,445 unseen alleles, 94.5% novel profiles\n"
-        "12/12 co-mutation signs, TMB KS = 0.0273, DCR MIA 0.491–0.522",
+        "(V3 tabular novelty, TMB & MIA audits in §3.6 & Supp. Figs. 1–4)",
         transform=ax_d.transAxes, ha="center", va="top", fontsize=4.65, color=P["muted"], linespacing=1.22,
     )
 

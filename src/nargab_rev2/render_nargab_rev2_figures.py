@@ -635,8 +635,8 @@ def render_fig4(D: dict[str, Any]) -> None:
         0.03, 0.96,
         f"QUAL drop (3 info. blocks; sign-flip P=0.25):\n"
         f"Primary 200× vs 30×: −18.8 pp (3/16 → 0/16)\n"
-        f"AO5 rescue (250 kb sign-flip): P=0.016–0.031",
-        transform=ax_a.transAxes, ha="left", va="top", fontsize=5.35, color=P["ink"],
+        f"AO5 rescue (100 kb Holm6 P≤0.020; 250 kb P=0.016–0.031)",
+        transform=ax_a.transAxes, ha="left", va="top", fontsize=5.10, color=P["ink"],
         bbox=dict(boxstyle="round,pad=0.24", facecolor=P["band_soft"], edgecolor="none"),
     )
     ax_a.set_xticks(xp); ax_a.set_xticklabels(["30×", "80×", "200×"])
@@ -1116,7 +1116,7 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
         (3.70, "A. FreeBayes Diploid-QUAL Depth Inversion",
          "• Default ploidy=2 (--pooled-continuous) penalises 5–20% VAF\n"
          "• StressGrid p=25%: 23.0% → 13.5%; AO+AF restores 95.8%\n"
-         "• Real SEQC2 (10%): QUAL drops 18.8% → 0% (P = 0.0396)",
+         "• Real SEQC2 (10%): QUAL 18.8% → 0% (dir.); AO5/AF4 62.5%",
          P["fb_qual"], P["fail_bg"]),
         (2.02, "B. CNVkit Ploidy, PAR1 & High-GC Dropout",
          "• 8-arm split: chrX FP 4,964 → 3; CRLF2 PAR1 276 → 0 (mask Y)\n"

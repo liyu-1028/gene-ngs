@@ -298,7 +298,7 @@
   "real_pipeline_end_to_end_validation": {
     "n_events": 54,
     "n_classes": 9,
-    "elapsed_seconds": 887.29,
+    "elapsed_seconds": 243.8,
     "pipeline": "wgsim 1.24 -> 2-pass minimap2 (hg38.fa & hg38_primary_only.fa) -> LoFreq 2.1.5 & FreeBayes v1.3.10 + core-exact fuzzy probe",
     "tiers": {
       "T1_VCF_Only": {
@@ -313,8 +313,8 @@
         "misattribution_rate": 0.0185,
         "unattributable_unknown_rate": 0.5556,
         "unknown_forced_overattribution_count": 0,
-        "auditor_decision_overhead_ms_total": 0.246,
-        "auditor_decision_ms_per_event": 0.0045,
+        "auditor_decision_overhead_ms_total": 0.25,
+        "auditor_decision_ms_per_event": 0.0046,
         "per_class_f1": {
           "alt_contig_mapq0": 0.0,
           "alt_contig_mapq0+physical_stochastic_dropout": 0.0,
@@ -369,8 +369,8 @@
         "misattribution_rate": 0.1296,
         "unattributable_unknown_rate": 0.1111,
         "unknown_forced_overattribution_count": 0,
-        "auditor_decision_overhead_ms_total": 0.186,
-        "auditor_decision_ms_per_event": 0.0034,
+        "auditor_decision_overhead_ms_total": 0.105,
+        "auditor_decision_ms_per_event": 0.0019,
         "per_class_f1": {
           "alt_contig_mapq0": 1.0,
           "alt_contig_mapq0+physical_stochastic_dropout": 1.0,
@@ -425,8 +425,8 @@
         "misattribution_rate": 0.2222,
         "unattributable_unknown_rate": 0.1296,
         "unknown_forced_overattribution_count": 0,
-        "auditor_decision_overhead_ms_total": 0.181,
-        "auditor_decision_ms_per_event": 0.0034,
+        "auditor_decision_overhead_ms_total": 0.165,
+        "auditor_decision_ms_per_event": 0.0031,
         "per_class_f1": {
           "alt_contig_mapq0": 0.0,
           "alt_contig_mapq0+physical_stochastic_dropout": 0.0,
@@ -482,8 +482,8 @@
         "misattribution_rate": 0.037,
         "unattributable_unknown_rate": 0.0,
         "unknown_forced_overattribution_count": 0,
-        "auditor_decision_overhead_ms_total": 0.127,
-        "auditor_decision_ms_per_event": 0.0024,
+        "auditor_decision_overhead_ms_total": 0.102,
+        "auditor_decision_ms_per_event": 0.0019,
         "per_class_f1": {
           "alt_contig_mapq0": 0.9231,
           "alt_contig_mapq0+physical_stochastic_dropout": 0.9091,
@@ -526,6 +526,80 @@
             "template_injection_failure": 6
           }
         }
+      }
+    },
+    "baselines_and_ablations": {
+      "Flat_SingleLabel_SameEvidence": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.5556,
+        "macro_f1": 0.4588,
+        "mean_jaccard": 0.6667,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.0,
+        "composite_mean_jaccard": 0.5,
+        "misattribution_rate": 0.3333,
+        "unattributable_unknown_rate": 0.1111,
+        "unknown_forced_overattribution_count": 0
+      },
+      "Flat_MultiLabel_NoHierarchy": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.8704,
+        "macro_f1": 0.8702,
+        "mean_jaccard": 0.9352,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.9167,
+        "composite_mean_jaccard": 0.9583,
+        "misattribution_rate": 0.1296,
+        "unattributable_unknown_rate": 0.0,
+        "unknown_forced_overattribution_count": 0
+      },
+      "Flat_MultiLabel_CleanTP_NoL2L3Gating": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.8704,
+        "macro_f1": 0.8702,
+        "mean_jaccard": 0.9352,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.9167,
+        "composite_mean_jaccard": 0.9583,
+        "misattribution_rate": 0.1296,
+        "unattributable_unknown_rate": 0.0,
+        "unknown_forced_overattribution_count": 0
+      },
+      "T4_minus_L2_RealDataPartialMode": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.8519,
+        "macro_f1": 0.8146,
+        "mean_jaccard": 0.8704,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.8333,
+        "composite_mean_jaccard": 0.9167,
+        "misattribution_rate": 0.1481,
+        "unattributable_unknown_rate": 0.0,
+        "unknown_forced_overattribution_count": 0
+      },
+      "T4_minus_L3a": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.8704,
+        "macro_f1": 0.8702,
+        "mean_jaccard": 0.8796,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.9167,
+        "composite_mean_jaccard": 0.9583,
+        "misattribution_rate": 0.0185,
+        "unattributable_unknown_rate": 0.1111,
+        "unknown_forced_overattribution_count": 0
+      },
+      "T4_minus_L3b": {
+        "n_events": 54,
+        "exact_set_accuracy": 0.7593,
+        "macro_f1": 0.7265,
+        "mean_jaccard": 0.8148,
+        "composite_n": 12,
+        "composite_exact_accuracy": 0.4167,
+        "composite_mean_jaccard": 0.6667,
+        "misattribution_rate": 0.1111,
+        "unattributable_unknown_rate": 0.1296,
+        "unknown_forced_overattribution_count": 0
       }
     }
   }

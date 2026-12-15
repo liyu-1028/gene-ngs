@@ -266,8 +266,31 @@ def main() -> None:
     gt_sets = {s[0]: s[1] for s in specs}
     gt_strata = {s[0]: "+".join(sorted(s[1])) for s in specs}
 
+    # Archive per-event 54-event artifacts & ground-truth sets for full third-party auditability
+    art_dir = REV2_EVAL / "mc1_realpipeline_54_artifacts"
+    art_dir.mkdir(parents=True, exist_ok=True)
+    (art_dir / "mc1_realpipeline_opaque_artifacts_54.json").write_text(json.dumps(artifacts, indent=2))
+    (art_dir / "mc1_realpipeline_gt_labels_54.json").write_text(
+        json.dumps({k: sorted(v) for k, v in gt_sets.items()}, indent=2)
+    )
+
     tiers = ["T1_VCF_Only", "T2_VCF_BAM", "T3_VCF_FASTQ", "T4_Full_5Layer"]
     tier_res = {t: evaluate_tier(artifacts, gt_sets, gt_strata, t) for t in tiers}
+
+    # Also evaluate all same-evidence flat baselines and leave-one-layer-out ablations on the 54 real-pipeline events
+    from src.nargab_rev2.run_rev3_targeted_audits import ablated_auditor_predict, flat_same_evidence_predict, score_predictions
+    from src.nargab_rev2.run_rev4_final_reconciliation import (
+        flat_multilabel_clean_tp_predict,
+        flat_multilabel_no_hierarchy_predict,
+    )
+    extra_arms = {
+        "Flat_SingleLabel_SameEvidence": score_predictions(artifacts, gt_sets, flat_same_evidence_predict),
+        "Flat_MultiLabel_NoHierarchy": score_predictions(artifacts, gt_sets, flat_multilabel_no_hierarchy_predict),
+        "Flat_MultiLabel_CleanTP_NoL2L3Gating": score_predictions(artifacts, gt_sets, flat_multilabel_clean_tp_predict),
+        "T4_minus_L2_RealDataPartialMode": score_predictions(artifacts, gt_sets, lambda o: ablated_auditor_predict(o, "L2")),
+        "T4_minus_L3a": score_predictions(artifacts, gt_sets, lambda o: ablated_auditor_predict(o, "L3a")),
+        "T4_minus_L3b": score_predictions(artifacts, gt_sets, lambda o: ablated_auditor_predict(o, "L3b")),
+    }
 
     mc1_p = REV2_EVAL / "mc1_fault_benchmark_report.json"
     rep = json.loads(mc1_p.read_text()) if mc1_p.exists() else {}
@@ -276,12 +299,15 @@ def main() -> None:
         "elapsed_seconds": round(time.perf_counter() - t0, 2),
         "pipeline": "wgsim 1.24 -> 2-pass minimap2 (hg38.fa & hg38_primary_only.fa) -> LoFreq 2.1.5 & FreeBayes v1.3.10 + core-exact fuzzy probe",
         "tiers": tier_res,
+        "baselines_and_ablations": extra_arms,
     }
     mc1_p.write_text(json.dumps(rep, indent=2))
     shutil.rmtree(WORK, ignore_errors=True)
     print(f"=== MC1 End-to-End Real-Pipeline Validation ({len(artifacts)} events, {round(time.perf_counter()-t0, 1)}s) ===")
     for t, r in tier_res.items():
-        print(f"  {t:16s} | ExactAcc={r['exact_set_accuracy']*100:5.1f}% | MacroF1={r['macro_f1']:.4f} | CompJacc={r['composite_mean_jaccard']:.4f} | Misattrib={r['misattribution_rate']*100:5.1f}% | Unattrib={r['unattributable_unknown_rate']*100:5.1f}%")
+        print(f"  {t:38s} | ExactAcc={r['exact_set_accuracy']*100:5.1f}% | SetF1={r['macro_f1']:.4f} | Misattrib={r['misattribution_rate']*100:5.1f}% | Unattrib={r['unattributable_unknown_rate']*100:5.1f}%")
+    for t, r in extra_arms.items():
+        print(f"  {t:38s} | ExactAcc={r['exact_set_accuracy']*100:5.1f}% | SetF1={r['macro_f1']:.4f} | Misattrib={r['misattribution_rate']*100:5.1f}% | Unattrib={r['unattributable_unknown_rate']*100:5.1f}%")
 
 
 if __name__ == "__main__":

@@ -354,8 +354,8 @@ def render_fig2(D: dict[str, Any]) -> None:
         ax_c.text(rect.get_x() + rect.get_width() / 2, val + hi + 1.2, f"{val:.1f}",
                   ha="center", va="bottom", fontsize=5.9, color=P["fb_ao"], fontweight="bold")
     ax_c.set_xticks(xc); ax_c.set_xticklabels([lbl for _, lbl in c_keys])
-    ax_c.set_ylim(42, 108)
-    ax_c.set_yticks([50, 60, 70, 80, 90, 100])
+    ax_c.set_ylim(28, 108)
+    ax_c.set_yticks([40, 50, 60, 70, 80, 90, 100])
     ax_c.set_ylabel("Exact-record recall (%)")
     ax_c.set_title("Confirmatory cohort (B = 10,000 CI)", pad=18)
     style_grid(ax_c, "y")
@@ -620,12 +620,12 @@ def render_fig4(D: dict[str, Any]) -> None:
     ax_a.plot([0, 1], ea, linestyle="--", marker="s", color=P["fb_ao"], markerfacecolor="white",
               markeredgewidth=1.2, lw=1.25, ms=4.6, label="Extended (n=91): AO5/AF4")
 
-    ax_a.annotate(f"{pq[0]:.1f}%", (0, pq[0]), xytext=(0, -10), textcoords="offset points",
-                  ha="center", va="top", fontsize=6.0, color=P["fb_qual"], fontweight="bold")
+    ax_a.annotate(f"{pq[0]:.1f}%", (0, pq[0]), xytext=(-6, 0), textcoords="offset points",
+                  ha="right", va="center", fontsize=5.9, color=P["fb_qual"], fontweight="bold")
     ax_a.annotate(f"{pq[1]:.1f}%", (1, pq[1]), xytext=(0, -10), textcoords="offset points",
                   ha="center", va="top", fontsize=6.0, color=P["fb_qual"], fontweight="bold")
-    ax_a.annotate("0%", (2, pq[2]), xytext=(0, -10), textcoords="offset points",
-                  ha="center", va="top", fontsize=6.1, color=P["fb_qual"], fontweight="bold")
+    ax_a.annotate("0%", (2, pq[2]), xytext=(0, 7), textcoords="offset points",
+                  ha="center", va="bottom", fontsize=6.1, color=P["fb_qual"], fontweight="bold")
     ax_a.annotate(f"{pa[1]:.1f}%", (1, pa[1]), xytext=(0, 7), textcoords="offset points",
                   ha="center", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
     ax_a.annotate(f"{pa[2]:.1f}%", (2, pa[2]), xytext=(0, 7), textcoords="offset points",
@@ -640,6 +640,7 @@ def render_fig4(D: dict[str, Any]) -> None:
         bbox=dict(boxstyle="round,pad=0.24", facecolor=P["band_soft"], edgecolor="none"),
     )
     ax_a.set_xticks(xp); ax_a.set_xticklabels(["30×", "80×", "200×"])
+    ax_a.set_xlim(-0.52, 2.22)
     ax_a.set_ylim(-14, 105)
     ax_a.set_yticks([0, 20, 40, 60, 80, 100])
     ax_a.set_ylabel("High-confidence recall (%)")
@@ -666,8 +667,12 @@ def render_fig4(D: dict[str, Any]) -> None:
     for i in range(3):
         ax_b.annotate(f"{b1_q[i]:.1f}%", (i, b1_q[i]), xytext=(0, -10), textcoords="offset points",
                       ha="center", va="top", fontsize=6.0, color=P["fb_qual"], fontweight="bold")
-        ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(0, 6), textcoords="offset points",
-                      ha="center", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
+        if i == 1:
+            ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(-5, 6), textcoords="offset points",
+                          ha="right", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
+        else:
+            ax_b.annotate(f"{b1_a[i]:.1f}%", (i, b1_a[i]), xytext=(0, 6), textcoords="offset points",
+                          ha="center", va="bottom", fontsize=6.0, color=P["fb_ao"], fontweight="bold")
     ax_b.text(0.03, 0.03, "120× cis-MNV spike-ins: FB AO5/AF4 10/10 vs LoFreq 0/10",
               transform=ax_b.transAxes, ha="left", va="bottom", fontsize=5.4, color=P["l1_navy"],
               bbox=dict(boxstyle="round,pad=0.20", facecolor=P["phys_bg"], edgecolor="none"))

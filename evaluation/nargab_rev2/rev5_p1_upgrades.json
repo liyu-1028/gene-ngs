@@ -1,0 +1,83 @@
+{
+  "paired_vardict_status_audit": {
+    "SPP_200X_10pct": {
+      "All_Somatic_PASS": {
+        "calls": 653,
+        "hc_tp": 13,
+        "fp_nontruth": 640,
+        "fp_per_mb": 426.2
+      },
+      "StrongSomatic_PASS": {
+        "calls": 176,
+        "hc_tp": 12,
+        "fp_nontruth": 164,
+        "fp_per_mb": 109.21
+      },
+      "StrongSomatic_PASS_AFge4": {
+        "calls": 42,
+        "hc_tp": 10,
+        "fp_nontruth": 32,
+        "fp_per_mb": 21.31
+      },
+      "StrongSomatic_PASS_SSFlt0p05": {
+        "calls": 64,
+        "hc_tp": 12,
+        "fp_nontruth": 52,
+        "fp_per_mb": 34.63
+      },
+      "LikelySomatic_PASS": {
+        "calls": 477,
+        "hc_tp": 1,
+        "fp_nontruth": 476,
+        "fp_per_mb": 316.98
+      }
+    },
+    "SPP_200X_100pct": {
+      "All_Somatic_PASS": {
+        "calls": 644,
+        "hc_tp": 14,
+        "fp_nontruth": 629,
+        "fp_per_mb": 418.87
+      },
+      "StrongSomatic_PASS": {
+        "calls": 198,
+        "hc_tp": 13,
+        "fp_nontruth": 184,
+        "fp_per_mb": 122.53
+      },
+      "StrongSomatic_PASS_AFge4": {
+        "calls": 62,
+        "hc_tp": 13,
+        "fp_nontruth": 48,
+        "fp_per_mb": 31.96
+      },
+      "StrongSomatic_PASS_SSFlt0p05": {
+        "calls": 94,
+        "hc_tp": 13,
+        "fp_nontruth": 80,
+        "fp_per_mb": 53.27
+      },
+      "LikelySomatic_PASS": {
+        "calls": 446,
+        "hc_tp": 1,
+        "fp_nontruth": 445,
+        "fp_per_mb": 296.34
+      }
+    }
+  },
+  "fig1b_134_vs_136_reconciliation": {
+    "total_v3_main_short_lt2_exact_probe": 134,
+    "called_exact_tp_with_lt2_exact_probe": 0,
+    "lofreq_op_a_fn_with_lt2_exact_probe": 134,
+    "fuzzy_rescued_among_136_total": 13,
+    "fuzzy_rescued_among_134_fns": 13,
+    "fuzzy_rescued_among_2_tps": 0,
+    "bam_lt2_total_v3_main_short": 113,
+    "exact_note": "Of 134 V3_Main short variants with <2 exact FASTQ probe reads, 0 were still called by LoFreq OP_A (leaving 134 FNs in Fig. 1B). Core-exact <=2-mismatch fuzzy probing rescued 13/134 (13 among the 134 FNs and 0 among the 0 called TPs), while full 600-tumour Layer 3b BAM pileup confirmed 113 short variants with <2 aligned alt reads (the remaining 8 events represent read-end/soft-clipped or >2-mismatch reads recovered by alignment but missed by 27-45 bp raw probes)."
+  },
+  "seqc2_extended_200x_upgrade": {
+    "completed": false,
+    "elapsed_sec": 160.1,
+    "reason": "Command '['/home/lyl/.micromamba/envs/v3-bio/bin/samtools', 'view', '-@', '4', '-b', '-F', '0x404', '-o', '/home/lyl/research/gene-ngs-nargab/data/nargab_rev2_work/mc7_external/run_work/SPP_200X_10pct_ext22_24.tmp.bam', 'https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/seqc/Somatic_Mutation_WG/data/SPP/200X/SPP_GT_1-9_mergeTwo.RG.bwa.bam', 'chr22:22000000-24000000']' timed out after 160 seconds"
+  }
+}

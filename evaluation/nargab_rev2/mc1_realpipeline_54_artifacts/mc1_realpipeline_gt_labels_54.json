@@ -1,0 +1,176 @@
+{
+  "RP_001": [
+    "no_fault_tp"
+  ],
+  "RP_002": [
+    "template_injection_failure"
+  ],
+  "RP_003": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_004": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_005": [
+    "alt_contig_mapq0"
+  ],
+  "RP_006": [
+    "caller_mnv_splitting"
+  ],
+  "RP_007": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_008": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_009": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "RP_010": [
+    "no_fault_tp"
+  ],
+  "RP_011": [
+    "template_injection_failure"
+  ],
+  "RP_012": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_013": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_014": [
+    "alt_contig_mapq0"
+  ],
+  "RP_015": [
+    "caller_mnv_splitting"
+  ],
+  "RP_016": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_017": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_018": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "RP_019": [
+    "no_fault_tp"
+  ],
+  "RP_020": [
+    "template_injection_failure"
+  ],
+  "RP_021": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_022": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_023": [
+    "alt_contig_mapq0"
+  ],
+  "RP_024": [
+    "caller_mnv_splitting"
+  ],
+  "RP_025": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_026": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_027": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "RP_028": [
+    "no_fault_tp"
+  ],
+  "RP_029": [
+    "template_injection_failure"
+  ],
+  "RP_030": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_031": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_032": [
+    "alt_contig_mapq0"
+  ],
+  "RP_033": [
+    "caller_mnv_splitting"
+  ],
+  "RP_034": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_035": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_036": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "RP_037": [
+    "no_fault_tp"
+  ],
+  "RP_038": [
+    "template_injection_failure"
+  ],
+  "RP_039": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_040": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_041": [
+    "alt_contig_mapq0"
+  ],
+  "RP_042": [
+    "caller_mnv_splitting"
+  ],
+  "RP_043": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_044": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_045": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ],
+  "RP_046": [
+    "no_fault_tp"
+  ],
+  "RP_047": [
+    "template_injection_failure"
+  ],
+  "RP_048": [
+    "fastq_probe_failure_flank_err"
+  ],
+  "RP_049": [
+    "physical_stochastic_dropout"
+  ],
+  "RP_050": [
+    "alt_contig_mapq0"
+  ],
+  "RP_051": [
+    "caller_mnv_splitting"
+  ],
+  "RP_052": [
+    "caller_diploid_qual_collapse"
+  ],
+  "RP_053": [
+    "caller_diploid_qual_collapse",
+    "caller_mnv_splitting"
+  ],
+  "RP_054": [
+    "alt_contig_mapq0",
+    "physical_stochastic_dropout"
+  ]
+}

@@ -17,6 +17,7 @@ Verifies:
      bcftools norm (--atomize), rtg vcfeval, vcfdist, wgsim.
 """
 from __future__ import annotations
+import sys
 
 import json
 import math
@@ -31,15 +32,15 @@ from typing import Any
 import numpy as np
 import pysam
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 WORK = ROOT / "data/nargab_rev2_work/wave0_unit_tests"
 OUT_JSON = ROOT / "evaluation/nargab_rev2/wave0_unit_test_results.json"
 
-BIO_BIN = Path("/home/lyl/.micromamba/envs/v3-bio/bin")
-BIO_LIB = Path("/home/lyl/.micromamba/envs/v3-bio/lib")
-CALLER_BIN = Path("/home/lyl/.micromamba/envs/v3-callers/bin")
-VD_BIN = Path("/home/lyl/.local/share/mamba/envs/nargab-vardict/bin")
-VCF_BIN = Path("/home/lyl/.local/share/mamba/envs/v3-eval-vcf/bin")
+BIO_BIN = Path(os.environ.get("GENE_NGS_BIO_BIN", Path(shutil.which("samtools") or sys.executable).resolve().parent))
+BIO_LIB = BIO_BIN.parent / "lib"
+CALLER_BIN = Path(os.environ.get("GENE_NGS_CALLER_BIN", Path(shutil.which("lofreq") or sys.executable).resolve().parent))
+VD_BIN = Path(os.environ.get("GENE_NGS_VD_BIN", Path(shutil.which("vardict-java") or sys.executable).resolve().parent))
+VCF_BIN = Path(os.environ.get("GENE_NGS_VCF_BIN", Path(shutil.which("rtg") or sys.executable).resolve().parent))
 
 ENV_BIO = {
     **os.environ,

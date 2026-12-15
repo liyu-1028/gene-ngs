@@ -13,6 +13,8 @@ evaluation/nargab_rev2/MC3_GRID_MANIFEST.tsv:
   - Strictly avoids conflating joint Mode + Ploidy shifts as a single-factor effect.
 """
 from __future__ import annotations
+import sys
+import shutil
 
 import concurrent.futures as cf
 import json
@@ -28,10 +30,10 @@ import numpy as np
 import pandas as pd
 import pysam
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 REV2_EVAL = ROOT / "evaluation/nargab_rev2"
 WORK = ROOT / "data/nargab_rev2_work/mc3_freebayes_mech"
-BIO_BIN = Path("/home/lyl/.micromamba/envs/v3-bio/bin")
+BIO_BIN = Path(os.environ.get("GENE_NGS_BIO_BIN", Path(shutil.which("samtools") or sys.executable).resolve().parent))
 BIO_ENV = {
     **os.environ,
     "PATH": f"{BIO_BIN}:{os.environ.get('PATH', '')}",

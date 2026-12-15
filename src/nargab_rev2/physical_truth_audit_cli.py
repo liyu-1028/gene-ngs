@@ -570,10 +570,15 @@ def attribute_event(
     labels: list[str] = []
     confidences: list[str] = []
 
-    # Layer 3a vs 3b cross-check (detect explicit evidence conflict instead of forcing dropout!)
+    # Layer 3a vs 3b cross-check (detect explicit strong/weak evidence conflict instead of forcing dropout!)
+    # Because basic physical support in this framework is >= 2 reads, BAM AO >= 2 against FASTQ fuzzy <= 1
+    # must never be confirmed as stochastic dropout: BAM AO >= 5 -> strong conflict; BAM AO 2-4 -> weak conflict.
     if has_l3a and ev["layer3a_fuzzy_alt"] <= 1:
         if has_l3b and ev["layer3b_bam_ao"] >= 5:
             labels.append("evidence_conflict_fastq_vs_bam")
+            confidences.append("conflict")
+        elif has_l3b and ev["layer3b_bam_ao"] >= 2:
+            labels.append("weak_conflict_low_fastq_vs_bam")
             confidences.append("conflict")
         else:
             if has_l2 and l2_val is True:
@@ -616,8 +621,10 @@ def attribute_event(
             and raw_af + eps >= profile.min_af
             and raw_q + eps < profile.min_qual
         ):
+            # Layer 2 injection logs verify template injection, not counterfactual ploidy-model causality;
+            # therefore mechanistic attribution to diploid QUAL collapse is always tagged `consistent_with`.
             labels.append("caller_diploid_qual_collapse")
-            confidences.append("consistent_with" if not has_l2 else "confirmed")
+            confidences.append("consistent_with")
         elif raw_ao >= 2:
             # Distinguishes AF boundary, PASS filter, or generic score threshold miss
             if raw_af + eps < profile.min_af:

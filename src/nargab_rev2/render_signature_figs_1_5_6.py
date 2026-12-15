@@ -427,9 +427,9 @@ def render_sig_fig1() -> None:
     hi54 = [r54[t]["exact_acc_wilson_ci95"][1] * 100 - a54[i] for i, t in enumerate(tiers)]
     mis54 = [r54[t]["misattribution_rate"] * 100 for t in tiers]
 
-    bc1 = ax_c.bar(xc - wc / 2, a200, wc, color=P["steel_deep"], label="Controlled (n=200)",
+    bc1 = ax_c.bar(xc - wc / 2, a200, wc, color=P["steel_deep"], label="Feature-level (n=200)",
                    yerr=[lo200, hi200], capsize=2.0, error_kw=dict(lw=0.7, color=P["ink"]), zorder=3)
-    bc2 = ax_c.bar(xc + wc / 2, a54, wc, color=P["fb_ao"], label="Real pipeline (n=54)",
+    bc2 = ax_c.bar(xc + wc / 2, a54, wc, color=P["fb_ao"], label="End-to-end sim (n=54)",
                    yerr=[lo54, hi54], capsize=2.0, error_kw=dict(lw=0.7, color=P["ink"]), zorder=3)
     ax_c.plot(xc, mis54, linestyle="--", marker="D", color=P["fb_qual"], ms=3.8, lw=1.25, label="Misattribution (n=54)", zorder=4)
 

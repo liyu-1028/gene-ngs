@@ -10,6 +10,7 @@ Strictly enforces:
   - Includes disjoint normal replicate _3 (SPP_GT_0-1_3) so 0% controls NEVER self-filter
 """
 from __future__ import annotations
+import shutil
 
 import concurrent.futures as cf
 import json
@@ -25,15 +26,15 @@ import pysam
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 REV2_EVAL = ROOT / "evaluation/nargab_rev2"
 OUT_DIR = ROOT / "data/nargab_rev2_work/mc7_external/slices"
 BAI_DIR = OUT_DIR / "bai_cache"
 SUB_DIR = OUT_DIR / "subchunks"
-SAMTOOLS = "/home/lyl/.micromamba/envs/v3-bio/bin/samtools"
+SAMTOOLS = os.environ.get("GENE_NGS_SAMTOOLS", shutil.which("samtools") or "samtools")
 BIO_ENV = {
     **os.environ,
-    "PATH": f"/home/lyl/.micromamba/envs/v3-bio/bin:{os.environ.get('PATH', '')}",
+    "PATH": f"{Path(SAMTOOLS).parent}:{os.environ.get('PATH', '')}",
 }
 
 

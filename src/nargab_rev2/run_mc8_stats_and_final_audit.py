@@ -15,6 +15,7 @@ Computes:
   6. Mandatory post-run SHA-256 verification against all 35 frozen asset hashes in DATA_ISOLATION_AUDIT.json.
 """
 from __future__ import annotations
+import os
 
 import hashlib
 import json
@@ -33,7 +34,7 @@ from statsmodels.stats.multitest import multipletests
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import (

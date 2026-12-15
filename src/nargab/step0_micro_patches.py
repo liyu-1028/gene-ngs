@@ -50,9 +50,10 @@ from src.nargab.common import BWA_IDX_PREFIX as BWA_INDEX_PREFIX, REF_DIR, left_
 REF_FASTA = REF_DIR / "hg38.fa"
 MM2_INDEX = REF_DIR / "hg38_sr.mmi"
 
-MM2_BIN = "/home/lyl/.micromamba/envs/v3-bio/bin/minimap2"
-BWA_BIN = "/home/lyl/.micromamba/envs/v3-bio/bin/bwa"
-SAMTOOLS_BIN = "/home/lyl/.micromamba/envs/v3-bio/bin/samtools"
+import os as _os, shutil as _shutil
+MM2_BIN = _os.environ.get("GENE_NGS_MINIMAP2", _shutil.which("minimap2") or "minimap2")
+BWA_BIN = _os.environ.get("GENE_NGS_BWA", _shutil.which("bwa") or "bwa")
+SAMTOOLS_BIN = _os.environ.get("GENE_NGS_SAMTOOLS", _shutil.which("samtools") or "samtools")
 PANEL_BED_DIR = ROOT / "data/v3_release/panel_beds"
 
 

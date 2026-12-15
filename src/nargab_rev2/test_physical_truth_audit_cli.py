@@ -1,8 +1,19 @@
 #!/usr/bin/env python3
-"""Comprehensive regression & SEQC2 parity test suite for physical_truth_audit_cli.py (P0-01/02/03, P1-01)."""
+"""Unit and optional SEQC2 integration regression suite for physical_truth_audit_cli.py (P0-01/02/03, P1-01).
+
+Usage:
+  # Zero-data portable unit tests (works on any machine / fresh clone without external datasets):
+  python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
+
+  # Full suite (runs unit tests + SEQC2 16-event integration parity check when local SEQC2 BAMs exist,
+  # or skips SEQC2 cleanly with an explicit note if external assets are absent):
+  python src/nargab_rev2/test_physical_truth_audit_cli.py
+"""
 from __future__ import annotations
 
+import argparse
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -11,13 +22,12 @@ from pathlib import Path
 
 import pysam
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab_rev2 import physical_truth_audit_cli as cli
-from src.nargab_rev2.run_mc7_external_eval import MC7_WORK, REF_PRIM, load_seqc2_truth_in_bed
 
-CLI_PATH = ROOT / "src/nargab_rev2/physical_truth_audit_cli.py"
+CLI_PATH = Path(__file__).resolve().parent / "physical_truth_audit_cli.py"
 
 
 def _make_bam(bam_path: Path, chrom: str, ref_len: int, reads: list[dict]) -> None:
@@ -42,11 +52,10 @@ def _make_bam(bam_path: Path, chrom: str, ref_len: int, reads: list[dict]) -> No
 
 def test_p0_02_bam_indel_and_mapq() -> dict:
     """Verify exact local-allele indel support, homopolymer equivalence, supplementary exclusion & alt-read MAPQ."""
-    # Construct a 120-bp synthetic chromosome with a homopolymer AAAAAAA at 0-based [40, 47)
     ref_seq = (
         "ACGTACGTACGTACGTACGT"  # 0..20
         "GCTAGCTAGCTAGCTAGCTA"  # 20..40
-        "AAAAAAATGCCGTAGCTAGC"  # 40..60  (A*7 at 40..47)
+        "AAAAAAATGCCGTAGCTAGC"  # 40..60
         "TGCATGCATGCATGCATGCA"  # 60..80
         "CGTACGTACGTACGTACGTA"  # 80..100
         "ATCGATCGATCGATCGATCG"  # 100..120
@@ -60,61 +69,38 @@ def test_p0_02_bam_indel_and_mapq() -> dict:
         pysam.faidx(str(fa_p))
         fa = pysam.FastaFile(str(fa_p))
 
-        # --- Case A: 2-bp insertion TT after pos0=25 (pos1=26, ref='T', alt='TTT' -> ref[25]='T' wait check ref_seq[24:28])
-        # ref_seq[24:28] = 'GCTA'; let's insert 'TT' after ref[24]='G': pos1=25 (pos0=24), REF='G', ALT='GTT'
         assert ref_seq[24] == "G"
         ins_reads = [
-            # r1: exact target insertion TT at pos0=25
             {"qname": "exact_ins", "start": 10, "seq": ref_seq[10:25] + "TT" + ref_seq[25:60], "cigar": [(0, 15), (1, 2), (0, 35)]},
-            # r2: unrelated 2-bp insertion TT 15 bp downstream (at pos0=40) -> MUST NOT COUNT!
             {"qname": "other_pos_ins", "start": 10, "seq": ref_seq[10:40] + "TT" + ref_seq[40:60], "cigar": [(0, 30), (1, 2), (0, 20)]},
-            # r3: wrong length (3-bp TTT) at pos0=25 -> MUST NOT COUNT!
             {"qname": "wrong_len_ins", "start": 10, "seq": ref_seq[10:25] + "TTT" + ref_seq[25:60], "cigar": [(0, 15), (1, 3), (0, 35)]},
-            # r4: wrong sequence (2-bp CC) at pos0=25 -> MUST NOT COUNT!
             {"qname": "wrong_seq_ins", "start": 10, "seq": ref_seq[10:25] + "CC" + ref_seq[25:60], "cigar": [(0, 15), (1, 2), (0, 35)]},
-            # r5: supplementary exact insertion (flag 0x800) -> MUST BE EXCLUDED!
             {"qname": "supp_ins", "start": 10, "seq": ref_seq[10:25] + "TT" + ref_seq[25:60], "cigar": [(0, 15), (1, 2), (0, 35)], "flag": 0x800},
-            # r6: duplicate exact insertion (flag 0x400) -> MUST BE EXCLUDED!
             {"qname": "dup_ins", "start": 10, "seq": ref_seq[10:25] + "TT" + ref_seq[25:60], "cigar": [(0, 15), (1, 2), (0, 35)], "flag": 0x400},
-            # r7: plain reference read
             {"qname": "ref_read", "start": 10, "seq": ref_seq[10:60], "cigar": [(0, 50)]},
         ]
         bam_ins = tdir / "ins.bam"
         _make_bam(bam_ins, "chrT", 120, ins_reads)
         with pysam.AlignmentFile(str(bam_ins), "rb") as bf:
             res_ins = cli.inspect_bam_locus(bf, fa, "chrT", 25, "G", "GTT")
-        assert res_ins["bam_dp"] == 5, f"Expected dp=5 (excluding supp+dup), got {res_ins}"
-        assert res_ins["bam_ao"] == 1, f"Expected ao=1 (only exact_ins), got {res_ins}"
+        assert res_ins["bam_dp"] == 5 and res_ins["bam_ao"] == 1
 
-        # --- Case B: Homopolymer 1-bp deletion at AAAAAAA (pos0=40..47, left-aligned pos1=40 REF='AA' ALT='A' -> wait pos0=39 is 'A'! Check ref_seq[38:48])
-        # ref_seq[38:48] = 'TAAAAAAA' wait: ref_seq[39]='A', ref_seq[40:47]='AAAAAAA' -> total 8 A's at [39..47)!
-        # Left-aligned anchor: pos0=38 ('T'), pos1=39, REF='TA', ALT='T' (deletes one 'A' from 8-A homopolymer [39..47))
         assert ref_seq[38:48] == "TAAAAAAAAT"
         del_reads = [
-            # Left-aligned deletion at pos0=39
             {"qname": "hp_left_del", "start": 20, "seq": ref_seq[20:39] + ref_seq[40:80], "cigar": [(0, 19), (2, 1), (0, 40)]},
-            # Right-aligned equivalent deletion at pos0=46 (same haplotype!) -> MUST COUNT!
             {"qname": "hp_right_del", "start": 20, "seq": ref_seq[20:46] + ref_seq[47:80], "cigar": [(0, 26), (2, 1), (0, 33)]},
-            # Unrelated 1-bp deletion at pos0=65 -> MUST NOT COUNT!
             {"qname": "other_pos_del", "start": 20, "seq": ref_seq[20:65] + ref_seq[66:80], "cigar": [(0, 45), (2, 1), (0, 14)]},
-            # Wrong length (2-bp deletion in homopolymer at pos0=39) -> MUST NOT COUNT!
             {"qname": "wrong_len_del", "start": 20, "seq": ref_seq[20:39] + ref_seq[41:80], "cigar": [(0, 19), (2, 2), (0, 39)]},
-            # Reference read
             {"qname": "ref_read", "start": 20, "seq": ref_seq[20:80], "cigar": [(0, 60)]},
         ]
         bam_del = tdir / "del.bam"
         _make_bam(bam_del, "chrT", 120, del_reads)
         with pysam.AlignmentFile(str(bam_del), "rb") as bf:
             res_del = cli.inspect_bam_locus(bf, fa, "chrT", 39, "TA", "T")
-        assert res_del["bam_dp"] == 5, f"Expected dp=5, got {res_del}"
-        assert res_del["bam_ao"] == 2, f"Expected ao=2 (left + right homopolymer equivalent), got {res_del}"
+        assert res_del["bam_dp"] == 5 and res_del["bam_ao"] == 2
 
-        # --- Case C: Variant-supporting read MAPQ=0 vs reference reads MAPQ=60 (P1-01)
-        # SNV at pos1=31 (pos0=30): ref_seq[30]='T' -> alt='G'
         assert ref_seq[30] == "T"
-        mq_reads = []
-        for i in range(18):
-            mq_reads.append({"qname": f"ref_{i}", "start": 10, "seq": ref_seq[10:60], "cigar": [(0, 50)], "mapq": 60})
+        mq_reads = [{"qname": f"ref_{i}", "start": 10, "seq": ref_seq[10:60], "cigar": [(0, 50)], "mapq": 60} for i in range(18)]
         for i in range(2):
             alt_s = ref_seq[10:30] + "G" + ref_seq[31:60]
             mq_reads.append({"qname": f"alt_{i}", "start": 10, "seq": alt_s, "cigar": [(0, 50)], "mapq": 0})
@@ -123,17 +109,14 @@ def test_p0_02_bam_indel_and_mapq() -> dict:
         with pysam.AlignmentFile(str(bam_mq), "rb") as bf:
             res_mq = cli.inspect_bam_locus(bf, fa, "chrT", 31, "T", "G")
         assert res_mq["bam_ao"] == 2 and res_mq["bam_dp"] == 20
-        assert res_mq["bam_mapq0_frac_all"] == 0.1
-        assert res_mq["bam_mapq0_frac_alt"] == 1.0
-        assert res_mq["bam_mapq0_frac_effective"] == 1.0
-
+        assert res_mq["bam_mapq0_frac_all"] == 0.1 and res_mq["bam_mapq0_frac_alt"] == 1.0 and res_mq["bam_mapq0_frac_effective"] == 1.0
         fa.close()
     return {"ins_test": res_ins, "homopolymer_del_test": res_del, "alt_read_mapq0_test": res_mq, "pass": True}
 
 
 def test_p0_01_profiles_and_boundaries() -> dict:
     """Verify QUAL/AF/AO/PASS boundary enforcement across freebayes_qual_a, freebayes_ao5_af4, and lofreq_op_a."""
-    ref_seq = "ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT"  # 40 bp
+    ref_seq = "ACGTACGTACGTACGTACGTACGTACGTACGTACGTACGT"
     with tempfile.TemporaryDirectory() as td:
         tdir = Path(td)
         fa_p = tdir / "ref.fa"
@@ -141,12 +124,6 @@ def test_p0_01_profiles_and_boundaries() -> dict:
         pysam.faidx(str(fa_p))
         fa = pysam.FastaFile(str(fa_p))
 
-        # VCF with 5 boundary variants:
-        # pos 5 (A>G): QUAL=0.0101, AF=0.04, AO=4, FILTER=LowQual (EXACT QUAL_A boundary, non-PASS -> PASSES freebayes_qual_a, FAILS freebayes_ao5_af4 & lofreq_op_a)
-        # pos 9 (A>G): QUAL=0.0100, AF=0.08, AO=10, FILTER=PASS (BELOW QUAL_A -> FAILS freebayes_qual_a -> diploid QUAL collapse; PASSES freebayes_ao5_af4)
-        # pos 13 (A>G): QUAL=80.0, AF=0.02, AO=5, FILTER=PASS (LOW AF -> FAILS freebayes_qual_a, freebayes_ao5_af4, lofreq_op_a!)
-        # pos 17 (A>G): QUAL=25.0, AF=0.10, AO=10, FILTER=sb_fdr (NON-PASS -> PASSES freebayes_qual_a, FAILS lofreq_op_a!)
-        # pos 21 (A>G): QUAL=25.0, AF=0.10, AO=10, FILTER=PASS (PASSES all profiles)
         vcf_p = tdir / "test.vcf"
         vcf_p.write_text(
             "##fileformat=VCFv4.2\n"
@@ -168,9 +145,9 @@ def test_p0_01_profiles_and_boundaries() -> dict:
         _, ce_ao, _ = cli.load_vcf_calls(vcf_p, fa, cli.PROFILES["freebayes_ao5_af4"])
         _, ce_lf, _ = cli.load_vcf_calls(vcf_p, fa, cli.PROFILES["lofreq_op_a"])
 
-        assert {k[1] for k in ce_qa} == {5, 17, 21}, f"QUAL_A mismatch: {ce_qa}"
-        assert {k[1] for k in ce_ao} == {9, 17, 21}, f"AO5/AF4 mismatch: {ce_ao}"
-        assert {k[1] for k in ce_lf} == {21}, f"LoFreq OP_A mismatch: {ce_lf}"
+        assert {k[1] for k in ce_qa} == {5, 17, 21}
+        assert {k[1] for k in ce_ao} == {9, 17, 21}
+        assert {k[1] for k in ce_lf} == {21}
         fa.close()
     return {
         "qual_a_called_positions": sorted(k[1] for k in ce_qa),
@@ -180,11 +157,83 @@ def test_p0_01_profiles_and_boundaries() -> dict:
     }
 
 
+def test_p1_01_conflict_matrix_and_qual_confidence() -> dict:
+    """Verify FASTQ {0,1} x BAM AO {0,1,2,3,4,5} conflict boundary matrix & QUAL collapse consistent_with confidence."""
+    prof_fb = cli.PROFILES["freebayes_qual_a"]
+    matrix_results = {}
+    for fq in (0, 1):
+        for bam_ao in (0, 1, 2, 3, 4, 5):
+            ev = {
+                "event_id": f"MAT_FQ{fq}_BAM{bam_ao}",
+                "layer2_injected": True,
+                "layer3a_exact_alt": fq,
+                "layer3a_fuzzy_alt": fq,
+                "layer3b_bam_ao": bam_ao,
+                "layer3b_bam_cis_reads": 0,
+                "layer3b_bam_mapq0_frac_effective": 0.0,
+                "layer4_called_exact": False,
+                "layer4_constituents_called": False,
+                "layer4_raw_emitted": False,
+                "layer4_raw_ao": 0,
+                "layer4_raw_af": 0.0,
+                "layer4_raw_qual": 0.0,
+                "layer4_raw_passed": False,
+            }
+            res = cli.attribute_event(ev, True, True, True, prof_fb)
+            matrix_results[f"fq{fq}_bam{bam_ao}"] = res
+            if bam_ao <= 1:
+                assert res["labels"] == ["physical_stochastic_dropout"] and res["confidence"] == "confirmed"
+            elif 2 <= bam_ao <= 4:
+                assert res["labels"] == ["weak_conflict_low_fastq_vs_bam"] and res["confidence"] == "conflict"
+            else:
+                assert res["labels"] == ["evidence_conflict_fastq_vs_bam"] and res["confidence"] == "conflict"
+
+    # Verify diploid QUAL collapse is ALWAYS `consistent_with` even with Layer 2 log present (no counterfactual proof)
+    ev_qc = {
+        "event_id": "QC_CONF_CHECK",
+        "layer2_injected": True,
+        "layer3a_exact_alt": 12,
+        "layer3a_fuzzy_alt": 12,
+        "layer3b_bam_ao": 12,
+        "layer3b_bam_cis_reads": 0,
+        "layer3b_bam_mapq0_frac_effective": 0.0,
+        "layer4_called_exact": False,
+        "layer4_constituents_called": False,
+        "layer4_raw_emitted": True,
+        "layer4_raw_ao": 12,
+        "layer4_raw_af": 0.08,
+        "layer4_raw_qual": 0.0,
+        "layer4_raw_passed": True,
+    }
+    res_qc_full = cli.attribute_event(ev_qc, True, True, True, prof_fb)
+    res_qc_part = cli.attribute_event(ev_qc, False, False, True, prof_fb)
+    assert res_qc_full["labels"] == ["caller_diploid_qual_collapse"] and res_qc_full["confidence"] == "consistent_with"
+    assert res_qc_part["labels"] == ["caller_diploid_qual_collapse"] and res_qc_part["confidence"] == "consistent_with"
+    return {
+        "conflict_matrix_12_cases_pass": True,
+        "qual_collapse_full_mode_confidence": res_qc_full["confidence"],
+        "qual_collapse_partial_mode_confidence": res_qc_part["confidence"],
+        "pass": True,
+    }
+
+
 def test_seqc2_16_events_parity() -> dict:
-    """Re-run updated CLI on real wet-lab SEQC2 SPP_200X_10pct chr22 BAM + FreeBayes VCF under QUAL_A & AO5/AF4."""
-    bed_p = MC7_WORK / "chr22_20p005_22_hc.bed"
-    bam_p = MC7_WORK / "SPP_200X_10pct.nondup.bam"
-    vcf_p = MC7_WORK / "calls_SPP_200X_10pct__20p005/SPP_200X_10pct__20p005.fb.vcf"
+    """Optional integration test: run CLI on local wet-lab SEQC2 SPP_200X_10pct chr22 BAM + FreeBayes VCF."""
+    mc7_work = Path(os.environ.get("GENE_NGS_MC7_WORK", ROOT / "data/nargab_rev2_work/mc7_external/run_work"))
+    ref_prim = Path(os.environ.get("GENE_NGS_REF_PRIM", ROOT / "data/nargab_rev2_work/ref/hg38_primary_only.fa"))
+    bed_p = mc7_work / "chr22_20p005_22_hc.bed"
+    bam_p = mc7_work / "SPP_200X_10pct.nondup.bam"
+    vcf_p = mc7_work / "calls_SPP_200X_10pct__20p005/SPP_200X_10pct__20p005.fb.vcf"
+
+    missing = [str(p) for p in (ref_prim, bed_p, bam_p, vcf_p) if not p.exists()]
+    if missing:
+        return {
+            "skipped": True,
+            "reason": "External SEQC2 BAM/reference assets not present locally (run with --unit-only or stage SEQC2 files per SEQC2_SOURCE_MANIFEST.tsv).",
+            "missing_paths": missing,
+        }
+
+    from src.nargab_rev2.run_mc7_external_eval import load_seqc2_truth_in_bed
 
     ivs = []
     for ln in bed_p.read_text().splitlines():
@@ -206,12 +255,12 @@ def test_seqc2_16_events_parity() -> dict:
         out_qa = tdir / "cli_qual_a.json"
         out_ao = tdir / "cli_ao5_af4.json"
         subprocess.run(
-            [sys.executable, str(CLI_PATH), "--fasta", str(REF_PRIM), "--truth", str(tr_tsv),
+            [sys.executable, str(CLI_PATH), "--fasta", str(ref_prim), "--truth", str(tr_tsv),
              "--bam", str(bam_p), "--vcf", str(vcf_p), "--profile", "freebayes_qual_a", "--out", str(out_qa)],
             check=True,
         )
         subprocess.run(
-            [sys.executable, str(CLI_PATH), "--fasta", str(REF_PRIM), "--truth", str(tr_tsv),
+            [sys.executable, str(CLI_PATH), "--fasta", str(ref_prim), "--truth", str(tr_tsv),
              "--bam", str(bam_p), "--vcf", str(vcf_p), "--profile", "freebayes_ao5_af4", "--out", str(out_ao)],
             check=True,
         )
@@ -223,24 +272,13 @@ def test_seqc2_16_events_parity() -> dict:
     qa_labels = Counter("+".join(e["attribution"]["labels"]) for e in r_qa["events"])
     ao_labels = Counter("+".join(e["attribution"]["labels"]) for e in r_ao["events"])
 
-    # Verify exact parity with raw FreeBayes calls in main experiment: 0/16 under QUAL_A, 11/16 raw under AO5/AF4
-    assert qa_called == 0, f"Expected 0/16 under QUAL_A, got {qa_called}"
-    assert ao_called == 11, f"Expected 11/16 raw under AO5/AF4, got {ao_called}"
+    assert qa_called == 0 and ao_called == 11
     return {
+        "skipped": False,
         "n_events": 16,
         "qual_a_called": qa_called,
         "qual_a_elapsed_sec": r_qa["elapsed_sec"],
         "qual_a_attribution_counts": dict(qa_labels),
-        "qual_a_events_detail": [
-            {
-                "event_id": e["event_id"], "pos": e["pos"], "ref": e["ref"], "alt": e["alt"],
-                "bam_dp": e["layer3b_bam_dp"], "bam_ao": e["layer3b_bam_ao"], "bam_af": e["layer3b_bam_af"],
-                "raw_emitted": e["layer4_raw_emitted"], "raw_ao": e["layer4_raw_ao"], "raw_af": e["layer4_raw_af"],
-                "raw_qual": e["layer4_raw_qual"], "called_exact": e["layer4_called_exact"],
-                "attribution": e["attribution"],
-            }
-            for e in r_qa["events"]
-        ],
         "ao5_af4_called_raw": ao_called,
         "ao5_af4_attribution_counts": dict(ao_labels),
         "parity_with_main_raw_vcf_pass": True,
@@ -248,14 +286,26 @@ def test_seqc2_16_events_parity() -> dict:
 
 
 def main() -> None:
-    res = {}
+    ap = argparse.ArgumentParser(description="Unit & optional SEQC2 integration tests for physical_truth_audit_cli.py")
+    ap.add_argument("--unit-only", action="store_true", help="Run zero-data unit tests only (skip SEQC2 integration test)")
+    ap.add_argument("--require-seqc2", action="store_true", help="Fail if local SEQC2 assets are missing")
+    args = ap.parse_args()
+
+    res: dict = {}
     with tempfile.TemporaryDirectory() as td:
         smoke_p = Path(td) / "smoke.json"
         subprocess.run([sys.executable, str(CLI_PATH), "--smoke-test", "--out", str(smoke_p)], check=True, stdout=subprocess.DEVNULL)
         res["smoke_test"] = json.loads(smoke_p.read_text())["smoke_pass"]
     res["p0_02_bam_indel_and_mapq"] = test_p0_02_bam_indel_and_mapq()
     res["p0_01_profiles_and_boundaries"] = test_p0_01_profiles_and_boundaries()
-    res["seqc2_16_event_parity"] = test_seqc2_16_events_parity()
+    res["p1_01_conflict_matrix_and_qual_confidence"] = test_p1_01_conflict_matrix_and_qual_confidence()
+    if not args.unit_only:
+        seqc2_res = test_seqc2_16_events_parity()
+        if args.require_seqc2 and seqc2_res.get("skipped"):
+            raise SystemExit(f"ERROR: {seqc2_res['reason']}")
+        res["seqc2_16_event_parity"] = seqc2_res
+    else:
+        res["seqc2_16_event_parity"] = {"skipped": True, "reason": "--unit-only flag passed"}
     print(json.dumps(res, indent=2))
 
 

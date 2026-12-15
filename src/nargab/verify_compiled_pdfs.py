@@ -13,6 +13,8 @@ Checks:
 5. Verifies Fig. 3 vector PDF text contains exact VAF bin counts (411/515/1,398/1,388) and 86.4%.
 """
 from __future__ import annotations
+import shutil
+import os
 
 import json
 import re
@@ -23,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 TEX_DIR = ROOT / "tex"
 EVAL_NG = ROOT / "evaluation/nargab"
-PDFTOTEXT = "/home/lyl/.local/share/mamba/envs/v3-tex/bin/pdftotext"
+PDFTOTEXT = os.environ.get("PDFTOTEXT", shutil.which("pdftotext") or "pdftotext")
 
 
 def pdf_text(pdf_path: Path, layout: bool = False) -> str:

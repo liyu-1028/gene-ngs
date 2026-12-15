@@ -42,7 +42,7 @@ from scipy.stats import pearsonr
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab_rev2.wave0_unit_tests import probe_read_core_exact_competitive, revcomp
@@ -57,10 +57,10 @@ REF_PRIM_MMI = REV2_WORK / "ref/hg38_primary_only_sr.mmi"
 REF_FULL = ROOT / "data/v3_pilot/ref/hg38.fa"
 SHM_MC7 = Path("/dev/shm/nargab_mc7_tmp")
 
-BIO_BIN = Path("/home/lyl/.micromamba/envs/v3-bio/bin")
-BIO_LIB = Path("/home/lyl/.micromamba/envs/v3-bio/lib")
-CALLER_BIN = Path("/home/lyl/.micromamba/envs/v3-callers/bin")
-VD_BIN = Path("/home/lyl/.local/share/mamba/envs/nargab-vardict/bin")
+BIO_BIN = Path(os.environ.get("GENE_NGS_BIO_BIN", Path(shutil.which("samtools") or sys.executable).resolve().parent))
+BIO_LIB = BIO_BIN.parent / "lib"
+CALLER_BIN = Path(os.environ.get("GENE_NGS_CALLER_BIN", Path(shutil.which("lofreq") or sys.executable).resolve().parent))
+VD_BIN = Path(os.environ.get("GENE_NGS_VD_BIN", Path(shutil.which("vardict-java") or sys.executable).resolve().parent))
 
 ENV_BIO = {**os.environ, "PATH": f"{BIO_BIN}:{os.environ.get('PATH', '')}", "LD_LIBRARY_PATH": f"{BIO_LIB}:{os.environ.get('LD_LIBRARY_PATH', '')}"}
 ENV_CALLER = {**os.environ, "PATH": f"{CALLER_BIN}:{BIO_BIN}:{os.environ.get('PATH', '')}", "LD_LIBRARY_PATH": f"{BIO_LIB}:{os.environ.get('LD_LIBRARY_PATH', '')}"}

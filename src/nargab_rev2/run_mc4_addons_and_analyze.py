@@ -28,7 +28,7 @@ import numpy as np
 import pandas as pd
 import pysam
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import BIO_BIN, BIO_ENV, PON_DIP_DIR, REF_DIR, RELEASE_DIR

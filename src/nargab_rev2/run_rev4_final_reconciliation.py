@@ -17,6 +17,7 @@ Computes and archives ONE authoritative JSON (`evaluation/nargab_rev2/rev4_final
      PoN one-sided 95% Poisson upper bound (0.340 FP/Mb).
 """
 from __future__ import annotations
+import os
 
 import gzip
 import json
@@ -30,7 +31,7 @@ from typing import Any
 import numpy as np
 import pysam
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab_rev2.run_mc1_fault_benchmark import blinded_auditor_predict

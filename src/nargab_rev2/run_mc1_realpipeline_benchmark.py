@@ -25,23 +25,23 @@ import pysam
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
+from src.nargab_rev2.paths import build_tool_env, resolve_bin_dir
 from src.nargab_rev2.run_mc1_fault_benchmark import evaluate_tier
 from src.nargab_rev2.wave0_unit_tests import probe_read_core_exact_competitive
 
-REV2_WORK = ROOT / "data/nargab_rev2_work"
-REV2_EVAL = ROOT / "evaluation/nargab_rev2"
+REV2_WORK = Path(os.environ.get("GENE_NGS_WORK_DIR", ROOT / "data/nargab_rev2_work"))
+REV2_EVAL = Path(os.environ.get("GENE_NGS_OUT_DIR", ROOT / "evaluation/nargab_rev2"))
 WORK = REV2_WORK / "mc1_realpipeline"
-REF_FULL = ROOT / "data/v3_pilot/ref/hg38.fa"
-REF_PRIM = REV2_WORK / "ref/hg38_primary_only.fa"
+REF_FULL = Path(os.environ.get("GENE_NGS_REF_FULL", ROOT / "data/v3_pilot/ref/hg38.fa"))
+REF_PRIM = Path(os.environ.get("GENE_NGS_REF_PRIM", REV2_WORK / "ref/hg38_primary_only.fa"))
 
-BIO_BIN = Path("/home/lyl/.micromamba/envs/v3-bio/bin")
-BIO_LIB = Path("/home/lyl/.micromamba/envs/v3-bio/lib")
-CALLER_BIN = Path("/home/lyl/.micromamba/envs/v3-callers/bin")
-ENV_BIO = {**os.environ, "PATH": f"{BIO_BIN}:{os.environ.get('PATH', '')}", "LD_LIBRARY_PATH": f"{BIO_LIB}:{os.environ.get('LD_LIBRARY_PATH', '')}"}
-ENV_CALLER = {**os.environ, "PATH": f"{CALLER_BIN}:{BIO_BIN}:{os.environ.get('PATH', '')}", "LD_LIBRARY_PATH": f"{BIO_LIB}:{os.environ.get('LD_LIBRARY_PATH', '')}"}
+BIO_BIN = resolve_bin_dir("GENE_NGS_BIO_BIN", "minimap2")
+CALLER_BIN = resolve_bin_dir("GENE_NGS_CALLER_BIN", "lofreq")
+ENV_BIO = build_tool_env(BIO_BIN)
+ENV_CALLER = build_tool_env(CALLER_BIN, BIO_BIN)
 ALT_B = {"A": "G", "C": "T", "G": "A", "T": "C"}
 
 

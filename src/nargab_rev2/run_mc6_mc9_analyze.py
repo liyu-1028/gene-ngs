@@ -30,7 +30,7 @@ from sklearn.metrics import average_precision_score
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import (
@@ -52,7 +52,7 @@ CKPT_MM2_FB = WORK_DIR / "ckpt_mm2_freebayes"
 CKPT_MM2_VD = WORK_DIR / "ckpt_mm2_vardict"
 CKPT_MC9 = REV2_WORK / "ckpt_mc9_bam600"
 
-VCF_BIN = Path("/home/lyl/.local/share/mamba/envs/v3-eval-vcf/bin")
+VCF_BIN = Path(os.environ.get("GENE_NGS_VCF_BIN", Path(shutil.which("rtg") or sys.executable).resolve().parent))
 ENV_VCF = {**os.environ, "PATH": f"{VCF_BIN}:{BIO_BIN}:{os.environ.get('PATH', '')}"}
 REF_FA = REF_DIR / "hg38.fa"
 

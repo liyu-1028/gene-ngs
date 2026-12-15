@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Automated triple audit for NARGAB Rev2 manuscript (LaTeX/PDF integrity, De-AI style, JSON accuracy, SHA-256)."""
 from __future__ import annotations
+import shutil
+import os
 
 import json
 import re
@@ -8,12 +10,12 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 from src.nargab_rev2.run_mc8_stats_and_final_audit import verify_frozen_assets_postrun
 
 TEX_DIR = ROOT / "tex"
-PDFTOTEXT = "/home/lyl/.local/share/mamba/envs/v3-tex/bin/pdftotext"
+PDFTOTEXT = os.environ.get("PDFTOTEXT", shutil.which("pdftotext") or "pdftotext")
 
 
 def extract_pdf_text(pdf: Path) -> str:

@@ -27,7 +27,7 @@ SHM_TMP_ROOT.mkdir(parents=True, exist_ok=True)
 os.environ["TMPDIR"] = str(SHM_TMP_ROOT)
 tempfile.tempdir = str(SHM_TMP_ROOT)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import (

@@ -12,15 +12,18 @@ This repository provides the end-to-end generation, five-layer physical truth au
 - **ScienceDB Dataset Record (`V3`, 24.60 GiB, 1,248 PE150 FASTQ pairs)**: [10.57760/sciencedb.0131a](https://doi.org/10.57760/sciencedb.0131a) (ODbL 1.0)
   - **Version 3 (V3)**: **53 files (`24.60 GiB` / `26.41 GB` decimal)** prepared for ScienceDB, including `42` directly downloadable core/manifest/audit/figure files (with `manifests/v3_sequencing_sample_manifest_1248.tsv`, 5-layer physical/novelty audits, `evaluation/p0_04_denovo_vep_annotations_3569.tsv.gz`, `evaluation/p0_04_tmb_and_vep_audit_report.json`, and `evaluation/p2_statistical_audit_2000boot_groupkfold.json`), `10` modular uncompressed `.tar` FASTQ archives (`< 3.5 GiB` each), and `MANIFEST_V3_UPLOAD_SHA256.txt` (`52` hashed objects excluding self).
   - **Version 2 (V2)** & **Version 1 (V1)**: Publicly archived on ScienceDB; historical V2 verification source remains preserved in [`V2_CODE_RELEASE.md`](V2_CODE_RELEASE.md) and `gene-ngs-v2.0.0-source.tar.gz`.
-- **Code Release**: `v3.2.1-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt); see also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
+- **Code Release**: `v3.2.2-nargab` (MIT License) — pinned environments in [`environment_nargab.yml`](environment_nargab.yml) and [`requirements_nargab.txt`](requirements_nargab.txt); all public reproduction scripts resolve repository and executable paths portably via `Path(__file__)`, `$GENE_NGS_ROOT` and `$PATH` with zero hardcoded local directories. See also [`V3_CODE_RELEASE.md`](V3_CODE_RELEASE.md) and [`docs/reproducibility.md`](docs/reproducibility.md).
 - **Standalone Short-Variant Auditor CLI**: [`src/nargab_rev2/physical_truth_audit_cli.py`](src/nargab_rev2/physical_truth_audit_cli.py) (scoped explicitly to SNVs, indels and *cis*-MNVs with configurable caller operating-point profiles `freebayes_qual_a`, `freebayes_ao5_af4`, `lofreq_op_a`, `vardict_op_b`, `custom`; exact local-allele CIGAR/homopolymer BAM verification; variant-supporting-read MAPQ statistics; and FASTQ-vs-BAM conflict detection; full multi-modality CNA/SV/FP/RTG analyses reside in dedicated scripts below). Verified by [`src/nargab_rev2/test_physical_truth_audit_cli.py`](src/nargab_rev2/test_physical_truth_audit_cli.py).
 
-### Quickstart: Standalone Short-Variant Physical Truth Auditor
+### Quickstart: Standalone Short-Variant Physical Truth Auditor & Portable Verification
 ```bash
-# 1. Self-contained smoke + BAM indel/homopolymer/profile/SEQC2 regression suite
-python src/nargab_rev2/test_physical_truth_audit_cli.py
+# 1. Zero-data unit test suite (smoke + BAM indel/homopolymer + profiles + conflict matrix; works in any fresh clone)
+python src/nargab_rev2/test_physical_truth_audit_cli.py --unit-only
 
-# 2. Partial Real-Data Mode on any real BAM + VCF + GRCh38 short-variant truth TSV
+# 2. Reproduce the 200-event feature-level controlled diagnostic benchmark in any fresh clone
+python src/nargab_rev2/run_mc1_fault_benchmark.py
+
+# 3. Partial Real-Data Mode on any real BAM + VCF + GRCh38 short-variant truth TSV
 python src/nargab_rev2/physical_truth_audit_cli.py \
   --fasta GRCh38.primary.fa \
   --truth truth_variants.tsv \
@@ -31,8 +34,8 @@ python src/nargab_rev2/physical_truth_audit_cli.py \
 ```
 
 ### NARGAB Benchmarking & Auditing Modules (`src/nargab/`, `src/nargab_rev2/`, `evaluation/nargab_rev2/`)
-- `src/nargab_rev2/physical_truth_audit_cli.py`: Standalone general-purpose five-layer physical truth auditor.
-- `src/nargab_rev2/run_mc1_fault_benchmark.py`, `run_mc1_realpipeline_benchmark.py` & `run_rev3_targeted_audits.py`: Blinded 200-event controlled benchmark (13 fault classes), same-evidence flat baseline (`+28.0 pp` architectural gain), leave-one-layer-out ablations, 48-event unseen/composite/jitter stress test, 54-event `wgsim` real-pipeline benchmark, multi-scale SEQC2 block sign-flip sensitivity (100–1,000 kb), FreeBayes high-ploidy PoN specificity (`p = 2, 10, 20`), `CNVkit CDKN2B` `mask_bad_bins` causal proof, and Kish effective sample-size covariate diagnostics.
+- `src/nargab_rev2/physical_truth_audit_cli.py` & `test_physical_truth_audit_cli.py`: Standalone **short-variant** (SNV, indel, *cis*-MNV) truth-event auditor CLI with configurable caller profiles, exact local-allele CIGAR/homopolymer BAM inspection, strong/weak FASTQ-vs-BAM conflict detection (`BAM AO >= 2`), and zero-data + optional SEQC2 regression tests.
+- `src/nargab_rev2/run_mc1_fault_benchmark.py`, `run_mc1_realpipeline_benchmark.py`, `run_rev3_targeted_audits.py` & `run_rev4_final_reconciliation.py`: Four-tier diagnostic evidence suite separating the 200-event **feature-level controlled benchmark** (synthetically constructed Layer 1–4 evidence: Flat Single-Label `72.0%`, Flat Multi-Label `90.0%`/`92.0%`, Full 5-Layer `100.0%` — `+28.0 pp` combined gain over single-label and `+8.0–10.0 pp` hierarchical cross-layer gating gain), leave-one-layer-out ablations, 48-event synthetic feature-perturbation and rule-boundary stress test, 54-event end-to-end `wgsim` simulated-read pipeline benchmark, multi-scale SEQC2 block sign-flip & exploratory Holm multiplicity tables, FreeBayes high-ploidy PoN specificity (`p = 2, 10, 20`), `CNVkit CDKN2B` `mask_bad_bins` causal proof, and Kish effective sample-size covariate diagnostics.
 - `src/nargab_rev2/run_mc2_confirmatory_200.py`: Isolated 200-sample simulated confirmatory cohort runner (zero patient/sample/template/seed overlap).
 - `src/nargab_rev2/run_mc3_freebayes_mechanism.py`: 123-BAM, 792-call FreeBayes mechanism sweep across VAF, depth, calling mode, ploidy, prior flags, BQ and MQ.
 - `src/nargab_rev2/run_mc4_addons_and_analyze.py`: Selected-factor 8-configuration `CNVkit` intervention + simulated XY/XX sex-ploidy and 10-normal specificity controls.

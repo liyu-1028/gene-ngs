@@ -41,7 +41,8 @@ EVAL_DIR = ROOT / "evaluation/nargab"
 PON_DIP_DIR = WORK_DIR / "pon_diploid"
 BWA_IDX_PREFIX = WORK_DIR / "bwa_index/hg38"
 
-VARDICT_BIN = Path("/home/lyl/.local/share/mamba/envs/nargab-vardict/bin")
+import shutil as _shutil
+VARDICT_BIN = Path(os.environ.get("GENE_NGS_VD_BIN", Path(_shutil.which("vardict-java") or sys.executable).resolve().parent))
 VARDICT_ENV = {
     **os.environ,
     "PATH": f"{VARDICT_BIN}:{CALLER_BIN}:{BIO_BIN}:{os.environ.get('PATH', '')}",

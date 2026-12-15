@@ -21,8 +21,8 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
-PY = "/home/lyl/.micromamba/envs/v3-bio/bin/python"
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
+PY = os.environ.get("GENE_NGS_PYTHON", sys.executable)
 REV2_WORK = ROOT / "data/nargab_rev2_work"
 REV2_EVAL = ROOT / "evaluation/nargab_rev2"
 

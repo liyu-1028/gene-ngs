@@ -1102,7 +1102,7 @@ def render_graphical_abstract(D: dict[str, Any]) -> None:
         ax.text(0.55, y0 + 0.39, title, ha="left", va="center", fontsize=6.7, fontweight="bold", color=col)
         ax.text(0.55, y0 + 0.17, sub, ha="left", va="center", fontsize=6.0, color=P["ink"])
         y0 -= 0.76
-    ax.text(1.775, 0.54, "Attribution accuracy vs VCF-only:\nControlled: 45% → 100% (n = 200)\nReal pipeline: 42.6% → 96.3% (n = 54)",
+    ax.text(1.775, 0.54, "Attribution accuracy vs VCF-only:\nFeature-level: 45% → 100% (n = 200)\nEnd-to-end sim: 42.6% → 96.3% (n = 54)",
             ha="center", va="center", fontsize=6.2, fontweight="bold", color=P["l1_navy"], linespacing=1.3)
 
     ax.annotate("", xy=(3.68, 2.95), xytext=(3.44, 2.95), arrowprops=dict(arrowstyle="-|>", color=P["vardict_b"], lw=1.8, mutation_scale=13))

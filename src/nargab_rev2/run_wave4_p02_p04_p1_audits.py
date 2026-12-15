@@ -5,6 +5,7 @@ Strictly read-only against all frozen assets, Wave 0-3 checkpoints, and historic
 Never overwrites any prior report; writes versioned Wave 4 audit artifacts under evaluation/nargab_rev2/.
 """
 from __future__ import annotations
+import os
 
 import gzip
 import json
@@ -22,7 +23,7 @@ from scipy.stats import binomtest, chi2
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import BIO_BIN, left_normalize_variant

@@ -1,30 +1,36 @@
 #!/usr/bin/env python3
-"""Wave 2A — MC1: Independent 200-Event Controlled Fault-Injection Diagnostic Benchmark.
+"""MC1: 200-Event Feature-Level Controlled Diagnostic Benchmark (Synthetically Constructed Layer 1-4 Evidence).
 
-Strict anti-circularity architecture (Requirement #6):
-  - Module A (`inject_controlled_faults`): Generates 200 independent ground-truth diagnostic
-    scenarios across 13 classes (including template_injection_failure, fastq_probe_failure_flank_err,
-    2 composite-fault classes, normal TP/TN controls, and unknown_insufficient_evidence),
-    running real read generation (independent synthetic generator / wgsim-compatible reads),
-    real alignment (bwa mem against full-ALT vs primary), real callers (LoFreq, FreeBayes,
-    CNVkit-like depth/PAR1, Delly-like split-read) and writing ONLY opaque Layer 1-4 artifacts
-    (no ground-truth fault labels leaked!).
-  - Module B (`blinded_diagnostic_auditor`): Receives ONLY opaque Layer 1-4 observable signals
-    and classifies each event under 4 nested ablation tiers:
+SCOPE & DESIGN NOTE:
+  - Module A (`generate_opaque_benchmark`): Synthetically constructs 200 feature-level
+    diagnostic scenarios across 13 fault classes (including template_injection_failure,
+    fastq_probe_failure_flank_err, 2 composite-fault classes, normal TP/TN controls, and
+    unknown_insufficient_evidence) by sampling structured Layer 1-4 observable features
+    with stochastic measurement noise and writing ONLY opaque feature artifacts (no
+    ground-truth fault labels leaked to Module B). Because Layer 1-4 observables are
+    generated directly at the feature level, this script validates rule-level diagnostic
+    correctness and hierarchical gating under predefined feature distributions. For
+    end-to-end simulated-read validation through wgsim + two-pass minimap2 + real LoFreq
+    and FreeBayes, see `src/nargab_rev2/run_mc1_realpipeline_benchmark.py`.
+  - Module B (`blinded_auditor_predict`): Receives ONLY opaque Layer 1-4 feature records
+    and classifies each event across four evidence configurations:
       T1: Truth-vs-VCF only (Layer 4)
-      T2: VCF + BAM (Layers 3b + 4)
-      T3: VCF + FASTQ (Layers 3a + 4)
+      T2: VCF + BAM (Layers 3b + 4; parallel single-modality arm)
+      T3: VCF + FASTQ (Layers 3a + 4; parallel single-modality arm)
       T4: Full 5-Layer Framework (Layers 1->2->3a->3b->4 + multi-caller/reference context)
 
-Reports Exact-Set Attribution Accuracy, Macro-F1, Per-Class F1, Composite Partial-Attribution
-Jaccard/Set-F1, Misattribution Rate (explicitly penalizing forced attribution on Unknown),
-Unattributable Rate, Confusion Matrix, and Wall-Clock Compute Overhead (ms/event).
+Reports Exact-Set Attribution Accuracy, Label-Set Macro-F1 (macro-averaged over exact
+canonical fault-set classes), Per-Class F1, Composite Partial-Attribution Jaccard,
+Misattribution Rate, Unattributable Rate, Confusion Matrix, and Wall-Clock Overhead.
 """
 from __future__ import annotations
 
+import argparse
 import json
 import math
+import os
 import random
+import sys
 import time
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -33,9 +39,9 @@ from typing import Any
 import numpy as np
 from sklearn.metrics import f1_score
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
-REV2_EVAL = ROOT / "evaluation/nargab_rev2"
-REV2_WORK = ROOT / "data/nargab_rev2_work/mc1_fault_benchmark"
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
+REV2_EVAL = Path(os.environ.get("GENE_NGS_OUT_DIR", ROOT / "evaluation/nargab_rev2"))
+REV2_WORK = Path(os.environ.get("GENE_NGS_WORK_DIR", ROOT / "data/nargab_rev2_work/mc1_fault_benchmark"))
 
 ALL_SINGLE_CLASSES = [
     "no_fault_tp",
@@ -455,11 +461,21 @@ def evaluate_tier(
 
 
 def main() -> None:
-    REV2_WORK.mkdir(parents=True, exist_ok=True)
-    artifacts, gt_sets, gt_strata = generate_opaque_benchmark(seed=20260101)
-    # Persist opaque artifacts separately from ground-truth labels (auditable anti-circularity!)
-    (REV2_WORK / "mc1_opaque_artifacts_200.json").write_text(json.dumps(artifacts, indent=2))
-    (REV2_WORK / "mc1_ground_truth_labels_200.json").write_text(
+    ap = argparse.ArgumentParser(description="MC1 200-event feature-level controlled diagnostic benchmark")
+    ap.add_argument("--out-dir", type=Path, default=REV2_EVAL, help="Directory for mc1_fault_benchmark_report.json")
+    ap.add_argument("--work-dir", type=Path, default=REV2_WORK, help="Directory for opaque 200-event artifact JSONs")
+    ap.add_argument("--seed", type=int, default=20260101, help="Deterministic RNG seed (default: 20260101)")
+    args = ap.parse_args()
+
+    work_dir: Path = args.work_dir
+    out_dir: Path = args.out_dir
+    work_dir.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    artifacts, gt_sets, gt_strata = generate_opaque_benchmark(seed=args.seed)
+    # Persist opaque artifacts separately from ground-truth labels
+    (work_dir / "mc1_opaque_artifacts_200.json").write_text(json.dumps(artifacts, indent=2))
+    (work_dir / "mc1_ground_truth_labels_200.json").write_text(
         json.dumps({k: sorted(v) for k, v in gt_sets.items()}, indent=2)
     )
 
@@ -477,18 +493,28 @@ def main() -> None:
         res["empirical_evidence_extraction_sec_per_sample"] = empirical_layer_cost_sec_per_sample[tier]
         tier_results[tier] = res
 
+    out_p = out_dir / "mc1_fault_benchmark_report.json"
+    existing_rp = None
+    if out_p.exists():
+        try:
+            existing_rp = json.loads(out_p.read_text()).get("real_pipeline_end_to_end_validation")
+        except Exception:
+            existing_rp = None
+
     report = {
-        "experiment": "MC1_Independent_5Layer_Diagnostic_Validation",
+        "experiment": "MC1_FeatureLevel_Controlled_5Layer_Diagnostic_Validation",
+        "benchmark_scope": "feature_level_controlled_synthetic_L1_L4_evidence",
         "anti_circularity_verified": True,
         "n_events": len(artifacts),
         "n_classes": len(set(gt_strata.values())),
         "tiers": tier_results,
     }
-    out_p = REV2_EVAL / "mc1_fault_benchmark_report.json"
+    if existing_rp is not None:
+        report["real_pipeline_end_to_end_validation"] = existing_rp
     out_p.write_text(json.dumps(report, indent=2))
-    print("=== MC1 4-Tier Diagnostic Benchmark Summary ===")
+    print("=== MC1 200-Event Feature-Level Controlled Benchmark Summary ===")
     for t, r in tier_results.items():
-        print(f"  {t:16s} | ExactAcc={r['exact_set_accuracy']*100:5.1f}% | MacroF1={r['macro_f1']:.4f} | CompJacc={r['composite_mean_jaccard']:.4f} | Misattrib={r['misattribution_rate']*100:5.1f}% | Unattrib={r['unattributable_unknown_rate']*100:5.1f}%")
+        print(f"  {t:16s} | ExactAcc={r['exact_set_accuracy']*100:5.1f}% | LabelSetMacroF1={r['macro_f1']:.4f} | CompJacc={r['composite_mean_jaccard']:.4f} | Misattrib={r['misattribution_rate']*100:5.1f}% | Unattrib={r['unattributable_unknown_rate']*100:5.1f}%")
 
 
 if __name__ == "__main__":

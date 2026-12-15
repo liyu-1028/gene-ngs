@@ -12,6 +12,7 @@ Adds (without modifying any frozen assets or historical reports):
   4. Fresh post-run SHA-256 verification of all 35 frozen assets.
 """
 from __future__ import annotations
+import os
 
 import json
 import math
@@ -30,7 +31,7 @@ from statsmodels.stats.proportion import proportion_confint
 
 pysam.set_verbosity(0)
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.nargab.common import (

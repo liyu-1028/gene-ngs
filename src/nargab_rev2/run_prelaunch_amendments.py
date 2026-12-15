@@ -28,7 +28,7 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/home/lyl/research/gene-ngs-nargab")
+ROOT = Path(os.environ.get("GENE_NGS_ROOT", Path(__file__).resolve().parents[2]))
 sys.path.insert(0, str(ROOT))
 
 from src.v3.stage1b_v3_clean_pilot import ConditionalLogisticLatentGenerator
@@ -561,14 +561,14 @@ def main() -> None:
 - **Zero Forged Phasing & Full Audit Trail:** Never convert `/` to `|`; archive original raw VCFs plus transformation logs recording every unphased `0/0 → 0/1` adaptation for `rtg vcfeval`.
 
 ## Amendment 4: MC3 Unified Grid Counting & Orthogonal Mode × Ploidy Design
-- Generated [MC3_GRID_MANIFEST.tsv](file:////wsl.localhost/Ubuntu-22.04/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC3_GRID_MANIFEST.tsv):
+- Generated [MC3_GRID_MANIFEST.tsv](evaluation/nargab_rev2/MC3_GRID_MANIFEST.tsv):
   - **Primary Grid:** `5 VAF × 5 Depth × 3 replicate seeds` = **`{mc3_info['primary_bams']}` BAMs** (`{mc3_info['primary_bams']*3}` independent locus instances) × `8` configs (`default_p2`, `pc_p2`, `pc_p10`, `pc_p20`, `pd_p2`, `pd_p10`, `pc_p2_ab_off`, `pc_p2_hwe_bin_off`) = **`{mc3_info['primary_calls']}` FreeBayes calls**.
   - **BQ/MQ Sub-Grid:** `2 VAF × 2 Depth × 2 BQ × 2 MQ × 3 replicate seeds` = **`{mc3_info['bq_mq_bams']}` BAMs** × `4` configs (`pc_p2`, `pc_p10`, `pd_p2`, `pd_p10`) = **`{mc3_info['bq_mq_calls']}` FreeBayes calls**.
   - **Grand Total:** **`{mc3_info['total_unique_bams']}` unique BAMs (`{mc3_info['total_locus_instances']}` locus instances) / `{mc3_info['total_freebayes_calls']}` FreeBayes calls**.
 - **Orthogonal Attribution Rule:** Calling Mode (`pc` vs `pd`) and Ploidy (`-p 2` vs `-p 10`) form a complete $2\times2$ orthogonal sub-design; joint jumps (`pc_p2 → pd_p10`) are never attributed to a single factor without decomposing `pc_p2 → pc_p10`, `pc_p2 → pd_p2`, and interaction.
 
 ## Amendment 5: MC2 & MC10 Pre-Run Sample Manifests & Zero-Leakage Assertions
-- Generated [MC2_SAMPLE_MANIFEST.tsv](file:////wsl.localhost/Ubuntu-22.04/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC2_SAMPLE_MANIFEST.tsv) (`{mc2_mc10_info['mc2_total_samples']}` samples) and [MC10_SAMPLE_MANIFEST.tsv](file:////wsl.localhost/Ubuntu-22.04/home/lyl/research/gene-ngs-nargab/evaluation/nargab_rev2/MC10_SAMPLE_MANIFEST.tsv) (`{mc2_mc10_info['mc10_total_samples']}` samples, `10 blocks × 10/arm`).
+- Generated [MC2_SAMPLE_MANIFEST.tsv](evaluation/nargab_rev2/MC2_SAMPLE_MANIFEST.tsv) (`{mc2_mc10_info['mc2_total_samples']}` samples) and [MC10_SAMPLE_MANIFEST.tsv](evaluation/nargab_rev2/MC10_SAMPLE_MANIFEST.tsv) (`{mc2_mc10_info['mc10_total_samples']}` samples, `10 blocks × 10/arm`).
 - **Programmatic Isolation Assertions (ALL PASS):**
   - `MC2_Real_40 ∩ RealPaired_100` = `0` patients
   - `MC2_Real_40 ∩ ISMB_7` = `0` patients
